@@ -73,8 +73,11 @@
    "resolved_at": "2026-11-24T14:14:23+00:00"
   },
   "https://open.spotify.com/track/4HwufHkk4Y38AGPwlbAIJr": {
-   "error": "Search failed: tracks/info: HTTP 403 {\"result\":\"error\",\"message\":\"You do not have access to this artist.\"}",
-   "tried_at": "2026-11-30T14:32:46+00:00"
+   "isrc": "US83Z2674691",
+   "name": "Never Gonna Forget You",
+   "release_date": "2026-11-27",
+   "songstats_track_id": "49wsaqj2",
+   "resolved_at": "2026-11-30T15:23:29+00:00"
   }
  }
 }
