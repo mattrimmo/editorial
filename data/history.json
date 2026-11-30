@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T15:24:07+00:00",
+ "generated_at": "2026-11-30T15:25:06+00:00",
  "records": {
   "GBLV62609990": {
    "isrc": "GBLV62609990",
-   "synced_at": "2026-11-30T15:23:30+00:00",
+   "synced_at": "2026-11-30T15:24:22+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -1009,8 +1009,8 @@
      "dsp": "spotify",
      "id": "0mKMi2OQ9KzvVXrmTg3m7s",
      "name": "Traxsource Top 100 - House",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb5f25bfde2531d4d449897a44",
-     "followers": 1255,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb7bedae02754c9aa476277c5d",
+     "followers": 1254,
      "spans": [
       {
        "cc": "",
@@ -4238,7 +4238,7 @@
   },
   "GBLV62609991": {
    "isrc": "GBLV62609991",
-   "synced_at": "2026-11-30T15:23:36+00:00",
+   "synced_at": "2026-11-30T15:24:29+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -4716,8 +4716,8 @@
      "dsp": "spotify",
      "id": "1zALlTwFhcu0vt7wnSGWhd",
      "name": "Traxsource Top 100 - Tech House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb7df8f546187764ec586678fb",
-     "followers": 665,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb57e93816a95020bfe855d8a9",
+     "followers": 666,
      "spans": [
       {
        "cc": "",
@@ -6802,7 +6802,7 @@
   },
   "GBLV62609992": {
    "isrc": "GBLV62609992",
-   "synced_at": "2026-11-30T15:23:41+00:00",
+   "synced_at": "2026-11-30T15:24:35+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -8680,7 +8680,7 @@
   },
   "SE3T62602701": {
    "isrc": "SE3T62602701",
-   "synced_at": "2026-11-30T15:23:46+00:00",
+   "synced_at": "2026-11-30T15:24:41+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -10390,7 +10390,7 @@
   },
   "QMFMG2603936": {
    "isrc": "QMFMG2603936",
-   "synced_at": "2026-11-30T15:23:51+00:00",
+   "synced_at": "2026-11-30T15:24:47+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -12400,7 +12400,7 @@
   },
   "GXEUJ2400181": {
    "isrc": "GXEUJ2400181",
-   "synced_at": "2026-11-30T15:23:57+00:00",
+   "synced_at": "2026-11-30T15:24:54+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -13079,7 +13079,7 @@
   },
   "US83Z2674691": {
    "isrc": "US83Z2674691",
-   "synced_at": "2026-11-30T15:24:02+00:00",
+   "synced_at": "2026-11-30T15:25:00+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
