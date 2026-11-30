@@ -71,6 +71,10 @@
    "name": "On My Mind",
    "release_date": "2026-01-01",
    "resolved_at": "2026-11-24T14:14:23+00:00"
+  },
+  "https://open.spotify.com/track/4HwufHkk4Y38AGPwlbAIJr": {
+   "error": "Search failed: tracks/info: HTTP 403 {\"result\":\"error\",\"message\":\"You do not have access to this artist.\"}",
+   "tried_at": "2026-11-30T14:32:46+00:00"
   }
  }
 }
