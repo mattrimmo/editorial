@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T14:44:01+00:00",
+ "generated_at": "2026-12-05T15:31:48+00:00",
  "records": {
   "GBLV62609990": {
    "isrc": "GBLV62609990",
-   "synced_at": "2026-12-04T14:43:18+00:00",
+   "synced_at": "2026-12-05T15:31:11+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -34,7 +34,7 @@
      "id": "3lk0oO9FXemt7o3MsCDEGQ",
      "name": "House Music",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acf6752453e64e8b07bfeaf16c",
-     "followers": 105554,
+     "followers": 105550,
      "spans": [
       {
        "cc": "",
@@ -50,7 +50,7 @@
      "id": "5rvC6qEvW1Sc78gOjqsB0N",
      "name": "Dance Hits",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb15c17194f3807b64568eb435",
-     "followers": 101432,
+     "followers": 101427,
      "spans": [
       {
        "cc": "",
@@ -66,13 +66,13 @@
      "id": "1e08tWU6P1lPMaESgnMdbK",
      "name": "House Music Rave 🔊 Tech House Vibes",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1305885fe08fcbe143c9ba1e",
-     "followers": 79190,
+     "followers": 79187,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 4
+       "position": 6
       }
      ],
      "kind": "independent"
@@ -81,8 +81,8 @@
      "dsp": "spotify",
      "id": "5LiofJ2vjsHmgzBL0eD6HX",
      "name": "House & Techno Music 2026 🎧 ",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac261f84ebefc99be06788cde9",
-     "followers": 56611,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb261f84ebefc99be06788cde9",
+     "followers": 56606,
      "spans": [
       {
        "cc": "",
@@ -98,7 +98,7 @@
      "id": "7m2GBDQiFuLUxdF5l92SVs",
      "name": "Electronic Sunrise 🌞🌴 | Dance Pop, Ibiza Chillout, Deep House, Dance, Summer, Ibiza",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbb3a1ca10ae028ccdfa5f9321",
-     "followers": 52852,
+     "followers": 52850,
      "spans": [
       {
        "cc": "",
@@ -114,7 +114,7 @@
      "id": "7JHSHYiU3AuxrVnL1BeYzp",
      "name": "Car & Driving Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6774adffeb302e084f2da480",
-     "followers": 31562,
+     "followers": 31564,
      "spans": [
       {
        "cc": "",
@@ -130,7 +130,7 @@
      "id": "5Gu206tFWsihUs0nTKpXFh",
      "name": "House Party 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbd28a8e7a387f45ef230f45bc",
-     "followers": 25724,
+     "followers": 25722,
      "spans": [
       {
        "cc": "",
@@ -146,7 +146,7 @@
      "id": "5kyDTxrXdC6Qal62iEO5Ty",
      "name": "New House Music Friday",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9137bec6ee783019be3d3a7b",
-     "followers": 23169,
+     "followers": 23178,
      "spans": [
       {
        "cc": "",
@@ -161,8 +161,8 @@
      "dsp": "spotify",
      "id": "1YzEPnT8jOyyaxpCHyI6so",
      "name": "Definitive Classic House",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac69564d342c5f405c3ed36949",
-     "followers": 23087,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb69564d342c5f405c3ed36949",
+     "followers": 23098,
      "spans": [
       {
        "cc": "",
@@ -194,7 +194,7 @@
      "id": "6p0Mwh0aQUxt1VeFq3YnaD",
      "name": "HOUSE MUSIC BRO",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbcf884a31b26ff21ce202f023",
-     "followers": 21116,
+     "followers": 21114,
      "spans": [
       {
        "cc": "",
@@ -209,8 +209,8 @@
      "dsp": "spotify",
      "id": "0Q4JvzeT0q3FLsj5fqffMV",
      "name": "Beatport Top 100 - Today",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb13eefd3fa0824de200fa2ba3",
-     "followers": 20037,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac13eefd3fa0824de200fa2ba3",
+     "followers": 20031,
      "spans": [
       {
        "cc": "",
@@ -226,7 +226,7 @@
      "id": "6UoRPw77RjifgKdN7jB84h",
      "name": "Club House Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3eda70546ba7b0c657752138",
-     "followers": 18567,
+     "followers": 18569,
      "spans": [
       {
        "cc": "",
@@ -242,7 +242,7 @@
      "id": "1t6WIWuz8XXBk9Svkivme3",
      "name": "Car Music 2026 🚗🔊 - Bass Boosted EDM & Driving Hits",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6d5fb2e072cabe475e4d09f3",
-     "followers": 18116,
+     "followers": 18124,
      "spans": [
       {
        "cc": "",
@@ -273,8 +273,8 @@
      "dsp": "spotify",
      "id": "4xLGR5cEKvIkgNlgFdLgRo",
      "name": "Dance Party",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
-     "followers": 14864,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
+     "followers": 14867,
      "spans": [
       {
        "cc": "",
@@ -289,8 +289,8 @@
      "dsp": "spotify",
      "id": "436p5sa0ecnkaB5twylGlO",
      "name": "Play Nice | Poppin' Beats",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb1989a5457fa77bc1f2ed1e70",
-     "followers": 12701,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1989a5457fa77bc1f2ed1e70",
+     "followers": 12698,
      "spans": [
       {
        "cc": "",
@@ -306,7 +306,7 @@
      "id": "28QA6xyCDHBDvHPvcn89ve",
      "name": "Fresh House Friday",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb5d05fc81216d4030f9da0435",
-     "followers": 12318,
+     "followers": 12353,
      "spans": [
       {
        "cc": "",
@@ -320,9 +320,9 @@
     {
      "dsp": "spotify",
      "id": "0feU0JFrJ5DgNjrdRpkaTT",
-     "name": "HOUSE MUSIC SELECTION 2027 WWW.TRACK-SWAP.COM",
+     "name": "HOUSE MUSIC SELECTION 2027",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbcf7eba8afaec7823076777d5",
-     "followers": 12145,
+     "followers": 12146,
      "spans": [
       {
        "cc": "",
@@ -353,8 +353,8 @@
      "dsp": "spotify",
      "id": "7AW2k6LNqmOACWfkxi9gzs",
      "name": "Future Sounds - Tech House / Melodic Techno",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb352758e277cba8457461b4bc",
-     "followers": 9804,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb352758e277cba8457461b4bc",
+     "followers": 9798,
      "spans": [
       {
        "cc": "",
@@ -386,13 +386,13 @@
      "id": "7rBFl3U6eF1iLGBynZdY5F",
      "name": "Hed Kandi Beach House 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb03f238550c62ce87432db227",
-     "followers": 8288,
+     "followers": 8289,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-07",
-       "removed_at": null,
-       "position": 40
+       "removed_at": "2026-12-05",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -418,7 +418,7 @@
      "id": "1i47zZGT81IZELXMpZGYbx",
      "name": "Beatport Weekend Picks",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acc7cc0bf370d801eafc8b3788",
-     "followers": 7283,
+     "followers": 7284,
      "spans": [
       {
        "cc": "",
@@ -433,7 +433,7 @@
      "dsp": "spotify",
      "id": "54aXqW2RTp8DDZinfbFX7F",
      "name": "Limitless Beats! Lato Network ",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1f3dd6e1b1a171c5359edd85",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac1f3dd6e1b1a171c5359edd85",
      "followers": 6705,
      "spans": [
       {
@@ -449,14 +449,14 @@
      "dsp": "spotify",
      "id": "0fmotwQw3N67LHKsIHDYEf",
      "name": "Sintezo Selection",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb32d8dd1beaa2fe00fae9ffd6",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb32d8dd1beaa2fe00fae9ffd6",
      "followers": 6590,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-07",
        "removed_at": null,
-       "position": 3
+       "position": 10
       }
      ],
      "kind": "independent"
@@ -471,8 +471,8 @@
       {
        "cc": "",
        "added_at": "2026-11-07",
-       "removed_at": null,
-       "position": 11
+       "removed_at": "2026-12-04",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -498,7 +498,7 @@
      "id": "2pJ9oH9EUzrt5yKKQTelyf",
      "name": "Cécille Records",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb603141bb50ef3e189d0c569d",
-     "followers": 5298,
+     "followers": 5300,
      "spans": [
       {
        "cc": "",
@@ -513,7 +513,7 @@
      "dsp": "spotify",
      "id": "74cIDkQIwEQe7pg6atk4Mg",
      "name": "K-Nation",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac700c1da5b9c71d78db2e9440",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb700c1da5b9c71d78db2e9440",
      "followers": 5228,
      "spans": [
       {
@@ -530,7 +530,7 @@
      "id": "5TEjO2qnYf1UqIm9YQE6OK",
      "name": "DEEP HOUSE SOUNDS",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbb7de4983d65a8495e30ec9e3",
-     "followers": 5168,
+     "followers": 5169,
      "spans": [
       {
        "cc": "",
@@ -552,7 +552,7 @@
        "cc": "",
        "added_at": "2026-11-14",
        "removed_at": null,
-       "position": 56
+       "position": 65
       }
      ],
      "kind": "independent"
@@ -562,7 +562,7 @@
      "id": "6y2lzvgWWUmoHvSWsF3zel",
      "name": "New Dance Music Friday’s",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9b6135b638f71acc04aef955",
-     "followers": 4434,
+     "followers": 4431,
      "spans": [
       {
        "cc": "",
@@ -593,8 +593,8 @@
      "dsp": "spotify",
      "id": "3ZgCbUuFXCD9sAqmhnB9B8",
      "name": "Best Tech House and Electronic Dance Music 2026 #Party #Club #Festival #Music",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb27370623f3d5a4b17451c1cf",
-     "followers": 4183,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac27370623f3d5a4b17451c1cf",
+     "followers": 4182,
      "spans": [
       {
        "cc": "",
@@ -625,14 +625,14 @@
      "dsp": "spotify",
      "id": "5abqvZXo8fHu4F1i2JbBwF",
      "name": "BOLINGER SUPER SOUNDS",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac4d4e7ae04d952e69cfe2a608",
-     "followers": 3959,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb4d4e7ae04d952e69cfe2a608",
+     "followers": 3961,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 1
+       "position": 11
       }
      ],
      "kind": "independent"
@@ -657,14 +657,14 @@
      "dsp": "spotify",
      "id": "2PxXdIzzm2Eg0VfaXhgfl3",
      "name": "Future Disco Friday",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba624168c8b1fa7cdf307ff90",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097aca624168c8b1fa7cdf307ff90",
      "followers": 3753,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-07",
        "removed_at": null,
-       "position": 32
+       "position": 42
       }
      ],
      "kind": "independent"
@@ -673,14 +673,14 @@
      "dsp": "spotify",
      "id": "0mpX2EakDLmFjifuh1fQKU",
      "name": "Beatport Top 100 - House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf08637e2c231821f872ae24a",
-     "followers": 3599,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbad022afc9ac034aebd181562",
+     "followers": 3603,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-10",
        "removed_at": null,
-       "position": 49
+       "position": 46
       }
      ],
      "kind": "independent"
@@ -689,8 +689,8 @@
      "dsp": "spotify",
      "id": "5AXXPKwCShVfZECQk1igN6",
      "name": "House Cat - Best & Latest House Music Releases ",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097aca7bad1075d2aa486ebc3996c",
-     "followers": 3428,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba7bad1075d2aa486ebc3996c",
+     "followers": 3427,
      "spans": [
       {
        "cc": "",
@@ -705,7 +705,7 @@
      "dsp": "spotify",
      "id": "6Rb9g19X91Z5rHH5ZJf2P5",
      "name": "Premium Push! Lato Network ",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb95eb73c212e9e3fd018bd07f",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac95eb73c212e9e3fd018bd07f",
      "followers": 3401,
      "spans": [
       {
@@ -722,7 +722,7 @@
      "id": "1OWXiYPgvAkUIJlJAfabPw",
      "name": "Feel Good House Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbfbb26b5683f193b20af3d066",
-     "followers": 3189,
+     "followers": 3187,
      "spans": [
       {
        "cc": "",
@@ -737,8 +737,8 @@
      "dsp": "spotify",
      "id": "4ls8IrETPU4Ag7rYNN3UYk",
      "name": "New Music Friday Cratediggers",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8cd818dafdbbcbba9109a583",
-     "followers": 3144,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac8cd818dafdbbcbba9109a583",
+     "followers": 3146,
      "spans": [
       {
        "cc": "",
@@ -754,7 +754,7 @@
      "id": "4rdb0iJ7hZhqgBFpXHGVU6",
      "name": "ANTS Ushuaïa Ibiza 2026 | Andrea Oliva | Nic Fanciulli | Matthias Tanzmann | John Summit",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbcb14b969e1b00a0ef9c5056d",
-     "followers": 3096,
+     "followers": 3097,
      "spans": [
       {
        "cc": "",
@@ -769,7 +769,7 @@
      "dsp": "spotify",
      "id": "1tDdi0QaPmUMAtXUVfz4zu",
      "name": "Kontor House Of House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097acc37a0758a3faeb018b6f56b2",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbc37a0758a3faeb018b6f56b2",
      "followers": 2775,
      "spans": [
       {
@@ -785,14 +785,14 @@
      "dsp": "spotify",
      "id": "79Y8hnlewu9LeLNUWcU1BC",
      "name": "Disco Party 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8dcef906554aab9e93895159",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb8dcef906554aab9e93895159",
      "followers": 2772,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-07",
        "removed_at": null,
-       "position": 9
+       "position": 11
       }
      ],
      "kind": "independent"
@@ -802,7 +802,7 @@
      "id": "0I1kYAGuKLjoLU1TR0XYF3",
      "name": "House Heat",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb4d81998b76bc4454ae0ef3cb",
-     "followers": 2610,
+     "followers": 2612,
      "spans": [
       {
        "cc": "",
@@ -817,7 +817,7 @@
      "dsp": "spotify",
      "id": "0irGLnETxYWuDlNbGG47m7",
      "name": "AIRBEAT ONE 2027 ✭ Deeper",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac1631684b153dd4459cdbbd61",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1631684b153dd4459cdbbd61",
      "followers": 2382,
      "spans": [
       {
@@ -833,8 +833,8 @@
      "dsp": "spotify",
      "id": "6m8mJRcPG9kW7b7GuQj23j",
      "name": "777 Radio",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbfdc97ee23e941ab3885d3eb6",
-     "followers": 2357,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acfdc97ee23e941ab3885d3eb6",
+     "followers": 2356,
      "spans": [
       {
        "cc": "",
@@ -865,7 +865,7 @@
      "dsp": "spotify",
      "id": "4SYp6yeDnsuJeU0PesnX2S",
      "name": "We Dance Electronic",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf3b1f9bedcc5702b87daf562",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbf3b1f9bedcc5702b87daf562",
      "followers": 2210,
      "spans": [
       {
@@ -881,14 +881,14 @@
      "dsp": "spotify",
      "id": "3fX8nep9Gsg5W5FIO8pgvz",
      "name": "Riot EDM | EDM & House Music | New Music Friday 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb476e6465ab893ee97a1d56fc",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac476e6465ab893ee97a1d56fc",
      "followers": 2025,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-06",
-       "removed_at": null,
-       "position": 101
+       "removed_at": "2026-12-04",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -904,7 +904,7 @@
        "cc": "",
        "added_at": "2026-11-06",
        "removed_at": null,
-       "position": 145
+       "position": 146
       }
      ],
      "kind": "independent"
@@ -913,8 +913,8 @@
      "dsp": "spotify",
      "id": "05nUTp4hQksqkicLMYJBIf",
      "name": "Moon Harbour Playlist hosted by Matthias Tanzmann",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac88770d96541b70c9a0269a53",
-     "followers": 2002,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb88770d96541b70c9a0269a53",
+     "followers": 2004,
      "spans": [
       {
        "cc": "",
@@ -929,7 +929,7 @@
      "dsp": "spotify",
      "id": "0dYnXReihBEtN1B56cy8ya",
      "name": "Buddha-Bar 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb82b11d99d0689791a2a11932",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb82b11d99d0689791a2a11932",
      "followers": 1860,
      "spans": [
       {
@@ -945,7 +945,7 @@
      "dsp": "spotify",
      "id": "43eTGWdvxSOpyfacuGnpAR",
      "name": "Kappa FuturFestival 2026 - KFF",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb3ec78652772fc6c4d2f4af47",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3ec78652772fc6c4d2f4af47",
      "followers": 1774,
      "spans": [
       {
@@ -961,7 +961,7 @@
      "dsp": "spotify",
      "id": "3I6JzrzeDURclrN9091yqN",
      "name": "DANCE TO THE BEAT 2026 🤩",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acf99cccd5a551235c6f21096e",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf99cccd5a551235c6f21096e",
      "followers": 1548,
      "spans": [
       {
@@ -977,8 +977,8 @@
      "dsp": "spotify",
      "id": "1g07vd9xqWSbkZFgtPZMtf",
      "name": "Disco House 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb074909affa5f7fcc905a1b33",
-     "followers": 1490,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb28d6f8f18fbf618d9b96dcee",
+     "followers": 1517,
      "spans": [
       {
        "cc": "",
@@ -1009,14 +1009,14 @@
      "dsp": "spotify",
      "id": "0mKMi2OQ9KzvVXrmTg3m7s",
      "name": "Traxsource Top 100 - House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf4698e40bc889438cd1c9de7",
-     "followers": 1255,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe46f2f084aeebe1636947a0e",
+     "followers": 1258,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 21
+       "position": 44
       }
      ],
      "kind": "independent"
@@ -1026,13 +1026,13 @@
      "id": "7x6hrBFrps6sxXZGUG37ib",
      "name": "Groove Therapy 2027",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6c71c1765e73931cfc510115",
-     "followers": 1253,
+     "followers": 1255,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 22
+       "position": 20
       }
      ],
      "kind": "independent"
@@ -1057,8 +1057,8 @@
      "dsp": "spotify",
      "id": "2KQIkjH9YHSa88ibUACuf5",
      "name": "NEW WEEKLY EDM 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb89e70253696d6275969d83c2",
-     "followers": 1158,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb450d07ef04c7496b04657779",
+     "followers": 1157,
      "spans": [
       {
        "cc": "",
@@ -1073,7 +1073,7 @@
      "dsp": "spotify",
      "id": "2w5svBpVeqZukU1yBxmSRQ",
      "name": "Fred again.. b2b Thomas Bangalter b2b Pedro Winter b2b Erol Alkan ",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb0223a9e82ae30c92d758a2e3",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0223a9e82ae30c92d758a2e3",
      "followers": 1070,
      "spans": [
       {
@@ -1090,7 +1090,7 @@
      "id": "25s0s7WfLCw9T5ulU8hgPq",
      "name": "Fresh House Friday 2026 | Defected, Toolroom, Glitterbox, House, Disco House, Tech House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe81a1e8ca08d49bece67c4e1",
-     "followers": 992,
+     "followers": 994,
      "spans": [
       {
        "cc": "",
@@ -1105,8 +1105,8 @@
      "dsp": "spotify",
      "id": "7ngnwBM3ZVC6rkaWcm9iGx",
      "name": "CHICAGO HOUSE 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebba75142e79720cfa16fe88b07",
-     "followers": 970,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba75142e79720cfa16fe88b07",
+     "followers": 972,
      "spans": [
       {
        "cc": "",
@@ -1138,7 +1138,7 @@
      "id": "0Xwt1eC1hU0BNnRus7g9PN",
      "name": "Let's Play House Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb923b3312234796832bac2c19",
-     "followers": 905,
+     "followers": 908,
      "spans": [
       {
        "cc": "",
@@ -1153,8 +1153,8 @@
      "dsp": "spotify",
      "id": "7cVJGf1jA6qnv33MQBBLmW",
      "name": "New Music Friday EDM | Best New EDM Releases 2026 - EDMNOMAD ",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac0a8d72bcae4a43301379f21b",
-     "followers": 888,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0a8d72bcae4a43301379f21b",
+     "followers": 890,
      "spans": [
       {
        "cc": "",
@@ -1170,7 +1170,7 @@
      "id": "0iTd0ROVcTikJEhkqdrl9j",
      "name": "High Blaze",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb3ff5330fe9d837fb60418f99",
-     "followers": 878,
+     "followers": 879,
      "spans": [
       {
        "cc": "",
@@ -1185,8 +1185,8 @@
      "dsp": "spotify",
      "id": "6gK0zx5g01L7cZ0zLnAdod",
      "name": "Tal's NMF Picks",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac6536d6f8f67a8a9e055bfc4d",
-     "followers": 738,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac6536d6f8f67a8a9e055bfc4d",
+     "followers": 740,
      "spans": [
       {
        "cc": "",
@@ -1233,7 +1233,7 @@
      "dsp": "spotify",
      "id": "5rUwUA4QWeRhEyJCeWo5Dd",
      "name": "Café Mambo Ibiza 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb4edad5e135ad09b68d81c073",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac4edad5e135ad09b68d81c073",
      "followers": 706,
      "spans": [
       {
@@ -1266,7 +1266,7 @@
      "id": "2rroN0BAPhy2762466ce0Y",
      "name": "Dirty House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb63cedda459fce7d1a7d5a223",
-     "followers": 691,
+     "followers": 694,
      "spans": [
       {
        "cc": "",
@@ -1281,8 +1281,8 @@
      "dsp": "spotify",
      "id": "062yGBBO8Wd1JzcUDJMugd",
      "name": "Music Store",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbbd55dc674bc1eaab7e8cb0de",
-     "followers": 689,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbbd55dc674bc1eaab7e8cb0de",
+     "followers": 693,
      "spans": [
       {
        "cc": "",
@@ -1298,7 +1298,7 @@
      "id": "2iAUblsY9OUB5LRDju21Ka",
      "name": "Kiwi",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb7adfb4406c7184d293c83385",
-     "followers": 675,
+     "followers": 677,
      "spans": [
       {
        "cc": "",
@@ -1313,8 +1313,8 @@
      "dsp": "spotify",
      "id": "4veo7PvsrqThhmWwuhtFpa",
      "name": "House  Store",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba76c24248a55e8afa2f1e1c7",
-     "followers": 667,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebba76c24248a55e8afa2f1e1c7",
+     "followers": 670,
      "spans": [
       {
        "cc": "",
@@ -1346,7 +1346,7 @@
      "id": "3DY3cF20hiEGsGq4DloulU",
      "name": "Space Jam",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9eade4731c41bd7bf7f94043",
-     "followers": 653,
+     "followers": 656,
      "spans": [
       {
        "cc": "",
@@ -1362,7 +1362,7 @@
      "id": "4J6KhgDHM6yQo63hCf6TSr",
      "name": "'Killer' HOUSE MUSIC by Killed Kassette",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbd2b8a9454870c4a2653bdc28",
-     "followers": 619,
+     "followers": 626,
      "spans": [
       {
        "cc": "",
@@ -1377,7 +1377,7 @@
      "dsp": "spotify",
      "id": "2EBdgCTmohaOtLEQ4DgVpw",
      "name": "HOUSE SELECTION BY DJOMOOD",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb51405253231bb06afd50f27a",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb51405253231bb06afd50f27a",
      "followers": 556,
      "spans": [
       {
@@ -1400,7 +1400,7 @@
        "cc": "",
        "added_at": "2026-11-06",
        "removed_at": null,
-       "position": 19
+       "position": 24
       }
      ],
      "kind": "independent"
@@ -1432,7 +1432,7 @@
        "cc": "",
        "added_at": "2026-11-07",
        "removed_at": null,
-       "position": 16
+       "position": 23
       }
      ],
      "kind": "independent"
@@ -1442,7 +1442,7 @@
      "id": "61EngCFiLQRkOTekmTDBRk",
      "name": "GINNO MESINA TRACK ID’S",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8bcee1bb60f745aa4e292c8c",
-     "followers": 474,
+     "followers": 473,
      "spans": [
       {
        "cc": "",
@@ -1458,7 +1458,7 @@
      "id": "3hMyWaOxg31s0LBv1qaXBB",
      "name": "Diego’s NMF",
      "artwork": "https://mosaic.scdn.co/1280/ab67616d0000b2733cb3f4fe14b693409521fe37ab67616d0000b2737d469caf7aa59c87d1286b62ab67616d0000b273b7d6f799a9815d0fadb81b62ab67616d0000b273c0f991cf3c168a121d6978be",
-     "followers": 441,
+     "followers": 442,
      "spans": [
       {
        "cc": "",
@@ -1473,8 +1473,8 @@
      "dsp": "spotify",
      "id": "3ZCDC2KUlu85Fx3Gf41jJE",
      "name": "KAPPA Futur Festival 2026 | Futur Stage, Voyager Stage",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb3468759f5f1d89e24501c6f1",
-     "followers": 436,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3468759f5f1d89e24501c6f1",
+     "followers": 437,
      "spans": [
       {
        "cc": "",
@@ -1505,7 +1505,7 @@
      "dsp": "spotify",
      "id": "1y4vHQ501cDA87x0F6W9ZN",
      "name": "Amps Groovy Kicks",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb07a89c27e9601e21bb2a6a3c",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb07a89c27e9601e21bb2a6a3c",
      "followers": 407,
      "spans": [
       {
@@ -1528,7 +1528,7 @@
        "cc": "",
        "added_at": "2026-11-07",
        "removed_at": null,
-       "position": 15
+       "position": 22
       }
      ],
      "kind": "independent"
@@ -1537,8 +1537,8 @@
      "dsp": "spotify",
      "id": "5pbo571xxgy7fpoXuQHImR",
      "name": "Franky Rizardo x Pete Tong - Missing (x John Summit)",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb2ed502916bb43a2baf471a60",
-     "followers": 331,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac2ed502916bb43a2baf471a60",
+     "followers": 337,
      "spans": [
       {
        "cc": "",
@@ -1554,7 +1554,7 @@
      "id": "7ptoSkENfnO1yEQYrly725",
      "name": "Ibiza 2026 | Minimal Deep Tech House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb09e12f1a2944e4cdcf31120d",
-     "followers": 321,
+     "followers": 322,
      "spans": [
       {
        "cc": "",
@@ -1569,7 +1569,7 @@
      "dsp": "spotify",
      "id": "3qy0JJrgztMn2HMkEZyk1o",
      "name": "The Record Box | House & Tech House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbddd9de65f4a6cf7dce89f119",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbddd9de65f4a6cf7dce89f119",
      "followers": 318,
      "spans": [
       {
@@ -1585,14 +1585,14 @@
      "dsp": "spotify",
      "id": "2rQ07HL7NHY1SRmSwhyl2y",
      "name": "r/House | Top weekly posts",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb962bdb29de5a1b2f47cfe9c1",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb962bdb29de5a1b2f47cfe9c1",
      "followers": 298,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-30",
        "removed_at": null,
-       "position": 7
+       "position": 11
       }
      ],
      "kind": "independent"
@@ -1624,7 +1624,7 @@
        "cc": "",
        "added_at": "2026-11-09",
        "removed_at": null,
-       "position": 5
+       "position": 6
       }
      ],
      "kind": "independent"
@@ -1640,7 +1640,7 @@
        "cc": "",
        "added_at": "2026-11-29",
        "removed_at": null,
-       "position": 10
+       "position": 11
       }
      ],
      "kind": "independent"
@@ -1681,14 +1681,14 @@
      "dsp": "spotify",
      "id": "4seD3dyqSzwJ5BYPy9sIzY",
      "name": "Hype Tracks - Club",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbfb3feea4eb8cca19b5ab6cf0",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbfb3feea4eb8cca19b5ab6cf0",
      "followers": 247,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-12",
-       "removed_at": null,
-       "position": 38
+       "removed_at": "2026-12-04",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -1697,7 +1697,7 @@
      "dsp": "spotify",
      "id": "0GmAAdCcgAYvVKSHrGUOZF",
      "name": "Touzani’s track IDs",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb643accc2e5b6939b617cce7e",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb643accc2e5b6939b617cce7e",
      "followers": 238,
      "spans": [
       {
@@ -2211,8 +2211,13 @@
     },
     {
      "date": "2026-12-04",
+     "daily": 771,
+     "total": 16726
+    },
+    {
+     "date": "2026-12-05",
      "daily": null,
-     "total": 15955
+     "total": 16726
     }
    ],
    "shazams": [
@@ -2290,6 +2295,11 @@
      "date": "2026-12-04",
      "daily": 33,
      "total": 1263
+    },
+    {
+     "date": "2026-12-05",
+     "daily": 33,
+     "total": 1296
     }
    ],
    "more": {
@@ -2366,6 +2376,11 @@
      },
      {
       "date": "2026-12-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
       "total": 1
      }
@@ -2485,6 +2500,11 @@
       "date": "2026-12-04",
       "daily": null,
       "total": 467
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 467
      }
     ],
     "ig_reels": [
@@ -2595,6 +2615,11 @@
      },
      {
       "date": "2026-12-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
       "total": 1
      }
@@ -2759,6 +2784,11 @@
       "date": "2026-12-04",
       "daily": null,
       "total": 196
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 196
      }
     ],
     "yt_views": [
@@ -2864,8 +2894,13 @@
      },
      {
       "date": "2026-12-04",
+      "daily": 33,
+      "total": 2398
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
-      "total": 2365
+      "total": 2398
      }
     ],
     "dj_supports": [
@@ -3051,108 +3086,113 @@
      },
      {
       "date": "2026-11-14",
-      "daily": 0,
-      "total": 16
+      "daily": 1,
+      "total": 17
      },
      {
       "date": "2026-11-15",
-      "daily": 0,
-      "total": 17
+      "daily": 1,
+      "total": 18
      },
      {
       "date": "2026-11-16",
       "daily": 1,
-      "total": 18
+      "total": 19
      },
      {
       "date": "2026-11-17",
       "daily": 0,
-      "total": 18
+      "total": 19
      },
      {
       "date": "2026-11-18",
       "daily": 0,
-      "total": 18
+      "total": 19
      },
      {
       "date": "2026-11-19",
       "daily": 0,
-      "total": 18
+      "total": 19
      },
      {
       "date": "2026-11-20",
       "daily": 0,
-      "total": 19
+      "total": 20
      },
      {
       "date": "2026-11-21",
       "daily": 1,
-      "total": 20
+      "total": 21
      },
      {
       "date": "2026-11-22",
       "daily": 0,
-      "total": 20
+      "total": 21
      },
      {
       "date": "2026-11-23",
       "daily": 0,
-      "total": 20
+      "total": 21
      },
      {
       "date": "2026-11-24",
       "daily": 0,
-      "total": 20
+      "total": 21
      },
      {
       "date": "2026-11-25",
       "daily": 0,
-      "total": 21
+      "total": 22
      },
      {
       "date": "2026-11-26",
       "daily": 0,
-      "total": 21
+      "total": 22
      },
      {
       "date": "2026-11-27",
       "daily": 0,
-      "total": 22
+      "total": 23
      },
      {
       "date": "2026-11-28",
       "daily": 1,
-      "total": 22
+      "total": 23
      },
      {
       "date": "2026-11-29",
       "daily": 1,
-      "total": 24
+      "total": 25
      },
      {
       "date": "2026-11-30",
       "daily": null,
-      "total": 24
+      "total": 25
      },
      {
       "date": "2026-12-01",
       "daily": null,
-      "total": 24
+      "total": 25
      },
      {
       "date": "2026-12-02",
       "daily": null,
-      "total": 24
+      "total": 25
      },
      {
       "date": "2026-12-03",
       "daily": null,
-      "total": 24
+      "total": 25
      },
      {
       "date": "2026-12-04",
       "daily": null,
-      "total": 24
+      "total": 25
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 25
      }
     ],
     "radio_plays": [
@@ -3298,8 +3338,13 @@
      },
      {
       "date": "2026-12-04",
-      "daily": 10,
-      "total": 137
+      "daily": 13,
+      "total": 140
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 6,
+      "total": 146
      }
     ],
     "radio_stations": [
@@ -3445,8 +3490,13 @@
      },
      {
       "date": "2026-12-04",
+      "daily": 6,
+      "total": 87
+     },
+     {
+      "date": "2026-12-05",
       "daily": 3,
-      "total": 84
+      "total": 90
      }
     ]
    },
@@ -3455,9 +3505,9 @@
      {
       "name": "Circoloco, Estadio Fray Nano CDMX, Mexico",
       "dj": "ANOTR",
-      "type": "Unknown",
+      "type": "Mix",
       "date": "2026-11-29",
-      "views": 225
+      "views": 243
      },
      {
       "name": "Rise To The Rhythm 200 (Part 2)",
@@ -3471,7 +3521,7 @@
       "dj": "David Penn",
       "type": "Radio Show / Podcast",
       "date": "2026-11-27",
-      "views": 110
+      "views": 118
      },
      {
       "name": "The Grind City Affairs 007",
@@ -3485,7 +3535,7 @@
       "dj": "Raoul Schram",
       "type": "Radio Show / Podcast",
       "date": "2026-11-21",
-      "views": 119
+      "views": 123
      },
      {
       "name": "Rise To The Rhythm 199",
@@ -3509,6 +3559,13 @@
       "views": 170
      },
      {
+      "name": "SPUTNIK Disco Stage",
+      "dj": "Disco Dice",
+      "type": "Radio Show / Podcast",
+      "date": "2026-11-14",
+      "views": 3
+     },
+     {
       "name": "RH 202",
       "dj": "Tim Urbanya",
       "type": "Radio Show / Podcast",
@@ -3520,7 +3577,7 @@
       "dj": "Mau P",
       "type": "Radio Show / Podcast",
       "date": "2026-11-13",
-      "views": 385
+      "views": 389
      },
      {
       "name": "Straight From The Record Box",
@@ -3541,21 +3598,21 @@
       "dj": "Arielle Free",
       "type": "Radio Show / Podcast",
       "date": "2026-11-12",
-      "views": 48
+      "views": 50
      },
      {
       "name": "Punx Up The Volume 706",
       "dj": "MOGUAI",
       "type": "Radio Show / Podcast",
       "date": "2026-11-12",
-      "views": 103
+      "views": 104
      },
      {
       "name": "Mixdown with Gary Jamze",
       "dj": "The Mekanism, CLOSE PROXIMITY, Amonita",
       "type": "Radio Show / Podcast",
       "date": "2026-11-07",
-      "views": 78
+      "views": 80
      },
      {
       "name": "BBC Radio 1 Club Mix",
@@ -3604,29 +3661,29 @@
       "dj": "Solardo",
       "type": "Radio Show / Podcast",
       "date": "2026-10-23",
-      "views": 132
+      "views": 133
      },
      {
       "name": "Defected Radio Show 535",
       "dj": "Sam Divine",
       "type": "Radio Show / Podcast",
       "date": "2026-10-09",
-      "views": 452
+      "views": 453
      },
      {
       "name": "Bodega Robinson, Entre Rios Concordia, Argentina",
       "dj": "Hector Couto",
       "type": "Promo",
       "date": "2026-09-18",
-      "views": 80
+      "views": 82
      }
     ],
-    "dj_total": 24,
-    "dj_unique": 20,
+    "dj_total": 25,
+    "dj_unique": 21,
     "tracklist_charts": [],
     "radio": {
-     "plays": 137,
-     "stations_total": 84,
+     "plays": 146,
+     "stations_total": 90,
      "stations": [
       {
        "name": "Prysm Stage",
@@ -3649,18 +3706,27 @@
       {
        "name": "V2BEAT Radio & TV",
        "type": "Airplay Radio",
-       "plays": 3,
+       "plays": 4,
        "first": "2026-11-26",
-       "last": "2026-11-28",
+       "last": "2026-12-05",
        "cc": "BG",
        "city": "Varna"
       },
       {
        "name": "Tec Radio",
        "type": "Airplay Radio",
-       "plays": 3,
+       "plays": 4,
        "first": "2026-11-28",
-       "last": "2026-12-04",
+       "last": "2026-12-05",
+       "cc": "AR",
+       "city": "Buenos Aires"
+      },
+      {
+       "name": "TEC RADIO",
+       "type": "Airplay Radio",
+       "plays": 4,
+       "first": "2026-11-28",
+       "last": "2026-12-05",
        "cc": "AR",
        "city": "Buenos Aires"
       },
@@ -3681,15 +3747,6 @@
        "last": "2026-11-27",
        "cc": "IE",
        "city": null
-      },
-      {
-       "name": "TEC RADIO",
-       "type": "Airplay Radio",
-       "plays": 3,
-       "first": "2026-11-28",
-       "last": "2026-12-04",
-       "cc": "AR",
-       "city": "Buenos Aires"
       },
       {
        "name": "Radio Party Groove",
@@ -3897,6 +3954,15 @@
        "last": "2026-11-21",
        "cc": "TR",
        "city": "Istanboel"
+      },
+      {
+       "name": "Máxima FM Gandia",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "ES",
+       "city": "Valencia"
       },
       {
        "name": "NRG DJ",
@@ -4133,6 +4199,15 @@
        "city": "Melbourne"
       },
       {
+       "name": "Clubland Radio UK",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
+       "cc": "GB",
+       "city": null
+      },
+      {
        "name": "Radio WoW",
        "type": "Airplay Radio",
        "plays": 1,
@@ -4160,6 +4235,15 @@
        "city": null
       },
       {
+       "name": "Studio 100",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
+       "cc": "IT",
+       "city": "Taranto"
+      },
+      {
        "name": "Cool FM XBEAT",
        "type": "Airplay Radio",
        "plays": 1,
@@ -4178,11 +4262,29 @@
        "city": null
       },
       {
+       "name": "Top FM (Réunion)",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "RE",
+       "city": null
+      },
+      {
        "name": "Radio InPuglia 92.3",
        "type": "Airplay Radio",
        "plays": 1,
        "first": "2026-11-28",
        "last": "2026-11-28",
+       "cc": "IT",
+       "city": null
+      },
+      {
+       "name": "Radio Silver",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
        "cc": "IT",
        "city": null
       },
@@ -4230,6 +4332,15 @@
        "last": "2026-11-23",
        "cc": "GB",
        "city": null
+      },
+      {
+       "name": "Radio Plus",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "XK",
+       "city": "Pristina"
       },
       {
        "name": "Napoli Lounge",
@@ -4414,7 +4525,7 @@
       },
       {
        "name": "House Releases",
-       "position": 16,
+       "position": 19,
        "peak": 2,
        "peak_date": "2026-11-13",
        "added_at": "2026-11-07",
@@ -4422,7 +4533,7 @@
       },
       {
        "name": "Overall Top 100 Releases",
-       "position": 69,
+       "position": 85,
        "peak": 3,
        "peak_date": "2026-11-13",
        "added_at": "2026-11-07",
@@ -4430,7 +4541,7 @@
       },
       {
        "name": "Staff Picks: House",
-       "position": 21,
+       "position": 30,
        "peak": 1,
        "peak_date": "2026-11-13",
        "added_at": "2026-11-13",
@@ -4462,6 +4573,36 @@
       }
      ],
      "dj_charts": [
+      {
+       "name": "“I Wanna Be” Chart",
+       "owner": "KellyCappuccio",
+       "position": 1,
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Good Enough - Chart",
+       "owner": "Maga",
+       "position": 6,
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Surrender Chart",
+       "owner": "Jay Baldwin",
+       "position": 6,
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Good Enough Chart",
+       "owner": "Sean Doron",
+       "position": 8,
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Good Enough - Chart",
+       "owner": "Maga",
+       "position": 8,
+       "date": "2026-12-04"
+      },
       {
        "name": "November 2026 House Chart",
        "owner": "Red Sonya",
@@ -4607,7 +4748,7 @@
        "date": "2026-02-17"
       }
      ],
-     "dj_charts_total": 24
+     "dj_charts_total": 29
     },
     "soundcloud": {
      "editorial": [],
@@ -4617,10 +4758,10 @@
      "charts": [
       {
        "name": "House",
-       "position": 35,
+       "position": 54,
        "peak": 26,
        "peak_date": "2026-12-03",
-       "added_at": "2026-12-04",
+       "added_at": "2026-12-05",
        "removed_at": null
       },
       {
@@ -4670,6 +4811,18 @@
        "date": "2026-11-13"
       },
       {
+       "name": "Deetres Selects November 2026",
+       "owner": null,
+       "position": null,
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Surrender Chart",
+       "owner": null,
+       "position": null,
+       "date": "2026-12-04"
+      },
+      {
        "name": "December Chart 2026",
        "owner": null,
        "position": null,
@@ -4705,7 +4858,7 @@
   },
   "GBLV62609991": {
    "isrc": "GBLV62609991",
-   "synced_at": "2026-12-04T14:43:25+00:00",
+   "synced_at": "2026-12-05T15:31:17+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -4736,7 +4889,7 @@
      "id": "37i9dQZF1DXacX3REVaOqV",
      "name": "House Supreme",
      "artwork": "https://i.scdn.co/image/ab67706f00000002b69499cfbf7258b189df1b4e",
-     "followers": 499231,
+     "followers": 499242,
      "spans": [
       {
        "cc": "",
@@ -4752,7 +4905,7 @@
      "id": "3lk0oO9FXemt7o3MsCDEGQ",
      "name": "House Music",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acf6752453e64e8b07bfeaf16c",
-     "followers": 105554,
+     "followers": 105550,
      "spans": [
       {
        "cc": "",
@@ -4768,7 +4921,7 @@
      "id": "5rvC6qEvW1Sc78gOjqsB0N",
      "name": "Dance Hits",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb15c17194f3807b64568eb435",
-     "followers": 101432,
+     "followers": 101427,
      "spans": [
       {
        "cc": "",
@@ -4784,13 +4937,13 @@
      "id": "08M2kTqmlPNHygrNfrZJuQ",
      "name": "Defected Radio",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbd1a7920bc1a434571ca4a456",
-     "followers": 63022,
+     "followers": 63025,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 6
+       "position": 30
       }
      ],
      "kind": "independent"
@@ -4816,7 +4969,7 @@
      "id": "6p0Mwh0aQUxt1VeFq3YnaD",
      "name": "HOUSE MUSIC BRO",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbcf884a31b26ff21ce202f023",
-     "followers": 21116,
+     "followers": 21114,
      "spans": [
       {
        "cc": "",
@@ -4831,8 +4984,8 @@
      "dsp": "spotify",
      "id": "0Q4JvzeT0q3FLsj5fqffMV",
      "name": "Beatport Top 100 - Today",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb13eefd3fa0824de200fa2ba3",
-     "followers": 20037,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac13eefd3fa0824de200fa2ba3",
+     "followers": 20031,
      "spans": [
       {
        "cc": "",
@@ -4848,13 +5001,13 @@
      "id": "3MZYtB7bu6aLkt0XLMIzkg",
      "name": "DANCE FLOOR ESSENTIALS",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe3d273e123356928f0ef6fff",
-     "followers": 16806,
+     "followers": 16817,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-06",
        "removed_at": null,
-       "position": 68
+       "position": 69
       }
      ],
      "kind": "independent"
@@ -4863,8 +5016,8 @@
      "dsp": "spotify",
      "id": "0IdoU14c3Zyj7a4wwUkGgU",
      "name": "Afro House & Melodic Ibiza 2026  🌴🌞",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb4b52ca229d36ec8e00bce4a8",
-     "followers": 14911,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb4b52ca229d36ec8e00bce4a8",
+     "followers": 14910,
      "spans": [
       {
        "cc": "",
@@ -4879,14 +5032,14 @@
      "dsp": "spotify",
      "id": "48cE3B9k3B64cfHAIXSouV",
      "name": "Best Tech House",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb0c039d3cbaef2e45f0c0f9b4",
-     "followers": 12246,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0c039d3cbaef2e45f0c0f9b4",
+     "followers": 12245,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-08",
        "removed_at": null,
-       "position": 32
+       "position": 35
       }
      ],
      "kind": "independent"
@@ -4933,8 +5086,8 @@
       {
        "cc": "",
        "added_at": "2026-11-07",
-       "removed_at": null,
-       "position": 40
+       "removed_at": "2026-12-04",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -4960,7 +5113,7 @@
      "id": "2pJ9oH9EUzrt5yKKQTelyf",
      "name": "Cécille Records",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb603141bb50ef3e189d0c569d",
-     "followers": 5298,
+     "followers": 5300,
      "spans": [
       {
        "cc": "",
@@ -4982,7 +5135,7 @@
        "cc": "",
        "added_at": "2026-11-21",
        "removed_at": null,
-       "position": 12
+       "position": 19
       }
      ],
      "kind": "independent"
@@ -4992,7 +5145,7 @@
      "id": "6y2lzvgWWUmoHvSWsF3zel",
      "name": "New Dance Music Friday’s",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9b6135b638f71acc04aef955",
-     "followers": 4434,
+     "followers": 4431,
      "spans": [
       {
        "cc": "",
@@ -5039,14 +5192,30 @@
      "dsp": "spotify",
      "id": "4ls8IrETPU4Ag7rYNN3UYk",
      "name": "New Music Friday Cratediggers",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8cd818dafdbbcbba9109a583",
-     "followers": 3144,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac8cd818dafdbbcbba9109a583",
+     "followers": 3146,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-06",
        "removed_at": "2026-11-20",
        "position": null
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0EaZQFxDGI96xHzi87LKwG",
+     "name": "Bailar como forma de supervivencia",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1fc7d4be28cfab95daf067c3",
+     "followers": 2281,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 75
       }
      ],
      "kind": "independent"
@@ -5071,7 +5240,7 @@
      "dsp": "spotify",
      "id": "4SYp6yeDnsuJeU0PesnX2S",
      "name": "We Dance Electronic",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf3b1f9bedcc5702b87daf562",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbf3b1f9bedcc5702b87daf562",
      "followers": 2210,
      "spans": [
       {
@@ -5103,14 +5272,14 @@
      "dsp": "spotify",
      "id": "3fX8nep9Gsg5W5FIO8pgvz",
      "name": "Riot EDM | EDM & House Music | New Music Friday 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb476e6465ab893ee97a1d56fc",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac476e6465ab893ee97a1d56fc",
      "followers": 2025,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-06",
        "removed_at": null,
-       "position": 132
+       "position": 139
       }
      ],
      "kind": "independent"
@@ -5126,7 +5295,7 @@
        "cc": "",
        "added_at": "2026-11-06",
        "removed_at": null,
-       "position": 147
+       "position": 148
       }
      ],
      "kind": "independent"
@@ -5135,7 +5304,7 @@
      "dsp": "spotify",
      "id": "43eTGWdvxSOpyfacuGnpAR",
      "name": "Kappa FuturFestival 2026 - KFF",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb3ec78652772fc6c4d2f4af47",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3ec78652772fc6c4d2f4af47",
      "followers": 1774,
      "spans": [
       {
@@ -5151,8 +5320,8 @@
      "dsp": "spotify",
      "id": "2KQIkjH9YHSa88ibUACuf5",
      "name": "NEW WEEKLY EDM 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb89e70253696d6275969d83c2",
-     "followers": 1158,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb450d07ef04c7496b04657779",
+     "followers": 1157,
      "spans": [
       {
        "cc": "",
@@ -5168,7 +5337,7 @@
      "id": "25s0s7WfLCw9T5ulU8hgPq",
      "name": "Fresh House Friday 2026 | Defected, Toolroom, Glitterbox, House, Disco House, Tech House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe81a1e8ca08d49bece67c4e1",
-     "followers": 992,
+     "followers": 994,
      "spans": [
       {
        "cc": "",
@@ -5184,7 +5353,7 @@
      "id": "7xA3JqaWV50TxgOzUaFd6l",
      "name": "Mason Collective // TMC Selects",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbbb895595d9b717ef629dd583",
-     "followers": 950,
+     "followers": 951,
      "spans": [
       {
        "cc": "",
@@ -5216,7 +5385,7 @@
      "id": "4oSb4FTBs7qiU8fvyyEDzo",
      "name": "Jackin Bullets",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbfa1875293ad5dac1e5fe82d8",
-     "followers": 678,
+     "followers": 679,
      "spans": [
       {
        "cc": "",
@@ -5231,14 +5400,14 @@
      "dsp": "spotify",
      "id": "1zALlTwFhcu0vt7wnSGWhd",
      "name": "Traxsource Top 100 - Tech House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac8621f17e9351146313620da8",
-     "followers": 665,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac0f0e6eb3697aa140744f5cb6",
+     "followers": 666,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-23",
        "removed_at": null,
-       "position": 3
+       "position": 8
       }
      ],
      "kind": "independent"
@@ -5270,7 +5439,7 @@
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 16
+       "position": 21
       }
      ],
      "kind": "independent"
@@ -5279,14 +5448,14 @@
      "dsp": "spotify",
      "id": "4gKJuJsuC9pEFgPnDxm66n",
      "name": "Mosoo Selects",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac69a8f3134efbff1b3443a6f2",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac69a8f3134efbff1b3443a6f2",
      "followers": 453,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-11",
        "removed_at": null,
-       "position": 30
+       "position": 45
       }
      ],
      "kind": "independent"
@@ -5296,7 +5465,7 @@
      "id": "3hMyWaOxg31s0LBv1qaXBB",
      "name": "Diego’s NMF",
      "artwork": "https://mosaic.scdn.co/1280/ab67616d0000b2733cb3f4fe14b693409521fe37ab67616d0000b2737d469caf7aa59c87d1286b62ab67616d0000b273b7d6f799a9815d0fadb81b62ab67616d0000b273c0f991cf3c168a121d6978be",
-     "followers": 441,
+     "followers": 442,
      "spans": [
       {
        "cc": "",
@@ -5318,7 +5487,7 @@
        "cc": "",
        "added_at": "2026-11-08",
        "removed_at": null,
-       "position": 16
+       "position": 17
       }
      ],
      "kind": "independent"
@@ -5327,14 +5496,14 @@
      "dsp": "spotify",
      "id": "22KwMxtrIfgsdWlUqGDujM",
      "name": "Beatport Top 100 - Jackin House",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ace34e05e2d6b8d6166cba2e05",
-     "followers": 434,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ace8910ff3705b2e25641ef735",
+     "followers": 436,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-08",
        "removed_at": null,
-       "position": 1
+       "position": 2
       }
      ],
      "kind": "independent"
@@ -5343,14 +5512,14 @@
      "dsp": "spotify",
      "id": "4APZDbkZrNEt9WPJrRM6H1",
      "name": "Traxsource Top 100 - Global",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac660a7292095587f951a084ca",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac100fb979637b4c9017eea7b3",
      "followers": 317,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-02",
-       "removed_at": null,
-       "position": 69
+       "removed_at": "2026-12-04",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -5424,7 +5593,7 @@
      "id": "3wn4YcnOG8SLmrsGJc4TTe",
      "name": "Tech House & House 2026 | ALXB Records Selection⁠",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1aba74664f118931f9f4457d",
-     "followers": 221,
+     "followers": 222,
      "spans": [
       {
        "cc": "",
@@ -5446,7 +5615,7 @@
        "cc": "",
        "added_at": "2026-11-15",
        "removed_at": null,
-       "position": 1
+       "position": 2
       }
      ],
      "kind": "independent"
@@ -5563,8 +5732,13 @@
     },
     {
      "date": "2026-12-04",
+     "daily": 685,
+     "total": 15343
+    },
+    {
+     "date": "2026-12-05",
      "daily": null,
-     "total": 14658
+     "total": 15343
     }
    ],
    "shazams": [
@@ -5640,8 +5814,13 @@
     },
     {
      "date": "2026-12-04",
+     "daily": 94,
+     "total": 2954
+    },
+    {
+     "date": "2026-12-05",
      "daily": null,
-     "total": 1477
+     "total": 1537
     }
    ],
    "more": {
@@ -5718,6 +5897,11 @@
      },
      {
       "date": "2026-12-04",
+      "daily": null,
+      "total": 2
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
       "total": 2
      }
@@ -5842,6 +6026,11 @@
       "date": "2026-12-04",
       "daily": null,
       "total": 760
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 760
      }
     ],
     "yt_views": [
@@ -5917,8 +6106,13 @@
      },
      {
       "date": "2026-12-04",
+      "daily": 70,
+      "total": 967
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
-      "total": 897
+      "total": 967
      }
     ],
     "dj_supports": [
@@ -6206,6 +6400,11 @@
       "date": "2026-12-04",
       "daily": null,
       "total": 16
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 16
      }
     ],
     "radio_plays": [
@@ -6281,8 +6480,13 @@
      },
      {
       "date": "2026-12-04",
+      "daily": 7,
+      "total": 158
+     },
+     {
+      "date": "2026-12-05",
       "daily": 4,
-      "total": 155
+      "total": 162
      }
     ],
     "radio_stations": [
@@ -6358,8 +6562,13 @@
      },
      {
       "date": "2026-12-04",
-      "daily": 2,
-      "total": 87
+      "daily": 4,
+      "total": 89
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 89
      }
     ]
    },
@@ -6370,14 +6579,14 @@
       "dj": "Nemono",
       "type": "Radio Show / Podcast",
       "date": "2026-12-02",
-      "views": 19
+      "views": 20
      },
      {
       "name": "Clapcast 593",
       "dj": "Claptone",
       "type": "Radio Show / Podcast",
       "date": "2026-11-27",
-      "views": 145
+      "views": 177
      },
      {
       "name": "TecHouse Legacy Episode 45, Germany",
@@ -6391,49 +6600,49 @@
       "dj": "Curtis Jay",
       "type": "Radio Show / Podcast",
       "date": "2026-11-20",
-      "views": 27
+      "views": 28
      },
      {
       "name": "Urbana Radio Show 761",
       "dj": "David Penn",
       "type": "Radio Show / Podcast",
       "date": "2026-11-20",
-      "views": 151
+      "views": 154
      },
      {
       "name": "Defected Radio Show 541",
       "dj": "Rimarkable",
       "type": "Radio Show / Podcast",
       "date": "2026-11-20",
-      "views": 173
+      "views": 175
      },
      {
       "name": "XXX Radio 215",
       "dj": "Mau P",
       "type": "Radio Show / Podcast",
       "date": "2026-11-20",
-      "views": 377
+      "views": 381
      },
      {
       "name": "Friday Night Dance Party",
       "dj": "Curtis Jay",
       "type": "Radio Show / Podcast",
       "date": "2026-11-13",
-      "views": 54
+      "views": 55
      },
      {
       "name": "Klod Presents Contatto House #268",
       "dj": "Klod",
       "type": "Radio Show / Podcast",
       "date": "2026-11-13",
-      "views": 40
+      "views": 41
      },
      {
       "name": "Punx Up The Volume 706",
       "dj": "MOGUAI",
       "type": "Radio Show / Podcast",
       "date": "2026-11-12",
-      "views": 103
+      "views": 104
      },
      {
       "name": "House of Zulu Podcast 252",
@@ -6454,7 +6663,7 @@
       "dj": "Solardo",
       "type": "Radio Show / Podcast",
       "date": "2026-10-23",
-      "views": 132
+      "views": 133
      },
      {
       "name": "Defected Radio Show 536",
@@ -6468,22 +6677,22 @@
       "dj": "Sam Divine",
       "type": "Club Set",
       "date": "2026-09-23",
-      "views": 260
+      "views": 268
      },
      {
       "name": "Bodega Robinson, Entre Rios Concordia, Argentina",
       "dj": "Hector Couto",
       "type": "Promo",
       "date": "2026-09-18",
-      "views": 80
+      "views": 82
      }
     ],
     "dj_total": 16,
     "dj_unique": 14,
     "tracklist_charts": [],
     "radio": {
-     "plays": 155,
-     "stations_total": 87,
+     "plays": 162,
+     "stations_total": 89,
      "stations": [
       {
        "name": "Future Groove",
@@ -6504,6 +6713,15 @@
        "city": null
       },
       {
+       "name": "Dance.FM",
+       "type": "Airplay Radio",
+       "plays": 4,
+       "first": "2026-11-21",
+       "last": "2026-12-05",
+       "cc": "NL",
+       "city": "Amsterdam"
+      },
+      {
        "name": "Ibiza Global Radio",
        "type": "Airplay Radio",
        "plays": 4,
@@ -6520,6 +6738,15 @@
        "last": "2026-12-03",
        "cc": "ES",
        "city": "Valencia"
+      },
+      {
+       "name": "Mambo Radio Ibiza",
+       "type": "Digital Radio",
+       "plays": 4,
+       "first": "2026-11-23",
+       "last": "2026-12-04",
+       "cc": "ES",
+       "city": null
       },
       {
        "name": "Vibe Nation",
@@ -6567,15 +6794,6 @@
        "city": null
       },
       {
-       "name": "Dance.FM",
-       "type": "Airplay Radio",
-       "plays": 3,
-       "first": "2026-11-21",
-       "last": "2026-11-29",
-       "cc": "NL",
-       "city": "Amsterdam"
-      },
-      {
        "name": "Radio Party Groove",
        "type": "Airplay Radio",
        "plays": 3,
@@ -6603,15 +6821,6 @@
        "city": "Berlin"
       },
       {
-       "name": "Mambo Radio Ibiza",
-       "type": "Digital Radio",
-       "plays": 3,
-       "first": "2026-11-23",
-       "last": "2026-11-28",
-       "cc": "ES",
-       "city": null
-      },
-      {
        "name": "Cool FM XBEAT",
        "type": "Airplay Radio",
        "plays": 3,
@@ -6619,6 +6828,15 @@
        "last": "2026-11-25",
        "cc": "HU",
        "city": "Budapest"
+      },
+      {
+       "name": "Plexus Radio - DanceFM",
+       "type": "Digital Radio",
+       "plays": 3,
+       "first": "2026-11-21",
+       "last": "2026-12-05",
+       "cc": "ES",
+       "city": null
       },
       {
        "name": "Radio Party Groove",
@@ -6765,6 +6983,15 @@
        "city": null
       },
       {
+       "name": "Studio 100",
+       "type": "Digital Radio",
+       "plays": 2,
+       "first": "2026-12-04",
+       "last": "2026-12-05",
+       "cc": "IT",
+       "city": "Taranto"
+      },
+      {
        "name": "Noite FM",
        "type": "Digital Radio",
        "plays": 2,
@@ -6792,6 +7019,15 @@
        "city": null
       },
       {
+       "name": "Radio InPuglia 92.3",
+       "type": "Airplay Radio",
+       "plays": 2,
+       "first": "2026-12-04",
+       "last": "2026-12-05",
+       "cc": "IT",
+       "city": null
+      },
+      {
        "name": "JDK Radio",
        "type": "Digital Radio",
        "plays": 2,
@@ -6806,15 +7042,6 @@
        "plays": 2,
        "first": "2026-11-22",
        "last": "2026-11-24",
-       "cc": "ES",
-       "city": null
-      },
-      {
-       "name": "Plexus Radio - DanceFM",
-       "type": "Digital Radio",
-       "plays": 2,
-       "first": "2026-11-21",
-       "last": "2026-11-22",
        "cc": "ES",
        "city": null
       },
@@ -6981,6 +7208,15 @@
        "city": "Prague"
       },
       {
+       "name": "Radio Castelldefels",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "ES",
+       "city": "Barcelona"
+      },
+      {
        "name": "Silver Music Radio",
        "type": "Digital Radio",
        "plays": 1,
@@ -7098,15 +7334,6 @@
        "city": "Charleroi"
       },
       {
-       "name": "Studio 100",
-       "type": "Digital Radio",
-       "plays": 1,
-       "first": "2026-12-04",
-       "last": "2026-12-04",
-       "cc": "IT",
-       "city": "Taranto"
-      },
-      {
        "name": "Radio FG",
        "type": "Digital Radio",
        "plays": 1,
@@ -7141,15 +7368,6 @@
        "last": "2026-11-22",
        "cc": "RO",
        "city": "Bucharest"
-      },
-      {
-       "name": "Radio InPuglia 92.3",
-       "type": "Airplay Radio",
-       "plays": 1,
-       "first": "2026-12-04",
-       "last": "2026-12-04",
-       "cc": "IT",
-       "city": null
       },
       {
        "name": "Radio Silver",
@@ -7233,6 +7451,15 @@
        "city": null
       },
       {
+       "name": "X-Clusief FM",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "NL",
+       "city": null
+      },
+      {
        "name": "Antenna Web la Vella",
        "type": "Digital Radio",
        "plays": 1,
@@ -7298,7 +7525,7 @@
       },
       {
        "name": "House Releases",
-       "position": 16,
+       "position": 19,
        "peak": 2,
        "peak_date": "2026-11-13",
        "added_at": "2026-11-07",
@@ -7306,7 +7533,7 @@
       },
       {
        "name": "Overall Top 100 Releases",
-       "position": 69,
+       "position": 85,
        "peak": 3,
        "peak_date": "2026-11-13",
        "added_at": "2026-11-07",
@@ -7314,7 +7541,7 @@
       },
       {
        "name": "Staff Picks: House",
-       "position": 21,
+       "position": 30,
        "peak": 1,
        "peak_date": "2026-11-13",
        "added_at": "2026-11-13",
@@ -7519,10 +7746,10 @@
      "charts": [
       {
        "name": "Tech House",
-       "position": 9,
+       "position": 8,
        "peak": 3,
        "peak_date": "2026-12-02",
-       "added_at": "2026-12-04",
+       "added_at": "2026-12-05",
        "removed_at": null
       },
       {
@@ -7586,6 +7813,12 @@
        "date": "2026-11-24"
       },
       {
+       "name": "Ready For It Chart",
+       "owner": null,
+       "position": null,
+       "date": "2026-12-04"
+      },
+      {
        "name": "NJ Strange's Turn Up The Heat To 11' Jackin House' Weekend Fever Chart Nov 13th 2026",
        "owner": null,
        "position": null,
@@ -7602,6 +7835,12 @@
        "owner": null,
        "position": null,
        "date": "2026-11-21"
+      },
+      {
+       "name": "Be With Me Chart",
+       "owner": null,
+       "position": null,
+       "date": "2026-12-04"
       },
       {
        "name": "WHERE THE PEOLPE MEET  DIRTY GROOVE VOL.1",
@@ -7646,6 +7885,12 @@
        "date": "2026-11-27"
       },
       {
+       "name": "NJ Strange's Turn Up The Heat To 11' Jackin House' Weekend Fever Chart Dec 04th 2026",
+       "owner": null,
+       "position": null,
+       "date": "2026-12-04"
+      },
+      {
        "name": "Top 100 Tech House of November 2026",
        "owner": null,
        "position": null,
@@ -7669,7 +7914,7 @@
   },
   "GBLV62609992": {
    "isrc": "GBLV62609992",
-   "synced_at": "2026-12-04T14:43:31+00:00",
+   "synced_at": "2026-12-05T15:31:22+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -7699,7 +7944,7 @@
      "id": "3lk0oO9FXemt7o3MsCDEGQ",
      "name": "House Music",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acf6752453e64e8b07bfeaf16c",
-     "followers": 105554,
+     "followers": 105550,
      "spans": [
       {
        "cc": "",
@@ -7715,13 +7960,13 @@
      "id": "3MZYtB7bu6aLkt0XLMIzkg",
      "name": "DANCE FLOOR ESSENTIALS",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe3d273e123356928f0ef6fff",
-     "followers": 16806,
+     "followers": 16817,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-06",
        "removed_at": null,
-       "position": 74
+       "position": 75
       }
      ],
      "kind": "independent"
@@ -7731,7 +7976,7 @@
      "id": "62KiKNR3j2xuiYIZCAtz9F",
      "name": "Run Club",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb050a49c4c79b9209f6531bb2",
-     "followers": 10944,
+     "followers": 10951,
      "spans": [
       {
        "cc": "",
@@ -7762,8 +8007,8 @@
      "dsp": "spotify",
      "id": "7AW2k6LNqmOACWfkxi9gzs",
      "name": "Future Sounds - Tech House / Melodic Techno",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb352758e277cba8457461b4bc",
-     "followers": 9804,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb352758e277cba8457461b4bc",
+     "followers": 9798,
      "spans": [
       {
        "cc": "",
@@ -7800,8 +8045,8 @@
       {
        "cc": "",
        "added_at": "2026-11-07",
-       "removed_at": null,
-       "position": 41
+       "removed_at": "2026-12-04",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -7817,7 +8062,7 @@
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 2
+       "position": 14
       }
      ],
      "kind": "independent"
@@ -7827,7 +8072,7 @@
      "id": "2pJ9oH9EUzrt5yKKQTelyf",
      "name": "Cécille Records",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb603141bb50ef3e189d0c569d",
-     "followers": 5298,
+     "followers": 5300,
      "spans": [
       {
        "cc": "",
@@ -7843,7 +8088,7 @@
      "id": "6y2lzvgWWUmoHvSWsF3zel",
      "name": "New Dance Music Friday’s",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9b6135b638f71acc04aef955",
-     "followers": 4434,
+     "followers": 4431,
      "spans": [
       {
        "cc": "",
@@ -7874,8 +8119,8 @@
      "dsp": "spotify",
      "id": "0mpX2EakDLmFjifuh1fQKU",
      "name": "Beatport Top 100 - House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf08637e2c231821f872ae24a",
-     "followers": 3599,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbad022afc9ac034aebd181562",
+     "followers": 3603,
      "spans": [
       {
        "cc": "",
@@ -7890,8 +8135,8 @@
      "dsp": "spotify",
      "id": "4ls8IrETPU4Ag7rYNN3UYk",
      "name": "New Music Friday Cratediggers",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8cd818dafdbbcbba9109a583",
-     "followers": 3144,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac8cd818dafdbbcbba9109a583",
+     "followers": 3146,
      "spans": [
       {
        "cc": "",
@@ -7906,14 +8151,14 @@
      "dsp": "spotify",
      "id": "79Y8hnlewu9LeLNUWcU1BC",
      "name": "Disco Party 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8dcef906554aab9e93895159",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb8dcef906554aab9e93895159",
      "followers": 2772,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-07",
        "removed_at": null,
-       "position": 17
+       "position": 19
       }
      ],
      "kind": "independent"
@@ -7922,7 +8167,7 @@
      "dsp": "spotify",
      "id": "0irGLnETxYWuDlNbGG47m7",
      "name": "AIRBEAT ONE 2027 ✭ Deeper",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac1631684b153dd4459cdbbd61",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1631684b153dd4459cdbbd61",
      "followers": 2382,
      "spans": [
       {
@@ -7954,7 +8199,7 @@
      "dsp": "spotify",
      "id": "4SYp6yeDnsuJeU0PesnX2S",
      "name": "We Dance Electronic",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf3b1f9bedcc5702b87daf562",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbf3b1f9bedcc5702b87daf562",
      "followers": 2210,
      "spans": [
       {
@@ -7970,14 +8215,14 @@
      "dsp": "spotify",
      "id": "3fX8nep9Gsg5W5FIO8pgvz",
      "name": "Riot EDM | EDM & House Music | New Music Friday 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb476e6465ab893ee97a1d56fc",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac476e6465ab893ee97a1d56fc",
      "followers": 2025,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-06",
        "removed_at": null,
-       "position": 134
+       "position": 141
       }
      ],
      "kind": "independent"
@@ -7993,7 +8238,7 @@
        "cc": "",
        "added_at": "2026-11-06",
        "removed_at": null,
-       "position": 149
+       "position": 150
       }
      ],
      "kind": "independent"
@@ -8002,14 +8247,14 @@
      "dsp": "spotify",
      "id": "1nQ5QZnLwYstFQ36MmghjU",
      "name": "Sunice Festival 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba56a042d248c60b723a95c9e",
-     "followers": 1796,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebba56a042d248c60b723a95c9e",
+     "followers": 1797,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-08",
        "removed_at": null,
-       "position": 52
+       "position": 57
       }
      ],
      "kind": "independent"
@@ -8018,7 +8263,7 @@
      "dsp": "spotify",
      "id": "43eTGWdvxSOpyfacuGnpAR",
      "name": "Kappa FuturFestival 2026 - KFF",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb3ec78652772fc6c4d2f4af47",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3ec78652772fc6c4d2f4af47",
      "followers": 1774,
      "spans": [
       {
@@ -8034,8 +8279,8 @@
      "dsp": "spotify",
      "id": "2KQIkjH9YHSa88ibUACuf5",
      "name": "NEW WEEKLY EDM 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb89e70253696d6275969d83c2",
-     "followers": 1158,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb450d07ef04c7496b04657779",
+     "followers": 1157,
      "spans": [
       {
        "cc": "",
@@ -8051,7 +8296,7 @@
      "id": "40Shfv6HvfAWRIKr2GnZfT",
      "name": "FLANEUR | thinking out loud..",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb275277e890bcc3eed5ac5ee9",
-     "followers": 1055,
+     "followers": 1052,
      "spans": [
       {
        "cc": "",
@@ -8067,7 +8312,7 @@
      "id": "0Xwt1eC1hU0BNnRus7g9PN",
      "name": "Let's Play House Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb923b3312234796832bac2c19",
-     "followers": 905,
+     "followers": 908,
      "spans": [
       {
        "cc": "",
@@ -8083,7 +8328,7 @@
      "id": "3hMyWaOxg31s0LBv1qaXBB",
      "name": "Diego’s NMF",
      "artwork": "https://mosaic.scdn.co/1280/ab67616d0000b2733cb3f4fe14b693409521fe37ab67616d0000b2737d469caf7aa59c87d1286b62ab67616d0000b273b7d6f799a9815d0fadb81b62ab67616d0000b273c0f991cf3c168a121d6978be",
-     "followers": 441,
+     "followers": 442,
      "spans": [
       {
        "cc": "",
@@ -8098,7 +8343,7 @@
      "dsp": "spotify",
      "id": "3qy0JJrgztMn2HMkEZyk1o",
      "name": "The Record Box | House & Tech House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbddd9de65f4a6cf7dce89f119",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbddd9de65f4a6cf7dce89f119",
      "followers": 318,
      "spans": [
       {
@@ -8304,8 +8549,13 @@
     },
     {
      "date": "2026-12-04",
+     "daily": 190,
+     "total": 7404
+    },
+    {
+     "date": "2026-12-05",
      "daily": null,
-     "total": 7214
+     "total": 7404
     }
    ],
    "shazams": [
@@ -8428,6 +8678,11 @@
      "date": "2026-12-04",
      "daily": 3,
      "total": 513
+    },
+    {
+     "date": "2026-12-05",
+     "daily": 18,
+     "total": 531
     }
    ],
    "more": {
@@ -8474,6 +8729,11 @@
      },
      {
       "date": "2026-12-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
       "total": 1
      }
@@ -8601,8 +8861,13 @@
      },
      {
       "date": "2026-12-04",
+      "daily": 3,
+      "total": 340
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
-      "total": 337
+      "total": 340
      }
     ],
     "dj_supports": [
@@ -8890,6 +9155,11 @@
       "date": "2026-12-04",
       "daily": 0,
       "total": 15
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 15
      }
     ],
     "radio_plays": [
@@ -8995,13 +9265,18 @@
      },
      {
       "date": "2026-12-03",
-      "daily": 0,
+      "daily": 2,
       "total": 90
      },
      {
       "date": "2026-12-04",
-      "daily": 0,
-      "total": 91
+      "daily": 2,
+      "total": 94
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 1,
+      "total": 95
      }
     ],
     "radio_stations": [
@@ -9107,13 +9382,18 @@
      },
      {
       "date": "2026-12-03",
-      "daily": null,
+      "daily": 0,
       "total": 52
      },
      {
       "date": "2026-12-04",
+      "daily": 0,
+      "total": 53
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
-      "total": 52
+      "total": 53
      }
     ]
    },
@@ -9124,28 +9404,28 @@
       "dj": "Crystal Waters",
       "type": "Radio Show / Podcast",
       "date": "2026-12-04",
-      "views": 11
+      "views": 18
      },
      {
       "name": "HouseU Radio #008",
       "dj": "HouseU Records",
       "type": "Promo",
       "date": "2026-11-27",
-      "views": 61
+      "views": 62
      },
      {
       "name": "Straight From The Record Box",
       "dj": "Danny Rhys",
       "type": "Radio Show / Podcast",
       "date": "2026-11-26",
-      "views": 52
+      "views": 53
      },
      {
       "name": "My House Is Your House 428",
       "dj": "Gabriele Ranucci",
       "type": "Radio Show / Podcast",
       "date": "2026-11-26",
-      "views": 16
+      "views": 17
      },
      {
       "name": "Shake The Tree Radio Show 95",
@@ -9166,7 +9446,7 @@
       "dj": "Valmer",
       "type": "Radio Show / Podcast",
       "date": "2026-11-20",
-      "views": 44
+      "views": 45
      },
      {
       "name": "FILVEN Sessions 044",
@@ -9180,28 +9460,28 @@
       "dj": "Country Club Martini Crew",
       "type": "Radio Show / Podcast",
       "date": "2026-11-19",
-      "views": 38
+      "views": 42
      },
      {
       "name": "Radio 1's Future Dance",
       "dj": "Sarah Story, Beave",
       "type": "Radio Show / Podcast",
       "date": "2026-11-13",
-      "views": 102
+      "views": 104
      },
      {
       "name": "HouseU Radio #007",
       "dj": "HouseU Records",
       "type": "Promo",
       "date": "2026-11-13",
-      "views": 82
+      "views": 83
      },
      {
       "name": "Radio 1's Future Dance",
       "dj": "Sarah Story, Papa Nugs",
       "type": "Radio Show / Podcast",
       "date": "2026-11-06",
-      "views": 101
+      "views": 103
      },
      {
       "name": "Data Transmission Spotlight Mix",
@@ -9222,16 +9502,34 @@
       "dj": "Hector Couto",
       "type": "Promo",
       "date": "2026-09-18",
-      "views": 80
+      "views": 82
      }
     ],
     "dj_total": 15,
     "dj_unique": 14,
     "tracklist_charts": [],
     "radio": {
-     "plays": 91,
-     "stations_total": 52,
+     "plays": 95,
+     "stations_total": 53,
      "stations": [
+      {
+       "name": "JOY 94.9 FM",
+       "type": "Airplay Radio",
+       "plays": 4,
+       "first": "2026-11-13",
+       "last": "2026-12-04",
+       "cc": "AU",
+       "city": "Melbourne"
+      },
+      {
+       "name": "Joy 94.9",
+       "type": "Airplay Radio",
+       "plays": 4,
+       "first": "2026-11-13",
+       "last": "2026-12-04",
+       "cc": "AU",
+       "city": "Melbourne"
+      },
       {
        "name": "Radio Party Groove",
        "type": "Airplay Radio",
@@ -9305,15 +9603,6 @@
        "city": "Sofia"
       },
       {
-       "name": "JOY 94.9 FM",
-       "type": "Airplay Radio",
-       "plays": 3,
-       "first": "2026-11-13",
-       "last": "2026-11-27",
-       "cc": "AU",
-       "city": "Melbourne"
-      },
-      {
        "name": "Gaydio Edinburgh",
        "type": "Airplay Radio",
        "plays": 3,
@@ -9348,15 +9637,6 @@
        "last": "2026-11-23",
        "cc": "RU",
        "city": null
-      },
-      {
-       "name": "Joy 94.9",
-       "type": "Airplay Radio",
-       "plays": 3,
-       "first": "2026-11-13",
-       "last": "2026-11-27",
-       "cc": "AU",
-       "city": "Melbourne"
       },
       {
        "name": "Radio Monaco",
@@ -9411,6 +9691,15 @@
        "last": "2026-11-22",
        "cc": "GB",
        "city": "London"
+      },
+      {
+       "name": "Clubland Radio UK",
+       "type": "Digital Radio",
+       "plays": 2,
+       "first": "2026-11-21",
+       "last": "2026-12-05",
+       "cc": "GB",
+       "city": null
       },
       {
        "name": "BPM Electro",
@@ -9521,6 +9810,15 @@
        "city": null
       },
       {
+       "name": "La Mega Costa del Sol",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "ES",
+       "city": "Málaga"
+      },
+      {
        "name": "Radio CFM",
        "type": "Airplay Radio",
        "plays": 1,
@@ -9573,15 +9871,6 @@
        "last": "2026-11-23",
        "cc": "AU",
        "city": "Melbourne"
-      },
-      {
-       "name": "Clubland Radio UK",
-       "type": "Digital Radio",
-       "plays": 1,
-       "first": "2026-11-21",
-       "last": "2026-11-21",
-       "cc": "GB",
-       "city": null
       },
       {
        "name": "RIN Radio Italia Network",
@@ -9719,7 +10008,7 @@
   },
   "SE3T62602701": {
    "isrc": "SE3T62602701",
-   "synced_at": "2026-12-04T14:43:37+00:00",
+   "synced_at": "2026-12-05T15:31:27+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -9751,8 +10040,8 @@
      "dsp": "spotify",
      "id": "5Udnh472z0CeexGPSpdIw9",
      "name": "Popular Party Songs 2027 🎉 ",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acdb498f5c41a5fc32db088c0e",
-     "followers": 732487,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097acdb498f5c41a5fc32db088c0e",
+     "followers": 732443,
      "spans": [
       {
        "cc": "",
@@ -9768,7 +10057,7 @@
      "id": "5rvC6qEvW1Sc78gOjqsB0N",
      "name": "Dance Hits",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb15c17194f3807b64568eb435",
-     "followers": 101432,
+     "followers": 101427,
      "spans": [
       {
        "cc": "",
@@ -9784,7 +10073,7 @@
      "id": "6n9ku24WgdidSEugbHD7sT",
      "name": "EDM DANCE HITS🔥2026🌞 FESTIVAL & CLUB VIBES",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb761e900a11c541212ea66b2c",
-     "followers": 68093,
+     "followers": 68100,
      "spans": [
       {
        "cc": "",
@@ -9800,7 +10089,7 @@
      "id": "52rap28FDiSGMxkrFZOia0",
      "name": "House Songs 🎉 Best Dance House 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb36e81808f3aefe6a9319c561",
-     "followers": 55106,
+     "followers": 55103,
      "spans": [
       {
        "cc": "",
@@ -9815,8 +10104,8 @@
      "dsp": "spotify",
      "id": "2ZMACy1lzHY6RXfZt9V6xS",
      "name": "Afro Hits 2026 ☀️🌴 Top 100 ☮️ ",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb4a463f513fdc629520b5d5e5",
-     "followers": 53171,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb4a463f513fdc629520b5d5e5",
+     "followers": 53315,
      "spans": [
       {
        "cc": "",
@@ -9831,14 +10120,14 @@
      "dsp": "spotify",
      "id": "3BsJymCvGFJrNYPt6Vy7cx",
      "name": "All About House 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb2abc4149a259f6e0357cc886",
-     "followers": 45748,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb2abc4149a259f6e0357cc886",
+     "followers": 45763,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-12",
        "removed_at": null,
-       "position": 41
+       "position": 43
       }
      ],
      "kind": "independent"
@@ -9848,13 +10137,13 @@
      "id": "7JHSHYiU3AuxrVnL1BeYzp",
      "name": "Car & Driving Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6774adffeb302e084f2da480",
-     "followers": 31562,
+     "followers": 31564,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
-       "position": 204
+       "position": 217
       }
      ],
      "kind": "independent"
@@ -9863,7 +10152,7 @@
      "dsp": "spotify",
      "id": "32hLUCH0B9At8gN9dBAkk8",
      "name": "Hybrid Trap Music 🔥 Gaming Playlist & Workout Radio | TVBOO Hot!",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb76e3038333ba6935f6fce385",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb76e3038333ba6935f6fce385",
      "followers": 31356,
      "spans": [
       {
@@ -9880,7 +10169,7 @@
      "id": "7JHfOdUVhOTLqSRglkp3aL",
      "name": "Hot New Dance 2026 | Let's Dance",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba7357da447864e909e397dc7",
-     "followers": 29763,
+     "followers": 29762,
      "spans": [
       {
        "cc": "",
@@ -9896,7 +10185,7 @@
      "id": "2Jd9mPosVnk90xWXMdyTrG",
      "name": "🦁️ The Lion's House ",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb15c2892e8be029b7162526a9",
-     "followers": 24566,
+     "followers": 24572,
      "spans": [
       {
        "cc": "",
@@ -9912,13 +10201,13 @@
      "id": "0VdiJdAETXf3BEJjQQnA0X",
      "name": "FUNKY DISCO HOUSE ",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe6d3c435a9ad8bcd5cab37f9",
-     "followers": 23334,
+     "followers": 23356,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-11",
        "removed_at": null,
-       "position": 65
+       "position": 68
       }
      ],
      "kind": "independent"
@@ -9926,9 +10215,9 @@
     {
      "dsp": "spotify",
      "id": "3SD4wXlBmWh2r8KVqwResR",
-     "name": "DANCE MUSIC SELECTION 2027 WWW.TRACK-SWAP.COM",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb41cf12133b3aa45f7e687173",
-     "followers": 23174,
+     "name": "DANCE MUSIC SELECTION 2027",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb41cf12133b3aa45f7e687173",
+     "followers": 23172,
      "spans": [
       {
        "cc": "",
@@ -9944,7 +10233,7 @@
      "id": "2BVJOntJOFkpZk7S9CvaOl",
      "name": "Start Me Up! Pre-drinks and Summer Party 🎉",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb31c4242b5b0b5755675a8fdf",
-     "followers": 22921,
+     "followers": 22926,
      "spans": [
       {
        "cc": "",
@@ -9992,13 +10281,13 @@
      "id": "5tkTcwEqlgLSalQnl11ZYE",
      "name": "Won't STOP dancing 🕺💃",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb13f46b6282d8822376a78ed9",
-     "followers": 20328,
+     "followers": 20347,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 38
+       "position": 41
       }
      ],
      "kind": "independent"
@@ -10024,13 +10313,13 @@
      "id": "6UoRPw77RjifgKdN7jB84h",
      "name": "Club House Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3eda70546ba7b0c657752138",
-     "followers": 18567,
+     "followers": 18569,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
-       "position": 197
+       "position": 214
       }
      ],
      "kind": "independent"
@@ -10040,13 +10329,13 @@
      "id": "1t6WIWuz8XXBk9Svkivme3",
      "name": "Car Music 2026 🚗🔊 - Bass Boosted EDM & Driving Hits",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6d5fb2e072cabe475e4d09f3",
-     "followers": 18116,
+     "followers": 18124,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 40
+       "position": 42
       }
      ],
      "kind": "independent"
@@ -10056,7 +10345,7 @@
      "id": "4KClLpDJJrLMoNFB1iEnL0",
      "name": "House Music Sounds",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbca4a1e0b33dc99399fa380b7",
-     "followers": 16847,
+     "followers": 16858,
      "spans": [
       {
        "cc": "",
@@ -10088,7 +10377,7 @@
      "id": "3IYpUC5bEQZ2dyCh7YW9VQ",
      "name": "House  Bangers - 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbad70faf93388c4a3021f5555",
-     "followers": 16025,
+     "followers": 16034,
      "spans": [
       {
        "cc": "",
@@ -10119,8 +10408,8 @@
      "dsp": "spotify",
      "id": "4xLGR5cEKvIkgNlgFdLgRo",
      "name": "Dance Party",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
-     "followers": 14864,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
+     "followers": 14867,
      "spans": [
       {
        "cc": "",
@@ -10136,7 +10425,7 @@
      "id": "4TQKONADJpzjAz77KouDYs",
      "name": "SUNSET GROOVES ☀️ | Golden Hour, Nu Disco & Feel Good",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6e3ecb82f9c1718dc09e5146",
-     "followers": 14576,
+     "followers": 14591,
      "spans": [
       {
        "cc": "",
@@ -10151,14 +10440,14 @@
      "dsp": "spotify",
      "id": "2tADTWeLSarHV9gmokldpp",
      "name": "SUMMER SUNSET | BEACH BAR 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ace73b6a071617f417e5c9cabd",
-     "followers": 10847,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe73b6a071617f417e5c9cabd",
+     "followers": 10865,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-12",
        "removed_at": null,
-       "position": 114
+       "position": 122
       }
      ],
      "kind": "independent"
@@ -10167,8 +10456,8 @@
      "dsp": "spotify",
      "id": "1boduaHVf4wBwCHeWge4UK",
      "name": "• Indie Dance • Nu Disco • Disco House | Electric Grooves",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc59a4c5fad5b684ae19c0506",
-     "followers": 10264,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbc59a4c5fad5b684ae19c0506",
+     "followers": 10273,
      "spans": [
       {
        "cc": "",
@@ -10183,8 +10472,8 @@
      "dsp": "spotify",
      "id": "7AW2k6LNqmOACWfkxi9gzs",
      "name": "Future Sounds - Tech House / Melodic Techno",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb352758e277cba8457461b4bc",
-     "followers": 9804,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb352758e277cba8457461b4bc",
+     "followers": 9798,
      "spans": [
       {
        "cc": "",
@@ -10231,8 +10520,8 @@
      "dsp": "spotify",
      "id": "7JfArlbY36KqstXVJFoJZB",
      "name": "New Dance Music Friday",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba9a4e3f1b728ead1a62ee998",
-     "followers": 9353,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebba9a4e3f1b728ead1a62ee998",
+     "followers": 9352,
      "spans": [
       {
        "cc": "",
@@ -10248,13 +10537,13 @@
      "id": "67qKV4gSyaWZ915Jbg7FKz",
      "name": "Electronic Sunshine 🌞",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb96cbf82d02ef8a1072318858",
-     "followers": 9284,
+     "followers": 9293,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-14",
        "removed_at": null,
-       "position": 15
+       "position": 16
       }
      ],
      "kind": "independent"
@@ -10279,8 +10568,8 @@
      "dsp": "spotify",
      "id": "4sNI1wtWMHAcjqqvsUftKD",
      "name": "club energy.",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbaaaa6f2b4f963a32d366728f",
-     "followers": 7984,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbaaaa6f2b4f963a32d366728f",
+     "followers": 7988,
      "spans": [
       {
        "cc": "",
@@ -10311,8 +10600,8 @@
      "dsp": "spotify",
      "id": "1KfUM7NO2ncFiCKD1jkiyu",
      "name": "☀️Vitamin D-eep House☀️",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc26b45f9b190f466c20b4faf",
-     "followers": 7376,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acc26b45f9b190f466c20b4faf",
+     "followers": 7379,
      "spans": [
       {
        "cc": "",
@@ -10325,10 +10614,26 @@
     },
     {
      "dsp": "spotify",
+     "id": "0fmotwQw3N67LHKsIHDYEf",
+     "name": "Sintezo Selection",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb32d8dd1beaa2fe00fae9ffd6",
+     "followers": 6590,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 8
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
      "id": "0lUKOoMgnzN4dQPc7HQH88",
      "name": "house music like you're in a vintage store",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb40249ddede8c3d1cb006d284",
-     "followers": 6487,
+     "followers": 6493,
      "spans": [
       {
        "cc": "",
@@ -10350,7 +10655,7 @@
        "cc": "",
        "added_at": "2026-11-14",
        "removed_at": null,
-       "position": 163
+       "position": 157
       }
      ],
      "kind": "independent"
@@ -10375,8 +10680,8 @@
      "dsp": "spotify",
      "id": "0OMa8hRgoAXdv79qPq1uHT",
      "name": "FM4 Sunny Side Up",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac18c983dc0ae91dd4fcc4e4eb",
-     "followers": 6008,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb18c983dc0ae91dd4fcc4e4eb",
+     "followers": 6010,
      "spans": [
       {
        "cc": "",
@@ -10389,16 +10694,32 @@
     },
     {
      "dsp": "spotify",
+     "id": "4a5T4knpVCtp43nAeT3yrd",
+     "name": "poolside house  🌴",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbbe106c8307ee39832a8e2f6d",
+     "followers": 5945,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-05",
+       "removed_at": null,
+       "position": 82
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
      "id": "5iaQbHAkvBj5mPAyLfyRNA",
      "name": "Melodic Dance",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbafdc1dfc1f9ecaf3f0051d9c",
-     "followers": 5890,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbafdc1dfc1f9ecaf3f0051d9c",
+     "followers": 5903,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-14",
        "removed_at": null,
-       "position": 27
+       "position": 28
       }
      ],
      "kind": "independent"
@@ -10408,7 +10729,7 @@
      "id": "1kRapSDBxv7TcooXtk7DxN",
      "name": "Jackin Disco House 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf901bdea42aa09a252f47003",
-     "followers": 5637,
+     "followers": 5644,
      "spans": [
       {
        "cc": "",
@@ -10430,7 +10751,7 @@
        "cc": "",
        "added_at": "2026-11-14",
        "removed_at": null,
-       "position": 83
+       "position": 87
       }
      ],
      "kind": "independent"
@@ -10439,8 +10760,8 @@
      "dsp": "spotify",
      "id": "3U9QEtfQ6xF2i3DKvb993u",
      "name": "DISCOTRONIC - 80' 90' HITS NU DISCO COVERS",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac4701de02df8fa7e736084265",
-     "followers": 5087,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb4701de02df8fa7e736084265",
+     "followers": 5117,
      "spans": [
       {
        "cc": "",
@@ -10455,8 +10776,8 @@
      "dsp": "spotify",
      "id": "4oajulPnFoNWjb2BX11gFc",
      "name": "Ibiza Deep House 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb2f3f2b8a617300c7b8bf4c5a",
-     "followers": 4710,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac2f3f2b8a617300c7b8bf4c5a",
+     "followers": 4711,
      "spans": [
       {
        "cc": "",
@@ -10472,7 +10793,7 @@
      "id": "0xL0da3SKLFpGXHZsHIlE5",
      "name": "Summer House Selection 2026🌊☀️",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb03193bf0c1b060a048d9e23c",
-     "followers": 4420,
+     "followers": 4416,
      "spans": [
       {
        "cc": "",
@@ -10487,8 +10808,8 @@
      "dsp": "spotify",
      "id": "3ZgCbUuFXCD9sAqmhnB9B8",
      "name": "Best Tech House and Electronic Dance Music 2026 #Party #Club #Festival #Music",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb27370623f3d5a4b17451c1cf",
-     "followers": 4183,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac27370623f3d5a4b17451c1cf",
+     "followers": 4182,
      "spans": [
       {
        "cc": "",
@@ -10520,7 +10841,7 @@
      "id": "4Sbeek087KWj6JzRlorjNB",
      "name": "Sunset Vibes",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb830b5eb402b3edb426f1da91",
-     "followers": 3284,
+     "followers": 3283,
      "spans": [
       {
        "cc": "",
@@ -10542,7 +10863,7 @@
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 49
+       "position": 41
       }
      ],
      "kind": "independent"
@@ -10551,30 +10872,14 @@
      "dsp": "spotify",
      "id": "4XzRkmScYsL2HSFUwjCnq4",
      "name": "SUMMER HOUSE 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb11a568e52ff298704a7b893f",
-     "followers": 3017,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac11a568e52ff298704a7b893f",
+     "followers": 3030,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-11",
        "removed_at": null,
-       "position": 42
-      }
-     ],
-     "kind": "independent"
-    },
-    {
-     "dsp": "spotify",
-     "id": "5vTU9igBlwLbO61a8JOT3E",
-     "name": "Summer EletroHits",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc6df53ee4ef2edc98fd66919",
-     "followers": 2795,
-     "spans": [
-      {
-       "cc": "",
-       "added_at": "2026-11-13",
-       "removed_at": null,
-       "position": 4
+       "position": 44
       }
      ],
      "kind": "independent"
@@ -10583,8 +10888,8 @@
      "dsp": "spotify",
      "id": "54WOerwn5NpgV8hwHAspg6",
      "name": "Aesthetic House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb33992f55dbd7e6b0b78d5f0c",
-     "followers": 2783,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac33992f55dbd7e6b0b78d5f0c",
+     "followers": 2805,
      "spans": [
       {
        "cc": "",
@@ -10597,10 +10902,26 @@
     },
     {
      "dsp": "spotify",
+     "id": "5vTU9igBlwLbO61a8JOT3E",
+     "name": "Summer EletroHits",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc6df53ee4ef2edc98fd66919",
+     "followers": 2798,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-13",
+       "removed_at": null,
+       "position": 5
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
      "id": "1LItw3GPDkuLIXWI5lGdpc",
      "name": "JBL Bass Test",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8c02f0759050f0d3c13d0cb8",
-     "followers": 2699,
+     "followers": 2706,
      "spans": [
       {
        "cc": "",
@@ -10616,13 +10937,13 @@
      "id": "0pKsPLhbMAlor5FIiNram2",
      "name": "House Blend",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0a647dca2f62c58bd96b3331",
-     "followers": 2626,
+     "followers": 2625,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-17",
        "removed_at": null,
-       "position": 22
+       "position": 26
       }
      ],
      "kind": "independent"
@@ -10647,14 +10968,14 @@
      "dsp": "spotify",
      "id": "3fX8nep9Gsg5W5FIO8pgvz",
      "name": "Riot EDM | EDM & House Music | New Music Friday 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb476e6465ab893ee97a1d56fc",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac476e6465ab893ee97a1d56fc",
      "followers": 2025,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 130
+       "position": 137
       }
      ],
      "kind": "independent"
@@ -10670,7 +10991,7 @@
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 143
+       "position": 144
       }
      ],
      "kind": "independent"
@@ -10680,13 +11001,13 @@
      "id": "5IiKvCEhYK4Ab87hVUx6NQ",
      "name": "Poolside Groove: Deep House | Chill House | Lo-Fi House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb19e81bd0b81a22284cf7680e",
-     "followers": 1994,
+     "followers": 2001,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 44
+       "position": 43
       }
      ],
      "kind": "independent"
@@ -10712,13 +11033,13 @@
      "id": "4kxQ0rmzJ6tqksFjHq1KhF",
      "name": "VOCAL HOUSE 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb92e61c72ade342f8d7935c24",
-     "followers": 1568,
+     "followers": 1571,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-11",
        "removed_at": null,
-       "position": 40
+       "position": 42
       }
      ],
      "kind": "independent"
@@ -10728,13 +11049,13 @@
      "id": "3o8K7sKqECRQscniboQ7BO",
      "name": "Latin House Vibes  2026 🌴",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbd7d1c4de19569971f81f24a1",
-     "followers": 1560,
+     "followers": 1558,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 21
+       "position": 23
       }
      ],
      "kind": "independent"
@@ -10743,8 +11064,8 @@
      "dsp": "spotify",
      "id": "0V7Gd5ypsAXaQFGmnyZ8t5",
      "name": "Funky House",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb606934f132952dfa5b900e73",
-     "followers": 1464,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac606934f132952dfa5b900e73",
+     "followers": 1469,
      "spans": [
       {
        "cc": "",
@@ -10759,14 +11080,14 @@
      "dsp": "spotify",
      "id": "3OHNQntsLb50ff2243WG7G",
      "name": "Zara house music: deep, lounge beats & nu disco",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb4c0b1684c60131b47de638a3",
-     "followers": 1264,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb4c0b1684c60131b47de638a3",
+     "followers": 1269,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 25
+       "position": 26
       }
      ],
      "kind": "independent"
@@ -10776,13 +11097,13 @@
      "id": "7x6hrBFrps6sxXZGUG37ib",
      "name": "Groove Therapy 2027",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6c71c1765e73931cfc510115",
-     "followers": 1253,
+     "followers": 1255,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 26
+       "position": 24
       }
      ],
      "kind": "independent"
@@ -10807,8 +11128,8 @@
      "dsp": "spotify",
      "id": "2KQIkjH9YHSa88ibUACuf5",
      "name": "NEW WEEKLY EDM 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb89e70253696d6275969d83c2",
-     "followers": 1158,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb450d07ef04c7496b04657779",
+     "followers": 1157,
      "spans": [
       {
        "cc": "",
@@ -10824,7 +11145,7 @@
      "id": "25s0s7WfLCw9T5ulU8hgPq",
      "name": "Fresh House Friday 2026 | Defected, Toolroom, Glitterbox, House, Disco House, Tech House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe81a1e8ca08d49bece67c4e1",
-     "followers": 992,
+     "followers": 994,
      "spans": [
       {
        "cc": "",
@@ -10839,8 +11160,8 @@
      "dsp": "spotify",
      "id": "7cVJGf1jA6qnv33MQBBLmW",
      "name": "New Music Friday EDM | Best New EDM Releases 2026 - EDMNOMAD ",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac0a8d72bcae4a43301379f21b",
-     "followers": 888,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0a8d72bcae4a43301379f21b",
+     "followers": 890,
      "spans": [
       {
        "cc": "",
@@ -10878,7 +11199,23 @@
        "cc": "",
        "added_at": "2026-11-13",
        "removed_at": null,
-       "position": 13
+       "position": 18
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1NWNLSB4ALkowA5k8OqKFM",
+     "name": "Music Discovery",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb28804b5725a623f1d17dad82",
+     "followers": 484,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 8
       }
      ],
      "kind": "independent"
@@ -10952,7 +11289,7 @@
      "id": "9002582642",
      "name": "Feel Good House",
      "artwork": "https://cdn-images.dzcdn.net/images/playlist/ed8099e96556b601a15fac2cd1f676ae/1000x1000-000000-80-0-0.jpg",
-     "followers": 16445,
+     "followers": 16448,
      "spans": [
       {
        "cc": "",
@@ -11095,8 +11432,13 @@
     },
     {
      "date": "2026-12-04",
+     "daily": 348,
+     "total": 9319
+    },
+    {
+     "date": "2026-12-05",
      "daily": null,
-     "total": 8971
+     "total": 9319
     }
    ],
    "shazams": [
@@ -11194,6 +11536,11 @@
      "date": "2026-12-04",
      "daily": 2,
      "total": 9
+    },
+    {
+     "date": "2026-12-05",
+     "daily": 1,
+     "total": 10
     }
    ],
    "more": {
@@ -11300,8 +11647,13 @@
      },
      {
       "date": "2026-12-04",
+      "daily": 1,
+      "total": 11180
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
-      "total": 11179
+      "total": 11180
      }
     ],
     "sc_plays": [
@@ -11399,6 +11751,11 @@
       "date": "2026-12-04",
       "daily": 0,
       "total": 10
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 10
      }
     ],
     "radio_plays": [
@@ -11484,6 +11841,11 @@
      },
      {
       "date": "2026-12-04",
+      "daily": null,
+      "total": 4
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
       "total": 4
      }
@@ -11573,6 +11935,11 @@
       "date": "2026-12-04",
       "daily": null,
       "total": 1
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 1
      }
     ]
    },
@@ -11613,7 +11980,7 @@
   },
   "QMFMG2603936": {
    "isrc": "QMFMG2603936",
-   "synced_at": "2026-12-04T14:43:43+00:00",
+   "synced_at": "2026-12-05T15:31:33+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -11645,7 +12012,7 @@
      "id": "37i9dQZF1DXa41CMuUARjl",
      "name": "All New Dance",
      "artwork": "https://i.scdn.co/image/ab67706f00000002ee628dbe082198c28b7d008b",
-     "followers": 579099,
+     "followers": 579162,
      "spans": [
       {
        "cc": "",
@@ -11661,7 +12028,7 @@
      "id": "5rvC6qEvW1Sc78gOjqsB0N",
      "name": "Dance Hits",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb15c17194f3807b64568eb435",
-     "followers": 101432,
+     "followers": 101427,
      "spans": [
       {
        "cc": "",
@@ -11677,13 +12044,13 @@
      "id": "6KcGjQpq2BHfiOGmBeSASz",
      "name": "Melodic Techno 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9aa75749b23ae6b383632b5e",
-     "followers": 71833,
+     "followers": 71826,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-24",
        "removed_at": null,
-       "position": 17
+       "position": 18
       }
      ],
      "kind": "independent"
@@ -11692,14 +12059,14 @@
      "dsp": "spotify",
      "id": "4WVOpoFeIDUri7FiF1gRid",
      "name": "Insomniac New Music Friday",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb3aae97d4df295bc65b3486bc",
-     "followers": 51106,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3aae97d4df295bc65b3486bc",
+     "followers": 51105,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-24",
        "removed_at": null,
-       "position": 26
+       "position": 43
       }
      ],
      "kind": "independent"
@@ -11708,8 +12075,8 @@
      "dsp": "spotify",
      "id": "0dybNFnyDil668JlWCNgMi",
      "name": "Tomorrowland / Ultra Music Festival Energy 2026 🔥 Best EDM playlist｜PARTY • WORKOUT • MOOD BOOSTER",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac209a0c04d5ff82e8f6cb516a",
-     "followers": 49911,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb209a0c04d5ff82e8f6cb516a",
+     "followers": 49902,
      "spans": [
       {
        "cc": "",
@@ -11725,13 +12092,13 @@
      "id": "7JHSHYiU3AuxrVnL1BeYzp",
      "name": "Car & Driving Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6774adffeb302e084f2da480",
-     "followers": 31562,
+     "followers": 31564,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
-       "position": 202
+       "position": 215
       }
      ],
      "kind": "independent"
@@ -11740,8 +12107,8 @@
      "dsp": "spotify",
      "id": "0hsLLFaADDjU54tFqaImFh",
      "name": "360° : The Best Indie Music",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb6a3c7f3e0e872702ec71a4cc",
-     "followers": 30147,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6a3c7f3e0e872702ec71a4cc",
+     "followers": 30149,
      "spans": [
       {
        "cc": "",
@@ -11755,9 +12122,9 @@
     {
      "dsp": "spotify",
      "id": "4tNbsQ5rxtLLwTPiVUxiz2",
-     "name": "WINTER SELECTION 2027 WWW.TRACK-SWAP.COM",
+     "name": "WINTER SELECTION 2027",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb7ecd8202c276ac8e39149cb0",
-     "followers": 28422,
+     "followers": 28421,
      "spans": [
       {
        "cc": "",
@@ -11773,7 +12140,7 @@
      "id": "69WI1EYhCyop1JWowR9wq5",
      "name": "NEW EDM FRIDAY 🔥",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbd47371b13f4c2a486e4365bc",
-     "followers": 24104,
+     "followers": 24100,
      "spans": [
       {
        "cc": "",
@@ -11789,7 +12156,7 @@
      "id": "5kyDTxrXdC6Qal62iEO5Ty",
      "name": "New House Music Friday",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9137bec6ee783019be3d3a7b",
-     "followers": 23169,
+     "followers": 23178,
      "spans": [
       {
        "cc": "",
@@ -11820,7 +12187,7 @@
      "dsp": "spotify",
      "id": "2jMSK6ZE4KtZyyNV543DOx",
      "name": "WHAT DA HOUSE Playlist | Club Music 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb9a72a8d0be2266511843817f",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9a72a8d0be2266511843817f",
      "followers": 21268,
      "spans": [
       {
@@ -11837,13 +12204,13 @@
      "id": "6UoRPw77RjifgKdN7jB84h",
      "name": "Club House Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3eda70546ba7b0c657752138",
-     "followers": 18567,
+     "followers": 18569,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
-       "position": 195
+       "position": 212
       }
      ],
      "kind": "independent"
@@ -11853,13 +12220,13 @@
      "id": "1t6WIWuz8XXBk9Svkivme3",
      "name": "Car Music 2026 🚗🔊 - Bass Boosted EDM & Driving Hits",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6d5fb2e072cabe475e4d09f3",
-     "followers": 18116,
+     "followers": 18124,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 37
+       "position": 39
       }
      ],
      "kind": "independent"
@@ -11884,7 +12251,7 @@
      "dsp": "spotify",
      "id": "4PV7pMQADb2plazslbmFoY",
      "name": "New Music, Radar de Novidades, Friday EDM e +",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0cd197f29f2c7a6d88e1ef8b",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac0cd197f29f2c7a6d88e1ef8b",
      "followers": 16671,
      "spans": [
       {
@@ -11900,14 +12267,14 @@
      "dsp": "spotify",
      "id": "4xLGR5cEKvIkgNlgFdLgRo",
      "name": "Dance Party",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
-     "followers": 14864,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
+     "followers": 14867,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 390
+       "position": 407
       }
      ],
      "kind": "independent"
@@ -11917,7 +12284,7 @@
      "id": "02drWIbmrqJigXSikPo8Vi",
      "name": "New Music Friday, Electronic Dance, EDM Songs 2026🔥",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb7b669ec13b1159e57f054abd",
-     "followers": 14701,
+     "followers": 14715,
      "spans": [
       {
        "cc": "",
@@ -11933,7 +12300,7 @@
      "id": "0S0cuX8pnvmF7gA47Eu63M",
      "name": "New EDM This Week - New EDM 2027 - New Dance Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8c1204533ded05737456f609",
-     "followers": 13994,
+     "followers": 13995,
      "spans": [
       {
        "cc": "",
@@ -11947,9 +12314,9 @@
     {
      "dsp": "spotify",
      "id": "3HzsbePA5EXbZd4Qo6bq52",
-     "name": "ALL NEW DANCE 2027 WWW.TRACK-SWAP-COM",
+     "name": "ALL NEW DANCE 2027",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb13e6378f0b6eaae315e87255",
-     "followers": 12355,
+     "followers": 12368,
      "spans": [
       {
        "cc": "",
@@ -11965,7 +12332,7 @@
      "id": "7DlgNuafXGZCrpoMFhRkUD",
      "name": "Mejores Canciones de la Semana - CDCVLOGS x Chris Candela",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb938ad3869f2cea4b51b120d0",
-     "followers": 12051,
+     "followers": 12052,
      "spans": [
       {
        "cc": "",
@@ -11980,8 +12347,8 @@
      "dsp": "spotify",
      "id": "7JfArlbY36KqstXVJFoJZB",
      "name": "New Dance Music Friday",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba9a4e3f1b728ead1a62ee998",
-     "followers": 9353,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebba9a4e3f1b728ead1a62ee998",
+     "followers": 9352,
      "spans": [
       {
        "cc": "",
@@ -11997,7 +12364,7 @@
      "id": "2LVh8rHGisSis48ojsWeNO",
      "name": "Edmtrain's New Music Weekly",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb02061aefba4b3aaa21742116",
-     "followers": 9270,
+     "followers": 9273,
      "spans": [
       {
        "cc": "",
@@ -12044,14 +12411,14 @@
      "dsp": "spotify",
      "id": "0x7yN4GQ0eEw90PZ5W3z1B",
      "name": "New Dance/Electronic Daily: GTA VI, JUSTICE, FRED AGAIN.., JOSEPH CAPRIATI, DOM DOLLA, SHM and more!",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb74dbe2c9bc83c9b0bd1c6995",
-     "followers": 7694,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb74dbe2c9bc83c9b0bd1c6995",
+     "followers": 7693,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 131
+       "position": 136
       }
      ],
      "kind": "independent"
@@ -12060,8 +12427,8 @@
      "dsp": "spotify",
      "id": "4NyfXmA5FjxA6Tdh0uVHIa",
      "name": "HOUSE MUSIC FOR THE PEOPLE",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acb6e9d9ccfc3d4d87c591a8c4",
-     "followers": 6813,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbb6e9d9ccfc3d4d87c591a8c4",
+     "followers": 6812,
      "spans": [
       {
        "cc": "",
@@ -12076,8 +12443,8 @@
      "dsp": "spotify",
      "id": "607UvaMo8Q9Np4jvIK7jU8",
      "name": "Great House: Melodic • Tropical • Afro 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1b911ca2ce8b8d0c1bf8c557",
-     "followers": 6638,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb1b911ca2ce8b8d0c1bf8c557",
+     "followers": 6635,
      "spans": [
       {
        "cc": "",
@@ -12092,8 +12459,8 @@
      "dsp": "spotify",
      "id": "2cS3is4DNasSB6CdGKbXuJ",
      "name": "Weekly Selections | Dance Music",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb4d89e461462e6e0d0a13c71f",
-     "followers": 6304,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac4d89e461462e6e0d0a13c71f",
+     "followers": 6306,
      "spans": [
       {
        "cc": "",
@@ -12115,7 +12482,7 @@
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 161
+       "position": 155
       }
      ],
      "kind": "independent"
@@ -12124,8 +12491,8 @@
      "dsp": "spotify",
      "id": "38kjj2UDwgC6iwnbjbUrLg",
      "name": "Electronic Heatwave 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb896f468ae0363830db6131c9",
-     "followers": 6192,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac896f468ae0363830db6131c9",
+     "followers": 6193,
      "spans": [
       {
        "cc": "",
@@ -12156,8 +12523,8 @@
      "dsp": "spotify",
      "id": "1PysT5HQ1hkH7HrQ5rRpLa",
      "name": "New Dance Music Friday, New Music Friday Dance 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac7e009bc38850be729fde7284",
-     "followers": 5075,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac7e009bc38850be729fde7284",
+     "followers": 5074,
      "spans": [
       {
        "cc": "",
@@ -12186,6 +12553,22 @@
     },
     {
      "dsp": "spotify",
+     "id": "1IZ8EHk34RnSlSlnMSRBp0",
+     "name": "SE ACABO EL PERREO INICIA EL TECHNO",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb088c775aebdfcd20a91e5e4c",
+     "followers": 4676,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 84
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
      "id": "6xlRpP74V9HUGKLjl6p5Wc",
      "name": "CHARTS  & NEWCOMER 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbd72b8452d3f0b30e3c2bd2dd",
@@ -12205,13 +12588,13 @@
      "id": "0ecOeD5RCfttvDfyGtMupc",
      "name": "Beatport Best New Dance / Pop",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe0ca11c5ec512454e6887014",
-     "followers": 3857,
+     "followers": 3856,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-21",
        "removed_at": null,
-       "position": 38
+       "position": 52
       }
      ],
      "kind": "independent"
@@ -12221,7 +12604,7 @@
      "id": "0B1fjJe9YYig6VgG3rvTTq",
      "name": "Future Rave",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9899e9c38ceac72bc675d4e8",
-     "followers": 3749,
+     "followers": 3750,
      "spans": [
       {
        "cc": "",
@@ -12236,8 +12619,8 @@
      "dsp": "spotify",
      "id": "5AXXPKwCShVfZECQk1igN6",
      "name": "House Cat - Best & Latest House Music Releases ",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097aca7bad1075d2aa486ebc3996c",
-     "followers": 3428,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba7bad1075d2aa486ebc3996c",
+     "followers": 3427,
      "spans": [
       {
        "cc": "",
@@ -12252,14 +12635,14 @@
      "dsp": "spotify",
      "id": "6aYAiIdPeGpVcA3cPsO2JC",
      "name": "Nieuwe Releases",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbc66f2cce83e9dfa6485acfe5",
-     "followers": 3245,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc66f2cce83e9dfa6485acfe5",
+     "followers": 3248,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 131
+       "position": 231
       }
      ],
      "kind": "independent"
@@ -12268,8 +12651,8 @@
      "dsp": "spotify",
      "id": "4ls8IrETPU4Ag7rYNN3UYk",
      "name": "New Music Friday Cratediggers",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8cd818dafdbbcbba9109a583",
-     "followers": 3144,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac8cd818dafdbbcbba9109a583",
+     "followers": 3146,
      "spans": [
       {
        "cc": "",
@@ -12284,8 +12667,8 @@
      "dsp": "spotify",
      "id": "1GvJs9Y1HByksnvuqDSUXC",
      "name": "Dance Music Bangers",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9da755a0fc41f4eb43da468b",
-     "followers": 2880,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac9da755a0fc41f4eb43da468b",
+     "followers": 2879,
      "spans": [
       {
        "cc": "",
@@ -12301,13 +12684,13 @@
      "id": "4k8NgsHGqucuJBnlmi3PAd",
      "name": "DISCO HOUSE 2026 | Disco, Funky House & Indie Dance",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba000b001d10414726cdfdd1a",
-     "followers": 2771,
+     "followers": 2770,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 10
+       "position": 11
       }
      ],
      "kind": "independent"
@@ -12332,7 +12715,7 @@
      "dsp": "spotify",
      "id": "4SYp6yeDnsuJeU0PesnX2S",
      "name": "We Dance Electronic",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf3b1f9bedcc5702b87daf562",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbf3b1f9bedcc5702b87daf562",
      "followers": 2210,
      "spans": [
       {
@@ -12364,14 +12747,14 @@
      "dsp": "spotify",
      "id": "3fX8nep9Gsg5W5FIO8pgvz",
      "name": "Riot EDM | EDM & House Music | New Music Friday 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb476e6465ab893ee97a1d56fc",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac476e6465ab893ee97a1d56fc",
      "followers": 2025,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 128
+       "position": 135
       }
      ],
      "kind": "independent"
@@ -12387,7 +12770,7 @@
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 141
+       "position": 142
       }
      ],
      "kind": "independent"
@@ -12403,7 +12786,7 @@
        "cc": "",
        "added_at": "2026-11-21",
        "removed_at": null,
-       "position": 46
+       "position": 70
       }
      ],
      "kind": "independent"
@@ -12428,7 +12811,7 @@
      "dsp": "spotify",
      "id": "0IISnEeSHhtGGJ9WHikguH",
      "name": "Best Of Today #Release",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbc6170dfcb5a146def1174eb5",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc6170dfcb5a146def1174eb5",
      "followers": 1383,
      "spans": [
       {
@@ -12451,7 +12834,7 @@
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 21
+       "position": 36
       }
      ],
      "kind": "independent"
@@ -12460,14 +12843,14 @@
      "dsp": "spotify",
      "id": "620eL4a9RJABPcIyO0jzVu",
      "name": "NEW EDM 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9963fc33a5ecd1a3d727fcee",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb9963fc33a5ecd1a3d727fcee",
      "followers": 1341,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
-       "removed_at": null,
-       "position": 39
+       "removed_at": "2026-12-05",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -12492,8 +12875,8 @@
      "dsp": "spotify",
      "id": "2KQIkjH9YHSa88ibUACuf5",
      "name": "NEW WEEKLY EDM 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb89e70253696d6275969d83c2",
-     "followers": 1158,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb450d07ef04c7496b04657779",
+     "followers": 1157,
      "spans": [
       {
        "cc": "",
@@ -12509,7 +12892,7 @@
      "id": "25s0s7WfLCw9T5ulU8hgPq",
      "name": "Fresh House Friday 2026 | Defected, Toolroom, Glitterbox, House, Disco House, Tech House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe81a1e8ca08d49bece67c4e1",
-     "followers": 992,
+     "followers": 994,
      "spans": [
       {
        "cc": "",
@@ -12540,8 +12923,8 @@
      "dsp": "spotify",
      "id": "7cVJGf1jA6qnv33MQBBLmW",
      "name": "New Music Friday EDM | Best New EDM Releases 2026 - EDMNOMAD ",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac0a8d72bcae4a43301379f21b",
-     "followers": 888,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0a8d72bcae4a43301379f21b",
+     "followers": 890,
      "spans": [
       {
        "cc": "",
@@ -12556,7 +12939,7 @@
      "dsp": "spotify",
      "id": "5eERe6B4xvZI1tTymOZzrb",
      "name": "MATHAME LIVE 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbbb7d78e36e782f5a9153cb24",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbbb7d78e36e782f5a9153cb24",
      "followers": 871,
      "spans": [
       {
@@ -12573,7 +12956,7 @@
      "id": "3wX4zpHwo6OZqEBraHGcsm",
      "name": "NEW EDM, House, Electro, Techno & Dance Pop 2026 | New Music FRIDAY 2026 by Charlie 'El Tibu'",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc42a917558da610c3c319142",
-     "followers": 865,
+     "followers": 866,
      "spans": [
       {
        "cc": "",
@@ -12588,7 +12971,7 @@
      "dsp": "spotify",
      "id": "0hwkIivRNP6b6yehBtAtpK",
      "name": "Welcome To The Universe",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb1e0cde4b75c94bb80d23027b",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1e0cde4b75c94bb80d23027b",
      "followers": 786,
      "spans": [
       {
@@ -12603,31 +12986,15 @@
     {
      "dsp": "spotify",
      "id": "0BW1kfkJ8lgymopcZh1Ps5",
-     "name": "Friday 11-27-26 Melodic & Indie Dance",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acba260606ba7e9215851873ef",
-     "followers": 688,
+     "name": "Friday 12-4-26 Melodic & Indie Dance",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbba260606ba7e9215851873ef",
+     "followers": 690,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": "2026-11-27",
        "position": null
-      }
-     ],
-     "kind": "independent"
-    },
-    {
-     "dsp": "spotify",
-     "id": "6kB3M3s9xyrLvl6tR9SvDm",
-     "name": "Dance",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbb6209aaec4cd56119da78a51",
-     "followers": 516,
-     "spans": [
-      {
-       "cc": "",
-       "added_at": "2026-11-20",
-       "removed_at": null,
-       "position": 110
       }
      ],
      "kind": "independent"
@@ -12650,6 +13017,22 @@
     },
     {
      "dsp": "spotify",
+     "id": "6kB3M3s9xyrLvl6tR9SvDm",
+     "name": "Dance",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbb6209aaec4cd56119da78a51",
+     "followers": 515,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 172
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
      "id": "1WSjvbqXFDWy5Cs1ukMwLS",
      "name": "Welcome to the House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb5dcfa77118c5fdf81df37532",
@@ -12659,7 +13042,7 @@
        "cc": "",
        "added_at": "2026-11-20",
        "removed_at": null,
-       "position": 8
+       "position": 13
       }
      ],
      "kind": "independent"
@@ -12675,7 +13058,7 @@
        "cc": "",
        "added_at": "2026-11-21",
        "removed_at": null,
-       "position": 16
+       "position": 26
       }
      ],
      "kind": "independent"
@@ -12684,8 +13067,8 @@
      "dsp": "spotify",
      "id": "4JPKSdg56MmCSt5vHQ5QRt",
      "name": "Ministry of Sound | The Annual 2027",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac32edf15d730a0094ff5b428f",
-     "followers": 485,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb32edf15d730a0094ff5b428f",
+     "followers": 497,
      "spans": [
       {
        "cc": "",
@@ -12716,8 +13099,8 @@
      "dsp": "spotify",
      "id": "5aGXjILmDIaQr8qR8rsmGP",
      "name": "Rip 🏃‍♂️",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac5e7e9f1074023d8b34a5bc78",
-     "followers": 400,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb5e7e9f1074023d8b34a5bc78",
+     "followers": 401,
      "spans": [
       {
        "cc": "",
@@ -12733,7 +13116,7 @@
      "id": "7dFnB5pl73f89AKhZkmUNV",
      "name": "New Releases @solacun",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb2ccec6fb8d609d1a5a2806bf",
-     "followers": 387,
+     "followers": 392,
      "spans": [
       {
        "cc": "",
@@ -12748,8 +13131,8 @@
      "dsp": "spotify",
      "id": "2wMQFbbWeHs0LxcKCSTBFg",
      "name": "sash’s release radar",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb98361107da5916c3be9a9f5a",
-     "followers": 376,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb98361107da5916c3be9a9f5a",
+     "followers": 377,
      "spans": [
       {
        "cc": "",
@@ -12765,7 +13148,7 @@
      "id": "1rZMKyP9tnJL2kPeEDPQxr",
      "name": "♦️Mish’s Round Table♦️",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb44828fded3440f783b2ff0fb",
-     "followers": 358,
+     "followers": 360,
      "spans": [
       {
        "cc": "",
@@ -12781,7 +13164,7 @@
      "id": "6MLiXYZTr4RyR9lEkeGM1o",
      "name": "Novos Lançamentos Internacionais | Electronic, House & Techno",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0848b4edc9f177936f85e255",
-     "followers": 352,
+     "followers": 353,
      "spans": [
       {
        "cc": "",
@@ -12812,8 +13195,8 @@
      "dsp": "spotify",
      "id": "4ZwAUNJQIqqsqhOpUhgXcx",
      "name": "FridayTunez",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbbc20d5b35b3cbcebfac5e1d1",
-     "followers": 258,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acbc20d5b35b3cbcebfac5e1d1",
+     "followers": 259,
      "spans": [
       {
        "cc": "",
@@ -12845,7 +13228,7 @@
      "id": "5Fn7BogzF3XmLlbwq72ikG",
      "name": "New Electronic Friday",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0b4821c93995bd8fdaaf0fa5",
-     "followers": 247,
+     "followers": 246,
      "spans": [
       {
        "cc": "",
@@ -12861,7 +13244,7 @@
      "id": "6632016904",
      "name": "New Dance Music Friday 2026",
      "artwork": "https://cdn-images.dzcdn.net/images/playlist/6fc3c67e5c6e052fefa746068aad4341/1000x1000-000000-80-0-0.jpg",
-     "followers": 484,
+     "followers": 485,
      "spans": [
       {
        "cc": "",
@@ -12968,8 +13351,13 @@
     },
     {
      "date": "2026-12-04",
+     "daily": 1046,
+     "total": 36940
+    },
+    {
+     "date": "2026-12-05",
      "daily": null,
-     "total": 35894
+     "total": 36940
     }
    ],
    "shazams": [
@@ -13032,6 +13420,11 @@
      "date": "2026-12-04",
      "daily": 2,
      "total": 200
+    },
+    {
+     "date": "2026-12-05",
+     "daily": 25,
+     "total": 225
     }
    ],
    "more": {
@@ -13043,6 +13436,11 @@
      },
      {
       "date": "2026-12-04",
+      "daily": null,
+      "total": 6
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
       "total": 6
      }
@@ -13122,6 +13520,11 @@
       "date": "2026-12-04",
       "daily": 186,
       "total": 4243
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 4243
      }
     ],
     "ig_reels": [
@@ -13182,6 +13585,11 @@
      },
      {
       "date": "2026-12-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
       "total": 1
      }
@@ -13266,6 +13674,11 @@
       "date": "2026-12-04",
       "daily": null,
       "total": 67
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 67
      }
     ],
     "yt_views": [
@@ -13346,8 +13759,13 @@
      },
      {
       "date": "2026-12-04",
+      "daily": 482,
+      "total": 28408
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
-      "total": 27926
+      "total": 28408
      }
     ],
     "sc_plays": [
@@ -13435,6 +13853,11 @@
       "date": "2026-12-04",
       "daily": 39,
       "total": 1803
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 36,
+      "total": 1839
      }
     ],
     "dj_supports": [
@@ -13557,6 +13980,11 @@
       "date": "2026-12-04",
       "daily": null,
       "total": 28
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 28
      }
     ],
     "radio_plays": [
@@ -13632,8 +14060,13 @@
      },
      {
       "date": "2026-12-04",
-      "daily": 2,
-      "total": 19
+      "daily": 31,
+      "total": 48
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 8,
+      "total": 56
      }
     ],
     "radio_stations": [
@@ -13704,13 +14137,18 @@
      },
      {
       "date": "2026-12-03",
-      "daily": 0,
+      "daily": 14,
       "total": 9
      },
      {
       "date": "2026-12-04",
-      "daily": 0,
-      "total": 10
+      "daily": 14,
+      "total": 38
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 7,
+      "total": 45
      }
     ]
    },
@@ -13735,7 +14173,7 @@
       "dj": "Pretty Pink",
       "type": "Radio Show / Podcast",
       "date": "2026-11-30",
-      "views": 54
+      "views": 59
      },
      {
       "name": "Sound of Kosstrax 170",
@@ -13749,21 +14187,21 @@
       "dj": "NikoSilva",
       "type": "Radio Show / Podcast",
       "date": "2026-11-27",
-      "views": 24
+      "views": 26
      },
      {
       "name": "Global Warmup 1186",
       "dj": "Judge Jules",
       "type": "Radio Show / Podcast",
       "date": "2026-11-27",
-      "views": 121
+      "views": 125
      },
      {
       "name": "Resonation Radio 313",
       "dj": "Ferry Corsten",
       "type": "Radio Show / Podcast",
       "date": "2026-11-25",
-      "views": 315
+      "views": 322
      },
      {
       "name": "nu.FM 025",
@@ -13784,28 +14222,28 @@
       "dj": "EDM Lab Records",
       "type": "Radio Show / Podcast",
       "date": "2026-11-20",
-      "views": 113
+      "views": 115
      },
      {
       "name": "Protocol Radio 745",
       "dj": "Nicky Romero",
       "type": "Radio Show / Podcast",
       "date": "2026-11-19",
-      "views": 403
+      "views": 409
      },
      {
       "name": "Hexagon Radio 616",
       "dj": "Don Diablo, DAMEN",
       "type": "Radio Show / Podcast",
       "date": "2026-11-18",
-      "views": 434
+      "views": 440
      },
      {
       "name": "Swiss Studio 030",
       "dj": "Scissors",
       "type": "Radio Show / Podcast",
       "date": "2026-11-16",
-      "views": 52
+      "views": 53
      },
      {
       "name": "It's About Music 086",
@@ -13819,7 +14257,7 @@
       "dj": "Kenny Brian",
       "type": "Radio Show / Podcast",
       "date": "2026-11-16",
-      "views": 112
+      "views": 113
      },
      {
       "name": "Clublife 157",
@@ -13833,21 +14271,21 @@
       "dj": "Andy Lizard",
       "type": "Radio Show / Podcast",
       "date": "2026-11-15",
-      "views": 57
+      "views": 58
      },
      {
       "name": "Capture Radio 117",
       "dj": "Laura van Dam",
       "type": "Radio Show / Podcast",
       "date": "2026-11-15",
-      "views": 213
+      "views": 215
      },
      {
       "name": "Now Or Neve 192",
       "dj": "Albert Neve",
       "type": "Radio Show / Podcast",
       "date": "2026-11-14",
-      "views": 38
+      "views": 39
      },
      {
       "name": "H Vision 038",
@@ -13861,7 +14299,7 @@
       "dj": "Bounce Inc",
       "type": "Radio Show / Podcast",
       "date": "2026-11-13",
-      "views": 86
+      "views": 90
      },
      {
       "name": "HansLinShow 169",
@@ -13882,21 +14320,21 @@
       "dj": "Mairee",
       "type": "Radio Show / Podcast",
       "date": "2026-11-13",
-      "views": 99
+      "views": 112
      },
      {
       "name": "The Sound Gallery 119",
       "dj": "AVIRA",
       "type": "Radio Show / Podcast",
       "date": "2026-11-13",
-      "views": 80
+      "views": 81
      },
      {
       "name": "Smash The House Radio 702",
       "dj": "Dimitri Vegas & Like Mike",
       "type": "Radio Show / Podcast",
       "date": "2026-11-13",
-      "views": 1201
+      "views": 1204
      },
      {
       "name": "The UP 042",
@@ -13910,22 +14348,22 @@
       "dj": "XABI ONLY",
       "type": "Radio Show / Podcast",
       "date": "2026-11-11",
-      "views": 275
+      "views": 276
      }
     ],
     "dj_total": 28,
     "dj_unique": 26,
     "tracklist_charts": [],
     "radio": {
-     "plays": 19,
-     "stations_total": 10,
+     "plays": 56,
+     "stations_total": 45,
      "stations": [
       {
        "name": "Radio Emotions",
        "type": "Digital Radio",
-       "plays": 7,
+       "plays": 9,
        "first": "2026-12-01",
-       "last": "2026-12-04",
+       "last": "2026-12-05",
        "cc": "IT",
        "city": null
       },
@@ -13948,6 +14386,150 @@
        "city": null
       },
       {
+       "name": "Meloradio Mrągowo",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Meloradio Kielce",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": "Kielce"
+      },
+      {
+       "name": "Meloradio Olsztynek",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Meloradio Mazury",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Meloradio Dzierżoniów",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Meloradio Opole",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": "Opole"
+      },
+      {
+       "name": "Meloradio Ostróda",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Meloradio Iława",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Meloradio Słupca",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Meloradio Kraków",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": "Kraków"
+      },
+      {
+       "name": "Meloradio",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": "Kielce"
+      },
+      {
+       "name": "Meloradio Bielsko-Biała",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": "Bielsko-Biala"
+      },
+      {
+       "name": "Meloradio Olsztyn",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": "Olsztyn"
+      },
+      {
+       "name": "Meloradio Toruń",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Meloradio Morąg",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Meloradio Inowrocław",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": "Inowrocław"
+      },
+      {
        "name": "Switch Radio",
        "type": "Airplay Radio",
        "plays": 1,
@@ -13955,6 +14537,33 @@
        "last": "2026-12-01",
        "cc": "GB",
        "city": "Birmingham"
+      },
+      {
+       "name": "Meloradio Konin",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
+      },
+      {
+       "name": "Hits Music Radio Barcelona",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
+       "cc": "ES",
+       "city": "Barcelona"
+      },
+      {
+       "name": "Meloradio Kluczbork",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": null
       },
       {
        "name": "Select Radio",
@@ -13966,6 +14575,24 @@
        "city": "London"
       },
       {
+       "name": "TKO 91.9 FM",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "ES",
+       "city": "Murcia"
+      },
+      {
+       "name": "Meloradio Poznań",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PL",
+       "city": "Poznań"
+      },
+      {
        "name": "Select UK FM",
        "type": "Airplay Radio",
        "plays": 1,
@@ -13973,6 +14600,51 @@
        "last": "2026-11-21",
        "cc": "GB",
        "city": "London"
+      },
+      {
+       "name": "Evolution",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
+       "cc": "US",
+       "city": "Phoenix"
+      },
+      {
+       "name": "Z108 Internet",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
+       "cc": "US",
+       "city": "New York"
+      },
+      {
+       "name": "Welwyn Hatfield Radio",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "GB",
+       "city": null
+      },
+      {
+       "name": "Rádio FLUX",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "PT",
+       "city": null
+      },
+      {
+       "name": "Zack FM",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "GB",
+       "city": null
       },
       {
        "name": "Radio Bondi FM",
@@ -13984,12 +14656,84 @@
        "city": null
       },
       {
+       "name": "Steel FM",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
+       "cc": "GB",
+       "city": null
+      },
+      {
        "name": "DMT-FM Psytrance",
        "type": "Digital Radio",
        "plays": 1,
        "first": "2026-11-27",
        "last": "2026-11-27",
        "cc": "ES",
+       "city": null
+      },
+      {
+       "name": "DCR",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "GB",
+       "city": "Dover"
+      },
+      {
+       "name": "Massive Hits",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "GB",
+       "city": null
+      },
+      {
+       "name": "Radio Xtra",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
+       "cc": "GB",
+       "city": "London"
+      },
+      {
+       "name": "River Radio",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "GB",
+       "city": null
+      },
+      {
+       "name": "Hits Music Radio (Spain)",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
+       "cc": "ES",
+       "city": null
+      },
+      {
+       "name": "Rocking Fox Radio",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-05",
+       "last": "2026-12-05",
+       "cc": "GB",
+       "city": null
+      },
+      {
+       "name": "Massive Gold",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "GB",
        "city": null
       },
       {
@@ -14009,6 +14753,15 @@
        "last": "2026-12-04",
        "cc": "AU",
        "city": null
+      },
+      {
+       "name": "Regency Radio",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "GB",
+       "city": "Brighton"
       }
      ]
     },
@@ -14029,7 +14782,7 @@
   },
   "GXEUJ2400181": {
    "isrc": "GXEUJ2400181",
-   "synced_at": "2026-12-04T14:43:49+00:00",
+   "synced_at": "2026-12-05T15:31:38+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -14061,7 +14814,7 @@
      "id": "3lk0oO9FXemt7o3MsCDEGQ",
      "name": "House Music",
      "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acf6752453e64e8b07bfeaf16c",
-     "followers": 105554,
+     "followers": 105550,
      "spans": [
       {
        "cc": "",
@@ -14076,8 +14829,8 @@
      "dsp": "spotify",
      "id": "6bNfe6grcjKmeNEsctWAXm",
      "name": "Trance & Progressive 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb586628606a2d72154f356640",
-     "followers": 51106,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac586628606a2d72154f356640",
+     "followers": 51206,
      "spans": [
       {
        "cc": "",
@@ -14093,13 +14846,13 @@
      "id": "7JHSHYiU3AuxrVnL1BeYzp",
      "name": "Car & Driving Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6774adffeb302e084f2da480",
-     "followers": 31562,
+     "followers": 31564,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
-       "position": 201
+       "position": 214
       }
      ],
      "kind": "independent"
@@ -14108,8 +14861,8 @@
      "dsp": "spotify",
      "id": "0hsLLFaADDjU54tFqaImFh",
      "name": "360° : The Best Indie Music",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb6a3c7f3e0e872702ec71a4cc",
-     "followers": 30147,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6a3c7f3e0e872702ec71a4cc",
+     "followers": 30149,
      "spans": [
       {
        "cc": "",
@@ -14125,13 +14878,29 @@
      "id": "7JHfOdUVhOTLqSRglkp3aL",
      "name": "Hot New Dance 2026 | Let's Dance",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba7357da447864e909e397dc7",
-     "followers": 29763,
+     "followers": 29762,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
        "position": 19
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "5kyDTxrXdC6Qal62iEO5Ty",
+     "name": "New House Music Friday",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9137bec6ee783019be3d3a7b",
+     "followers": 23178,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 112
       }
      ],
      "kind": "independent"
@@ -14157,13 +14926,13 @@
      "id": "7lLU9tAJlUFVaawhltJcIk",
      "name": "house bangers 2026 🕺 minimal & deep tech house summer mix",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc8d0defabc3874ae9066a82b",
-     "followers": 19238,
+     "followers": 19230,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-30",
        "removed_at": null,
-       "position": 17
+       "position": 21
       }
      ],
      "kind": "independent"
@@ -14173,13 +14942,13 @@
      "id": "6UoRPw77RjifgKdN7jB84h",
      "name": "Club House Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3eda70546ba7b0c657752138",
-     "followers": 18567,
+     "followers": 18569,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
-       "position": 194
+       "position": 211
       }
      ],
      "kind": "independent"
@@ -14204,14 +14973,14 @@
      "dsp": "spotify",
      "id": "4xLGR5cEKvIkgNlgFdLgRo",
      "name": "Dance Party",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
-     "followers": 14864,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
+     "followers": 14867,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-04",
        "removed_at": null,
-       "position": 452
+       "position": 469
       }
      ],
      "kind": "independent"
@@ -14219,9 +14988,9 @@
     {
      "dsp": "spotify",
      "id": "4FsmbB47ALaVRiUsOaMqVQ",
-     "name": "CAR MUSIC SELECTION 2027 WWW.TRACK-SWAP.COM",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb35239eeadc1ed7be427b3477",
-     "followers": 12608,
+     "name": "CAR MUSIC SELECTION 2027",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb35239eeadc1ed7be427b3477",
+     "followers": 12611,
      "spans": [
       {
        "cc": "",
@@ -14275,7 +15044,7 @@
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 58
+       "position": 65
       }
      ],
      "kind": "independent"
@@ -14284,14 +15053,14 @@
      "dsp": "spotify",
      "id": "4DXI1wxklyRgoeh1M11lri",
      "name": "BURY ME AT THE CLUB",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0f90bfb3f4eec6d9b963c13e",
-     "followers": 5373,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb0f90bfb3f4eec6d9b963c13e",
+     "followers": 5371,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
-       "position": 20
+       "position": 23
       }
      ],
      "kind": "independent"
@@ -14301,7 +15070,7 @@
      "id": "1MYclAZDAXstTSRbRgfCId",
      "name": "Deep Tech / Minimal 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbef31456dbfd2233f883813b4",
-     "followers": 4856,
+     "followers": 4855,
      "spans": [
       {
        "cc": "",
@@ -14314,10 +15083,26 @@
     },
     {
      "dsp": "spotify",
+     "id": "1IZ8EHk34RnSlSlnMSRBp0",
+     "name": "SE ACABO EL PERREO INICIA EL TECHNO",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb088c775aebdfcd20a91e5e4c",
+     "followers": 4676,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 83
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
      "id": "4ls8IrETPU4Ag7rYNN3UYk",
      "name": "New Music Friday Cratediggers",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8cd818dafdbbcbba9109a583",
-     "followers": 3144,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac8cd818dafdbbcbba9109a583",
+     "followers": 3146,
      "spans": [
       {
        "cc": "",
@@ -14332,14 +15117,14 @@
      "dsp": "spotify",
      "id": "3fX8nep9Gsg5W5FIO8pgvz",
      "name": "Riot EDM | EDM & House Music | New Music Friday 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb476e6465ab893ee97a1d56fc",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac476e6465ab893ee97a1d56fc",
      "followers": 2025,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 38
+       "position": 49
       }
      ],
      "kind": "independent"
@@ -14355,7 +15140,7 @@
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 41
+       "position": 67
       }
      ],
      "kind": "independent"
@@ -14364,8 +15149,8 @@
      "dsp": "spotify",
      "id": "0pFjRkQgDn2eMTMxdtETiQ",
      "name": "Underground",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb415cf4b003b73a681d1cc993",
-     "followers": 1780,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb415cf4b003b73a681d1cc993",
+     "followers": 1781,
      "spans": [
       {
        "cc": "",
@@ -14395,9 +15180,9 @@
     {
      "dsp": "spotify",
      "id": "3vzudIjJY161usa7NhXSJw",
-     "name": "Friday 11-27-26 Tech House & Minimal",
+     "name": "Friday 12-4-26 Tech House & Minimal",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb02c959047a1fc23831e4b6a9",
-     "followers": 1644,
+     "followers": 1645,
      "spans": [
       {
        "cc": "",
@@ -14413,13 +15198,13 @@
      "id": "7x6hrBFrps6sxXZGUG37ib",
      "name": "Groove Therapy 2027",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6c71c1765e73931cfc510115",
-     "followers": 1253,
+     "followers": 1255,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 57
+       "position": 55
       }
      ],
      "kind": "independent"
@@ -14428,14 +15213,14 @@
      "dsp": "spotify",
      "id": "2KQIkjH9YHSa88ibUACuf5",
      "name": "NEW WEEKLY EDM 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb89e70253696d6275969d83c2",
-     "followers": 1158,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb450d07ef04c7496b04657779",
+     "followers": 1157,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
-       "removed_at": null,
-       "position": 179
+       "removed_at": "2026-12-04",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -14445,7 +15230,7 @@
      "id": "25s0s7WfLCw9T5ulU8hgPq",
      "name": "Fresh House Friday 2026 | Defected, Toolroom, Glitterbox, House, Disco House, Tech House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe81a1e8ca08d49bece67c4e1",
-     "followers": 992,
+     "followers": 994,
      "spans": [
       {
        "cc": "",
@@ -14460,14 +15245,14 @@
      "dsp": "spotify",
      "id": "7cVJGf1jA6qnv33MQBBLmW",
      "name": "New Music Friday EDM | Best New EDM Releases 2026 - EDMNOMAD ",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac0a8d72bcae4a43301379f21b",
-     "followers": 888,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0a8d72bcae4a43301379f21b",
+     "followers": 890,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
-       "removed_at": null,
-       "position": 24
+       "removed_at": "2026-12-05",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -14475,9 +15260,9 @@
     {
      "dsp": "spotify",
      "id": "0BW1kfkJ8lgymopcZh1Ps5",
-     "name": "Friday 11-27-26 Melodic & Indie Dance",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acba260606ba7e9215851873ef",
-     "followers": 688,
+     "name": "Friday 12-4-26 Melodic & Indie Dance",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbba260606ba7e9215851873ef",
+     "followers": 690,
      "spans": [
       {
        "cc": "",
@@ -14531,7 +15316,7 @@
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 4
+       "position": 9
       }
      ],
      "kind": "independent"
@@ -14540,8 +15325,8 @@
      "dsp": "spotify",
      "id": "4JPKSdg56MmCSt5vHQ5QRt",
      "name": "Ministry of Sound | The Annual 2027",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac32edf15d730a0094ff5b428f",
-     "followers": 485,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb32edf15d730a0094ff5b428f",
+     "followers": 497,
      "spans": [
       {
        "cc": "",
@@ -14587,7 +15372,7 @@
     {
      "dsp": "apple",
      "id": "pl.0bf000ab5e67449ba9ed2bde876d4b45",
-     "name": "Progressive & Trance 2026",
+     "name": "Trance & Progressive 2026",
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/V_1oKSd3_3eFanKTfJ_eCw/120x120bb.webp",
      "followers": null,
      "spans": [
@@ -14698,6 +15483,11 @@
      "date": "2026-12-04",
      "daily": null,
      "total": 0
+    },
+    {
+     "date": "2026-12-05",
+     "daily": null,
+     "total": 0
     }
    ],
    "shazams": [
@@ -14775,6 +15565,11 @@
      "date": "2026-12-04",
      "daily": 2,
      "total": 24
+    },
+    {
+     "date": "2026-12-05",
+     "daily": 10,
+     "total": 34
     }
    ],
    "more": {
@@ -14821,18 +15616,23 @@
      },
      {
       "date": "2026-12-02",
-      "daily": null,
+      "daily": 1,
       "total": 41
      },
      {
       "date": "2026-12-03",
-      "daily": null,
+      "daily": 1,
       "total": 41
      },
      {
       "date": "2026-12-04",
+      "daily": 1,
+      "total": 43
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
-      "total": 41
+      "total": 43
      }
     ],
     "sc_plays": [
@@ -14890,6 +15690,11 @@
       "date": "2026-12-04",
       "daily": 17,
       "total": 302
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 13,
+      "total": 315
      }
     ],
     "dj_supports": [
@@ -14932,6 +15737,11 @@
       "date": "2026-12-04",
       "daily": null,
       "total": 2
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 2
      }
     ],
     "radio_plays": [
@@ -14952,38 +15762,43 @@
      },
      {
       "date": "2026-11-28",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-11-29",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-11-30",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-12-01",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-12-02",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-12-03",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-12-04",
+      "daily": 1,
+      "total": 7
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
-      "total": 3
+      "total": 7
      }
     ],
     "radio_stations": [
@@ -15004,38 +15819,43 @@
      },
      {
       "date": "2026-11-28",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-11-29",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-11-30",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-12-01",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-12-02",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-12-03",
-      "daily": null,
+      "daily": 1,
       "total": 3
      },
      {
       "date": "2026-12-04",
+      "daily": 1,
+      "total": 7
+     },
+     {
+      "date": "2026-12-05",
       "daily": null,
-      "total": 3
+      "total": 7
      }
     ]
    },
@@ -15046,7 +15866,7 @@
       "dj": "Rony Rex",
       "type": "Radio Show / Podcast",
       "date": "2026-12-02",
-      "views": 21
+      "views": 22
      },
      {
       "name": "Joyce Muniz & Friends 093",
@@ -15060,9 +15880,18 @@
     "dj_unique": 2,
     "tracklist_charts": [],
     "radio": {
-     "plays": 3,
-     "stations_total": 3,
+     "plays": 7,
+     "stations_total": 7,
      "stations": [
+      {
+       "name": "Radio FM4",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "AT",
+       "city": "Vienna"
+      },
       {
        "name": "Kiss FM",
        "type": "Airplay Radio",
@@ -15071,6 +15900,33 @@
        "last": "2026-11-25",
        "cc": "AU",
        "city": "Melbourne"
+      },
+      {
+       "name": "ORF Radio FM4 FM 103.8",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "AT",
+       "city": "Vienna"
+      },
+      {
+       "name": "Radio FM4",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "CH",
+       "city": "Zürich"
+      },
+      {
+       "name": "radio FM4",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-04",
+       "last": "2026-12-04",
+       "cc": "LI",
+       "city": "Vaduz"
       },
       {
        "name": "Kiss FM 87.6",
@@ -15096,14 +15952,20 @@
      "charts": [
       {
        "name": "Latest Releases: Deep House",
-       "position": 10,
-       "peak": 10,
-       "peak_date": "2026-12-04",
+       "position": 6,
+       "peak": 6,
+       "peak_date": "2026-12-05",
        "added_at": "2026-12-04",
        "removed_at": null
       }
      ],
      "dj_charts": [
+      {
+       "name": "Best New Deep House: December 2026",
+       "owner": "Beatport",
+       "position": 12,
+       "date": "2026-12-04"
+      },
       {
        "name": "Crystal Winter",
        "owner": "Tony y Not",
@@ -15111,7 +15973,7 @@
        "date": "2026-12-01"
       }
      ],
-     "dj_charts_total": 1
+     "dj_charts_total": 2
     },
     "soundcloud": {
      "editorial": [],
@@ -15125,7 +15987,7 @@
   },
   "US83Z2674691": {
    "isrc": "US83Z2674691",
-   "synced_at": "2026-12-04T14:43:55+00:00",
+   "synced_at": "2026-12-05T15:31:43+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -15156,8 +16018,8 @@
      "dsp": "spotify",
      "id": "0dybNFnyDil668JlWCNgMi",
      "name": "Tomorrowland / Ultra Music Festival Energy 2026 🔥 Best EDM playlist｜PARTY • WORKOUT • MOOD BOOSTER",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac209a0c04d5ff82e8f6cb516a",
-     "followers": 49911,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb209a0c04d5ff82e8f6cb516a",
+     "followers": 49902,
      "spans": [
       {
        "cc": "",
@@ -15173,13 +16035,13 @@
      "id": "7JHSHYiU3AuxrVnL1BeYzp",
      "name": "Car & Driving Music",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6774adffeb302e084f2da480",
-     "followers": 31562,
+     "followers": 31564,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
-       "position": 200
+       "position": 213
       }
      ],
      "kind": "independent"
@@ -15188,8 +16050,8 @@
      "dsp": "spotify",
      "id": "0hsLLFaADDjU54tFqaImFh",
      "name": "360° : The Best Indie Music",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb6a3c7f3e0e872702ec71a4cc",
-     "followers": 30147,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6a3c7f3e0e872702ec71a4cc",
+     "followers": 30149,
      "spans": [
       {
        "cc": "",
@@ -15221,13 +16083,13 @@
      "id": "1t6WIWuz8XXBk9Svkivme3",
      "name": "Car Music 2026 🚗🔊 - Bass Boosted EDM & Driving Hits",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6d5fb2e072cabe475e4d09f3",
-     "followers": 18116,
+     "followers": 18124,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 35
+       "position": 37
       }
      ],
      "kind": "independent"
@@ -15252,14 +16114,14 @@
      "dsp": "spotify",
      "id": "4xLGR5cEKvIkgNlgFdLgRo",
      "name": "Dance Party",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
-     "followers": 14864,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
+     "followers": 14867,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-04",
        "removed_at": null,
-       "position": 451
+       "position": 468
       }
      ],
      "kind": "independent"
@@ -15267,9 +16129,9 @@
     {
      "dsp": "spotify",
      "id": "7CuDZySxHzCZCTPHnSx3Ud",
-     "name": "TOP HITS SELECTION 2027 WWW.TRACK-SWAP.COM",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8c36e535ce153dd8115d63e1",
-     "followers": 13655,
+     "name": "TOP HITS SELECTION 2027",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb8c36e535ce153dd8115d63e1",
+     "followers": 13662,
      "spans": [
       {
        "cc": "",
@@ -15314,6 +16176,22 @@
     },
     {
      "dsp": "spotify",
+     "id": "0fmotwQw3N67LHKsIHDYEf",
+     "name": "Sintezo Selection",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb32d8dd1beaa2fe00fae9ffd6",
+     "followers": 6590,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 6
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
      "id": "1RhKAC60GppzY6cprZUIkJ",
      "name": "Jacked | Best House & EDM | 2026",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba2ce9bd79059908b14f8b2bd",
@@ -15323,7 +16201,7 @@
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 57
+       "position": 64
       }
      ],
      "kind": "independent"
@@ -15332,8 +16210,8 @@
      "dsp": "spotify",
      "id": "38kjj2UDwgC6iwnbjbUrLg",
      "name": "Electronic Heatwave 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb896f468ae0363830db6131c9",
-     "followers": 6192,
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac896f468ae0363830db6131c9",
+     "followers": 6193,
      "spans": [
       {
        "cc": "",
@@ -15348,7 +16226,7 @@
      "dsp": "spotify",
      "id": "74cIDkQIwEQe7pg6atk4Mg",
      "name": "K-Nation",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac700c1da5b9c71d78db2e9440",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb700c1da5b9c71d78db2e9440",
      "followers": 5228,
      "spans": [
       {
@@ -15356,6 +16234,22 @@
        "added_at": "2026-11-27",
        "removed_at": null,
        "position": 12
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1IZ8EHk34RnSlSlnMSRBp0",
+     "name": "SE ACABO EL PERREO INICIA EL TECHNO",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb088c775aebdfcd20a91e5e4c",
+     "followers": 4676,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 82
       }
      ],
      "kind": "independent"
@@ -15380,7 +16274,7 @@
      "dsp": "spotify",
      "id": "6Rb9g19X91Z5rHH5ZJf2P5",
      "name": "Premium Push! Lato Network ",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb95eb73c212e9e3fd018bd07f",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac95eb73c212e9e3fd018bd07f",
      "followers": 3401,
      "spans": [
       {
@@ -15396,14 +16290,14 @@
      "dsp": "spotify",
      "id": "3fX8nep9Gsg5W5FIO8pgvz",
      "name": "Riot EDM | EDM & House Music | New Music Friday 2026",
-     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb476e6465ab893ee97a1d56fc",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac476e6465ab893ee97a1d56fc",
      "followers": 2025,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 37
+       "position": 48
       }
      ],
      "kind": "independent"
@@ -15419,7 +16313,7 @@
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 40
+       "position": 66
       }
      ],
      "kind": "independent"
@@ -15444,14 +16338,14 @@
      "dsp": "spotify",
      "id": "2KQIkjH9YHSa88ibUACuf5",
      "name": "NEW WEEKLY EDM 2026",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb89e70253696d6275969d83c2",
-     "followers": 1158,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb450d07ef04c7496b04657779",
+     "followers": 1157,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
-       "removed_at": null,
-       "position": 178
+       "removed_at": "2026-12-04",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -15461,7 +16355,7 @@
      "id": "25s0s7WfLCw9T5ulU8hgPq",
      "name": "Fresh House Friday 2026 | Defected, Toolroom, Glitterbox, House, Disco House, Tech House",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe81a1e8ca08d49bece67c4e1",
-     "followers": 992,
+     "followers": 994,
      "spans": [
       {
        "cc": "",
@@ -15476,14 +16370,14 @@
      "dsp": "spotify",
      "id": "7cVJGf1jA6qnv33MQBBLmW",
      "name": "New Music Friday EDM | Best New EDM Releases 2026 - EDMNOMAD ",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac0a8d72bcae4a43301379f21b",
-     "followers": 888,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0a8d72bcae4a43301379f21b",
+     "followers": 890,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-11-27",
-       "removed_at": null,
-       "position": 23
+       "removed_at": "2026-12-05",
+       "position": null
       }
      ],
      "kind": "independent"
@@ -15493,13 +16387,13 @@
      "id": "7E9uDUCGpYeIMrcWWyzP2x",
      "name": "Beatport Best New Hype Dance / Pop",
      "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb1461bfb2b14fde0637cdde7b",
-     "followers": 632,
+     "followers": 631,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-01",
        "removed_at": null,
-       "position": 2
+       "position": 12
       }
      ],
      "kind": "independent"
@@ -15531,7 +16425,7 @@
        "cc": "",
        "added_at": "2026-11-27",
        "removed_at": null,
-       "position": 5
+       "position": 10
       }
      ],
      "kind": "independent"
@@ -15540,14 +16434,30 @@
      "dsp": "spotify",
      "id": "4JPKSdg56MmCSt5vHQ5QRt",
      "name": "Ministry of Sound | The Annual 2027",
-     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097ac32edf15d730a0094ff5b428f",
-     "followers": 485,
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb32edf15d730a0094ff5b428f",
+     "followers": 497,
      "spans": [
       {
        "cc": "",
        "added_at": "2026-12-04",
        "removed_at": null,
        "position": 75
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1NWNLSB4ALkowA5k8OqKFM",
+     "name": "Music Discovery",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb28804b5725a623f1d17dad82",
+     "followers": 484,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 6
       }
      ],
      "kind": "independent"
@@ -15580,6 +16490,22 @@
        "added_at": "2026-11-29",
        "removed_at": null,
        "position": 26
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.e83615c2db4a474e80d921f952485f3e",
+     "name": "Dance Music Friday",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/ypLeVw2C6ySTcsfMneV9kg/120x120bb.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 33
       }
      ],
      "kind": "independent"
@@ -15647,6 +16573,11 @@
      "date": "2026-12-04",
      "daily": null,
      "total": 0
+    },
+    {
+     "date": "2026-12-05",
+     "daily": null,
+     "total": 0
     }
    ],
    "shazams": [
@@ -15687,6 +16618,11 @@
     },
     {
      "date": "2026-12-04",
+     "daily": null,
+     "total": 1
+    },
+    {
+     "date": "2026-12-05",
      "daily": null,
      "total": 1
     }
@@ -15735,8 +16671,13 @@
      },
      {
       "date": "2026-12-04",
-      "daily": null,
-      "total": 52
+      "daily": 1,
+      "total": 53
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 1,
+      "total": 54
      }
     ],
     "sc_plays": [
@@ -15779,6 +16720,11 @@
       "date": "2026-12-04",
       "daily": 2,
       "total": 18
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 18
      }
     ]
    },
@@ -15795,25 +16741,33 @@
     "beatport": {
      "charts": [
       {
-       "name": "Melodic House & Techno Releases",
-       "position": 91,
-       "peak": 91,
-       "peak_date": "2026-12-04",
-       "added_at": "2026-12-04",
+       "name": "Hype: Dance / Pop",
+       "position": 88,
+       "peak": 88,
+       "peak_date": "2026-12-05",
+       "added_at": "2026-12-05",
        "removed_at": null
       },
       {
-       "name": "Hype Picks: Melodic House & Techno",
-       "position": 7,
-       "peak": 7,
+       "name": "Melodic House & Techno Releases",
+       "position": null,
+       "peak": 91,
+       "peak_date": "2026-12-04",
+       "added_at": "2026-12-04",
+       "removed_at": "2026-12-05"
+      },
+      {
+       "name": "Hype Picks: Dance / Electro Pop",
+       "position": 23,
+       "peak": 11,
        "peak_date": "2026-12-01",
        "added_at": "2026-12-01",
        "removed_at": null
       },
       {
-       "name": "Hype Picks: Dance / Electro Pop",
-       "position": 11,
-       "peak": 11,
+       "name": "Hype Picks: Melodic House & Techno",
+       "position": 45,
+       "peak": 7,
        "peak_date": "2026-12-01",
        "added_at": "2026-12-01",
        "removed_at": null
