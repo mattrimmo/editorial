@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:45:46+00:00",
+ "generated_at": "2026-12-10T12:13:14+00:00",
  "records": {
   "SE3T62602701": {
    "isrc": "SE3T62602701",
@@ -24179,6 +24179,6402 @@
     "soundcloud": {
      "editorial": [],
      "charts": []
+    },
+    "traxsource": {
+     "charts": [],
+     "dj_charts": []
+    }
+   }
+  },
+  "DEA622602097": {
+   "isrc": "DEA622602097",
+   "synced_at": "2026-12-10T12:13:08+00:00",
+   "source": "songstats",
+   "errors": [],
+   "songstats": {
+    "songstats_track_id": "tb0vswc4",
+    "songstats_artist_id": "lfe9k3tn"
+   },
+   "meta": {
+    "name": "Antidote",
+    "artists": [
+     "ROYA"
+    ],
+    "release_date": "2026-11-05",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/fe/d7/e1fed7ee-f3eb-044b-cb04-73aac15ee9c2/1200220394753.jpg/300x300bb.webp",
+    "label": "",
+    "links": {
+     "spotify": "https://open.spotify.com/track/10HsJBMhRHGJk26TSBDzTT",
+     "apple": "https://music.apple.com/us/album/antidote/6828566620?i=6828566939",
+     "deezer": "https://deezer.com/us/track/4379705981",
+     "amazon": "https://music.amazon.com/albums/B0HPPQBTPM/B0HPPVMNRF?ref=dm_ff_tracklists",
+     "shazam": "https://www.shazam.com/track/908692840/",
+     "soundcloud": "https://soundcloud.com/ohmyroya/antidote?utm_medium=api&utm_campaign=social_sharing&utm_source=id_59147",
+     "youtube": "https://www.youtube.com/watch?v=ztPnqclRofk"
+    }
+   },
+   "placements": [
+    {
+     "dsp": "spotify",
+     "id": "2otQLmbi8QWHjDfq3eL0DC",
+     "name": "HOUSE MUSIC 2026: Future Dance Hits, House & Deep Beats  🎶",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6cf9938d51063727537cd286",
+     "followers": 1319187,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 21
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0raBWmSnsYQLUxBjL8OWEF",
+     "name": "Angesagt! Release Radar Top Hits 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8bf052fc5bae702013b656b8",
+     "followers": 303254,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "37i9dQZF1DXb5BKLTO7ULa",
+     "name": "New Music Friday NL",
+     "artwork": "https://i.scdn.co/image/ab67706f000000027d614cdcacd1ab2c2f4b4ee6",
+     "followers": 302754,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "spotify",
+     "id": "37i9dQZF1DWWuIAAkPM0Lu",
+     "name": "New Music Friday Denmark",
+     "artwork": "https://i.scdn.co/image/ab67706f0000000256b252fc706c070fbaa5f4d0",
+     "followers": 130816,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-11-27",
+       "position": null
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "spotify",
+     "id": "54spfs9xuxyTW1TKNEv1KN",
+     "name": "Charts 2026 - Radio Top Hits Deutschland",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb34fb996118edc8259192871c",
+     "followers": 81338,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 7
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "5irs8U6t1U5yH5Ymt1w7Px",
+     "name": "Winter Hits 2026 🛷 Cool Songs  ❄️",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb104ed259e48823bca23cbe9a",
+     "followers": 78939,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 6
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "5F11vjJWpNuDxKvUj9VyoE",
+     "name": "BEACH PARTY 2026  🏝️🌴 🔆 SUMMER HOLIDAY HITS 🏖️ VACATION BANGERS 🏖️  ",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb471a7f538004398a626915d4",
+     "followers": 69888,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 5
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "37i9dQZF1DXdUF3ACtrQn3",
+     "name": "Beats of Tomorrow",
+     "artwork": "https://i.scdn.co/image/ab67706f00000002dd86e5ddbe0d7bcb5bbbadd7",
+     "followers": 69290,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-01",
+       "removed_at": null,
+       "position": 88
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "spotify",
+     "id": "7xFZ49AiVuqSwqcisxwM2S",
+     "name": "SUMMER CLUB HITS | Dance Music 2026",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbefdfc155e020f4e63d1fb9ef",
+     "followers": 56888,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 12
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3L0P2ENnkddAO3rIzhdsjK",
+     "name": "Love Island  VIP– Heiße Flirts & wahre Liebe",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbd24fabf9ccccc58b9a235cd8",
+     "followers": 46456,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 3
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "58GnfiYUNgd3CK3ruVEoOW",
+     "name": "EDM Festival  - Electronic Dance Music ",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbdf8058224b4bb7157ff9b0d1",
+     "followers": 40351,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 13
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "72LmohhjEkd2E0E0d5uqmE",
+     "name": "Club Hits 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb02fab5aad16c7c919ab3b7c7",
+     "followers": 29454,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 7
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6U3qRaKV36eetGyLI0ar1V",
+     "name": "Uuden Musiikin Lista ⚡️",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf09e7400060a1d555facf28b",
+     "followers": 27917,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 18
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "5qE59dOhR3JtRE8YThsjkO",
+     "name": "Deutschlandfunk Nova Playlist",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0d2e87491e3e6bb43df5f154",
+     "followers": 21041,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 73
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3soUIK9g8qOTdEMmNLBkZP",
+     "name": "Sylwester 2026/2027 🪩 ",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebba77a5417684a20d1cdfcddfc",
+     "followers": 20812,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-12-09",
+       "position": null
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2Ap9OoFI37n2iBH7IDtImu",
+     "name": "Party Vibes",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb547eebe11a1885b457a34c77",
+     "followers": 20011,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-26",
+       "removed_at": null,
+       "position": 14
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "5j1t7jwK5wuT8Rfgv5EdiG",
+     "name": "Zima 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb2ea676a67f318c680d7fbcc1",
+     "followers": 17327,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 26
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "5zBmKy4ZN0H6RmWjms7pkt",
+     "name": "SLAM! FM - Dance Hits 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc0a78142205417cff636863c",
+     "followers": 11916,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 118
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2IHS3CWFRSdu9tfOgChZis",
+     "name": "Right Now!",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8d58758148a3a51c1dfe1612",
+     "followers": 10562,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-26",
+       "removed_at": null,
+       "position": 58
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "4f0IMCLd3iciiLR4V6qXcp",
+     "name": "New This Week ✩ New Music December 2026",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac1f311e52cb9aafc6d2a4c54f",
+     "followers": 6803,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-28",
+       "position": null
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1uaGMQubGbURiMqeNzmO5n",
+     "name": "ELECTRO DANCE 2026  (TOP 50 BANGERS)",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac59e8deeb8461b853cc0de73e",
+     "followers": 6107,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 19
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0ItFgVgrkpdcjL8ofG8lSM",
+     "name": "Hituri Internaționale 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb49e1e5fbc094482c2fe82f1f",
+     "followers": 5375,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 117
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6hYWUQuMINTWv5lMRCIxw3",
+     "name": "Just Landed",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb6353e11351fafc3bdf96420f",
+     "followers": 3769,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 40
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "41f3wPQMoTX8YN8xj5VHvF",
+     "name": "Winter House Party 2026 ",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbbf1859c37c0c334b7cec59da",
+     "followers": 2935,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 6
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0kNX81SLEQSZ6a0PYJk4UP",
+     "name": "Top Hits Österreich – Charts Austria",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3f3b45a13c42ffbbc77e8b1a",
+     "followers": 2388,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-26",
+       "removed_at": null,
+       "position": 10
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "65s5FDhukfA5ayPdHVFco8",
+     "name": "Nowości na radarze 📡 Grudzień 2026",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbe5bf3119d5a96aee85ef55cc",
+     "followers": 1901,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-21",
+       "removed_at": null,
+       "position": 57
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "7IMCXCQx8vqx5fmGFsSSJX",
+     "name": "Radio 538 Dance Hits 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb527615f409a9fc4d5162a125",
+     "followers": 1781,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 115
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "59quS8lMaarzNaLn6KOzqv",
+     "name": "New Music Warner",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb11ac614f4e6b1d80318ef0af",
+     "followers": 1710,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 74
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2qtahzmLu3QjpsS5jWtBFR",
+     "name": "• 2  AM •",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac07372f2991c11feeb2ed9937",
+     "followers": 1390,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 391
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "4fGxlDT1ZnvP2fIZWdIk8f",
+     "name": "late night driving 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb5363e0c22715a9ffda190745",
+     "followers": 1243,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 11
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3YgyPoN3UlKqHEecTEzwhy",
+     "name": "Motivation Hits 💪  Werkdag | Workout | Feel-good",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb5a5733d093389f81f576dadb",
+     "followers": 1186,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 44
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1b3ZYPuGwc0NLxyAZSIbIX",
+     "name": "Neuste Hits",
+     "artwork": "https://mosaic.scdn.co/1280/ab67616d0000b273903a8d12ccb3ea2a26bf9e47ab67616d0000b273c7841051dd7a54ff7fb16dd0ab67616d0000b273ed6cbc70856242299413e8caab67616d0000b273fb5bad8382f3110d3cce416a",
+     "followers": 684,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 116
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3MrkrMIrM7yIjerWC65kzH",
+     "name": "Heti Újdonságok Magyarország 2026",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbce366be64952dbe15d75548a",
+     "followers": 605,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 22
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3njGbgGCygJRiEdXDMRNIW",
+     "name": "Driving (House/Trance/DnB)",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9c09cf040ebc1744a46e6940",
+     "followers": 529,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-21",
+       "removed_at": null,
+       "position": 481
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1aJo6SjgXFO2FLUK8nk0FF",
+     "name": "Música Nova: Às Sextas!",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb4552f6f1538a1c749090fb52",
+     "followers": 493,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-21",
+       "removed_at": null,
+       "position": 23
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2hyjAOanz4GEFwywQR7mU5",
+     "name": "Domówka",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb58af6a58f0b4b11d629d68e2",
+     "followers": 435,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 12
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2fdQTcXJOCOpfXazAfpcgN",
+     "name": "runners high deep house running",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe6dad14a2bfda3f776d6a870",
+     "followers": 365,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-04",
+       "removed_at": null,
+       "position": 5
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0ft1uL9ebhyess1e0gFCPV",
+     "name": "Radio Fritz",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbbd86ee0ac161c5cbf43653b7",
+     "followers": 298,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 63
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "4pjaE3ffUv91vvEO3Wdnnf",
+     "name": "EZ ITT: ÚJDONSÁG",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe171c5ad6b481fe84863bf00",
+     "followers": 222,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 22
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1MRsqtJZwUqvHmYoYhqsOP",
+     "name": "TNT - Top New Tracks for the week",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb3fcb9c261a3626255bb28a89",
+     "followers": 222,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-24",
+       "removed_at": "2026-12-08",
+       "position": null
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.82ba68114d244b0589b307deab9e309f",
+     "name": "Angesagt! Release Radar Top Hits 2026",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/gdbZdgap6P977hH4H42Hjw/120x120bb.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "AE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "AG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "AI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "AL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "AM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "AO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "AR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "AT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "AU",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "AZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BB",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BF",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 33
+      },
+      {
+       "cc": "BG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BH",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BJ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 33
+      },
+      {
+       "cc": "BO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BS",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "BZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CD",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CH",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 36
+      },
+      {
+       "cc": "CO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CV",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "CZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "DE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "DK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "DM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "DO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "DZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "EC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "EE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "EG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "ES",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "FI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "FJ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "FM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "FR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GB",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GD",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GH",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "GY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "HK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "HN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "HR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "HU",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "ID",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "IE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "IL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "IN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "IQ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "IS",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "IT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "JM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "JO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "JP",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "KE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "KG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "KH",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "KN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "KR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "KW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "KY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "KZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "LA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "LB",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "LC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "LK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "LR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "LT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "LU",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "LV",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "LY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 33
+      },
+      {
+       "cc": "MA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MD",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "ME",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "ML",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MS",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MU",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MV",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 33
+      },
+      {
+       "cc": "MW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MX",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "MZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "NA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "NE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "NG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "NI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "NL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "NO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "NP",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 33
+      },
+      {
+       "cc": "NZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "OM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "PA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "PE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "PG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "PH",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "PK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "PL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "PT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "PY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "QA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "RO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "RS",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "RW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SB",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "ST",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SV",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "SZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "TC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "TD",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 33
+      },
+      {
+       "cc": "TH",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "TJ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "TM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "TN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 33
+      },
+      {
+       "cc": "TO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "TR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "TT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "TW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "TZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "UA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "UG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "US",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "UY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "UZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 33
+      },
+      {
+       "cc": "VC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "VE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "VG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "VN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "VU",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "XK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "YE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 33
+      },
+      {
+       "cc": "ZA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "ZM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "ZW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 37
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.51736697486149dcb2128017c3c41f66",
+     "name": "Charts 2026 - Radio Top Hits Deutschland",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/zCrFwZ9nXjHXW12Y4Ucv5A/120x120bb.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 6
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.bead81e2fc0342a4a0daa475f804d4a0",
+     "name": "HOUSE MUSIC 2026 | Future Dance Hits, House & Deep Beats 🎶",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/ZKUhzCLXslLYXXE2xq4Vgw/120x120bb.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 14
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.1c5e9e1f60d94cf981170bdbcc202d19",
+     "name": "HOUSE MUSIC 2026 🪩 100 BEST DANCE HITS 2026",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/hhxzPe0DxwA7fmuxcekrlA/120x120bb.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-27",
+       "removed_at": null,
+       "position": 21
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.2b0e6e332fdf4b7a91164da3162127b5",
+     "name": "New Music Daily",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1b/a2/c4/1ba2c4eb-f94d-a33b-25a3-71887130a6cf/f4840755-77bd-454a-af0e-fa816afeebd4.png/120x120SC.DN02.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "AT",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "DE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "DK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "FR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.7a069eaae621439a885abd59148938e9",
+     "name": "New Nordic ❄️",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/e0/49/f8/e049f833-6ed6-f733-36a4-0a1873e3dd00/U0MtTVMtV1ctTmV3X05vcmRpY19fXy1BREFNX0lEPTEyMDU5NzU5MDUucG5n.png/120x120SC.DN02.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "AE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "AG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "AI",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "AL",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 36
+      },
+      {
+       "cc": "AM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "AO",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "AR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "AT",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "AU",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "AZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BB",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BF",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "BG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BH",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BJ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BN",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "BO",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BS",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BT",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BW",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "BZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CD",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CH",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CI",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CL",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CN",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 20
+      },
+      {
+       "cc": "CO",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CV",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CY",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "CZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "DE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "DK",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "DM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "DO",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "DZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "EC",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "EE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "EG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "ES",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "FI",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "FJ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "FM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "FR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GB",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GD",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GH",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GT",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GW",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "GY",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "HK",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "HN",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "HR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "HU",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "ID",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "IE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "IL",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 37
+      },
+      {
+       "cc": "IN",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "IQ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "IS",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "IT",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "JM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "JO",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "JP",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 40
+      },
+      {
+       "cc": "KE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "KG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "KH",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "KN",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "KR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "KW",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "KY",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "KZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "LA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "LB",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "LC",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "LK",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "LR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "LT",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "LU",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "LV",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "LY",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "MA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MD",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "ME",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MK",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "ML",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MN",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MO",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MS",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MT",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MU",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MV",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "MW",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MX",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MY",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "MZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "NA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "NE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "NG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "NI",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "NL",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "NO",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "NP",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "NZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "OM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "PA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "PE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "PG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "PH",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "PK",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 34
+      },
+      {
+       "cc": "PL",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "PT",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "PY",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "QA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "RO",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "RS",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "RW",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SB",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SC",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SI",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SK",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SL",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SN",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "ST",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "SV",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "SZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "TC",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "TD",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "TH",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "TJ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "TM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "TN",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "TO",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "TR",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "TT",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "TW",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "TZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "UA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "UG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "US",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "UY",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "UZ",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "VC",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "VE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "VG",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "VN",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "VU",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "XK",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 40
+      },
+      {
+       "cc": "YE",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 38
+      },
+      {
+       "cc": "ZA",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "ZM",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      },
+      {
+       "cc": "ZW",
+       "added_at": "2026-11-23",
+       "removed_at": null,
+       "position": 41
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.e395e6c47bc04b968e997ea55296d1be",
+     "name": "New in Electronic",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/60/5b/f4/605bf42f-2b35-8b07-a9e4-3c0f8e81200a/U0MtTVMtV1ctTmV3X0luX0VsZWN0cm9uaWMtQURBTV9JRD0xNDY5MjY1ODQ2LnBuZw.png/120x120SC.DN02.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "AT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 71
+      },
+      {
+       "cc": "DE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 70
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.16ef2c958d6e4b20ac75d783cb787053",
+     "name": "New in Pop",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/41/ab/b1/41abb1b2-3993-c9de-ca62-5323e25155b0/U0MtTVMtV1ctTmV3X0luX1BvcC1BREFNX0lEPTE0NjkyNjU1NTcucG5n.png/120x120SC.DN02.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "AT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 140
+      },
+      {
+       "cc": "DE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 140
+      },
+      {
+       "cc": "DK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "FI",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "IS",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "NO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.cc74a5aec23942da9cf083c6c4344aee",
+     "name": "Pop in Spatial Audio",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/cb/16/cc/cb16cc22-1a7d-76ca-7702-80d0ab3a73e8/55fd3333-355e-4509-a442-a87055fe9396.png/120x120cc.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "AU",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 84
+      },
+      {
+       "cc": "BN",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "CN",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 72
+      },
+      {
+       "cc": "FJ",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "FM",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 75
+      },
+      {
+       "cc": "HK",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "ID",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "JP",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 75
+      },
+      {
+       "cc": "KH",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "KR",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 75
+      },
+      {
+       "cc": "LA",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "MO",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MY",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "NZ",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 84
+      },
+      {
+       "cc": "PG",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "PH",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "SB",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "SG",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "TH",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "TO",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "TW",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "VN",
+       "added_at": "2026-11-19",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "VU",
+       "added_at": "2026-11-19",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "AE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "AG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "AI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "AL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 67
+      },
+      {
+       "cc": "AM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "AO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "AR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "AZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BB",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BF",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 63
+      },
+      {
+       "cc": "BG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BH",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BJ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BS",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "BZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 79
+      },
+      {
+       "cc": "CD",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CH",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CV",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "CZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "DK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "DM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "DO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "DZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "EC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "EE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "EG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "ES",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "FI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "FR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "GA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "GD",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "GH",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "GM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "GR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "GT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "GW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "GY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "HN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "HR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "HU",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "IN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "IQ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "IS",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "IT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "JM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "JO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "KE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "KN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "KW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "KY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "LB",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "LC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "LK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "LR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "LT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "LU",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "LV",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "LY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 66
+      },
+      {
+       "cc": "MA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MD",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "ME",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "ML",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "MR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MS",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MV",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 66
+      },
+      {
+       "cc": "MW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MX",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "MZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "NE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "NG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "NI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "NL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "NO",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "NP",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 63
+      },
+      {
+       "cc": "OM",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "PA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "PE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "PK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 67
+      },
+      {
+       "cc": "PL",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "PT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "PY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "QA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "RO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-12-04",
+       "position": null
+      },
+      {
+       "cc": "RS",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "RW",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "SA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "SC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "SE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "SI",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "SK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "SL",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "SN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "SR",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "ST",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 73
+      },
+      {
+       "cc": "SV",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "TC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "TD",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 66
+      },
+      {
+       "cc": "TN",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 66
+      },
+      {
+       "cc": "TT",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "TZ",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "UA",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "UG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "US",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "UY",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "VC",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "VE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "VG",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 76
+      },
+      {
+       "cc": "XK",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 72
+      },
+      {
+       "cc": "YE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 66
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "apple",
+     "id": "pl.33839678ef67469d8ccdafb72bda7668",
+     "name": "WMG New Music Weekly",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/MxBP4dR6JqvitjCsiXyWtg/120x120bb.webp",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "AE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "AG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "AI",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "AL",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "AM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "AO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "AR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "AT",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "AU",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "AZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BB",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BF",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BH",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BJ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BS",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BT",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BW",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "BZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CD",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CH",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CI",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CL",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CV",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CY",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "CZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "DE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "DK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "DM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "DO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "DZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "EC",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "EE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "EG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "ES",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "FI",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "FJ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "FM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "FR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "GA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "GB",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "GD",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-28",
+       "position": null
+      },
+      {
+       "cc": "GE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "GH",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "GM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "GR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "GT",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "GW",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "GY",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "HK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "HN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "HR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "HU",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "ID",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "IE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "IL",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "IN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "IQ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "IS",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "IT",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "JM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "JO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "JP",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "KE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "KG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "KH",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "KN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "KR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "KW",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "KY",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "KZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "LA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "LB",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "LC",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "LK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "LR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "LT",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "LU",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "LV",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "LY",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MD",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "ME",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "ML",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MS",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MT",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MU",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MV",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MW",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MX",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MY",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "MZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-28",
+       "position": null
+      },
+      {
+       "cc": "NA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "NE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "NG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "NI",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "NL",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "NO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "NP",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "NZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "OM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "PA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "PE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "PG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "PH",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "PK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "PL",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "PT",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "PY",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "QA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "RO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "RS",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "RW",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SB",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SC",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SI",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SL",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "ST",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SV",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "SZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TC",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TD",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TH",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TJ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TO",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TR",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TT",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TW",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "TZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "UA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "UG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "US",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "UY",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "UZ",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "VC",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "VE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "VG",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "VN",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "VU",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "XK",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "YE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "ZA",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "ZM",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      },
+      {
+       "cc": "ZW",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "deezer",
+     "id": "1478649355",
+     "name": "Les nouveautés du vendredi",
+     "artwork": "https://cdn-images.dzcdn.net/images/playlist/5c659eb52a23a5c9aaf65e56683b8e0e/1000x1000-000000-80-0-0.jpg",
+     "followers": 206330,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "deezer",
+     "id": "1282495565",
+     "name": "Radar Weekly",
+     "artwork": "https://cdn-images.dzcdn.net/images/playlist/36ac37cd4bd44c4241c97d5dfb627bee/1000x1000-000000-80-0-0.jpg",
+     "followers": 186412,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "deezer",
+     "id": "1565804801",
+     "name": "ELECTRO DANCE 2026  (TOP 50 BANGERS)",
+     "artwork": "https://cdn-images.dzcdn.net/images/playlist/25f2818cd6291fd876ab4d8395fcd23f/1000x1000-000000-80-0-0.jpg",
+     "followers": 11624,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-21",
+       "removed_at": null,
+       "position": 19
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "deezer",
+     "id": "14953195523",
+     "name": "Teen Pop",
+     "artwork": "https://cdn-images.dzcdn.net/images/playlist/17e77eb7dac5333da6814c83d77eb50b/1000x1000-000000-80-0-0.jpg",
+     "followers": 485,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 63
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "amazon",
+     "id": "n-brand-new-music",
+     "name": "Brand New Music",
+     "artwork": "https://m.media-amazon.com/images/I/4116qGcUGCL.jpg",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "AU",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-26",
+       "position": null
+      },
+      {
+       "cc": "DE",
+       "added_at": "2026-11-20",
+       "removed_at": "2026-11-27",
+       "position": null
+      }
+     ],
+     "kind": "editorial"
+    },
+    {
+     "dsp": "amazon",
+     "id": "n-fresh-dance",
+     "name": "Fresh Dance",
+     "artwork": "https://m.media-amazon.com/images/I/41k1ze+5A-L.jpg",
+     "followers": null,
+     "spans": [
+      {
+       "cc": "DE",
+       "added_at": "2026-11-20",
+       "removed_at": null,
+       "position": 20
+      }
+     ],
+     "kind": "editorial"
+    }
+   ],
+   "charts": {
+    "spotify": [],
+    "apple": [],
+    "deezer": [],
+    "shazam": []
+   },
+   "streams": [
+    {
+     "date": "2026-11-19",
+     "daily": null,
+     "total": 0
+    },
+    {
+     "date": "2026-11-20",
+     "daily": 6569,
+     "total": 0
+    },
+    {
+     "date": "2026-11-21",
+     "daily": 6569,
+     "total": 0
+    },
+    {
+     "date": "2026-11-22",
+     "daily": 6569,
+     "total": 19707
+    },
+    {
+     "date": "2026-11-23",
+     "daily": 4107,
+     "total": 23814
+    },
+    {
+     "date": "2026-11-24",
+     "daily": 9182,
+     "total": 23814
+    },
+    {
+     "date": "2026-11-25",
+     "daily": 9182,
+     "total": 23814
+    },
+    {
+     "date": "2026-11-26",
+     "daily": 9182,
+     "total": 51359
+    },
+    {
+     "date": "2026-11-27",
+     "daily": 8237,
+     "total": 59596
+    },
+    {
+     "date": "2026-11-28",
+     "daily": 7690,
+     "total": 59596
+    },
+    {
+     "date": "2026-11-29",
+     "daily": 7690,
+     "total": 74976
+    },
+    {
+     "date": "2026-11-30",
+     "daily": 6723,
+     "total": 81699
+    },
+    {
+     "date": "2026-12-01",
+     "daily": 4838,
+     "total": 81699
+    },
+    {
+     "date": "2026-12-02",
+     "daily": 4838,
+     "total": 91376
+    },
+    {
+     "date": "2026-12-03",
+     "daily": 8641,
+     "total": 100017
+    },
+    {
+     "date": "2026-12-04",
+     "daily": 9969,
+     "total": 109986
+    },
+    {
+     "date": "2026-12-05",
+     "daily": 22447,
+     "total": 132433
+    },
+    {
+     "date": "2026-12-06",
+     "daily": 8612,
+     "total": 141045
+    },
+    {
+     "date": "2026-12-07",
+     "daily": 6482,
+     "total": 147527
+    },
+    {
+     "date": "2026-12-08",
+     "daily": 4308,
+     "total": 147527
+    },
+    {
+     "date": "2026-12-09",
+     "daily": 4308,
+     "total": 156143
+    },
+    {
+     "date": "2026-12-10",
+     "daily": null,
+     "total": 156143
+    }
+   ],
+   "shazams": [
+    {
+     "date": "2026-11-21",
+     "daily": null,
+     "total": 104
+    },
+    {
+     "date": "2026-11-22",
+     "daily": 49,
+     "total": 153
+    },
+    {
+     "date": "2026-11-23",
+     "daily": 77,
+     "total": 230
+    },
+    {
+     "date": "2026-11-24",
+     "daily": 88,
+     "total": 318
+    },
+    {
+     "date": "2026-11-25",
+     "daily": 57,
+     "total": 375
+    },
+    {
+     "date": "2026-11-26",
+     "daily": 46,
+     "total": 421
+    },
+    {
+     "date": "2026-11-27",
+     "daily": 60,
+     "total": 481
+    },
+    {
+     "date": "2026-11-28",
+     "daily": 32,
+     "total": 513
+    },
+    {
+     "date": "2026-11-29",
+     "daily": 25,
+     "total": 538
+    },
+    {
+     "date": "2026-11-30",
+     "daily": 28,
+     "total": 566
+    },
+    {
+     "date": "2026-12-01",
+     "daily": 22,
+     "total": 588
+    },
+    {
+     "date": "2026-12-02",
+     "daily": 10,
+     "total": 598
+    },
+    {
+     "date": "2026-12-03",
+     "daily": 23,
+     "total": 621
+    },
+    {
+     "date": "2026-12-04",
+     "daily": 8,
+     "total": 629
+    },
+    {
+     "date": "2026-12-05",
+     "daily": 13,
+     "total": 642
+    },
+    {
+     "date": "2026-12-06",
+     "daily": 20,
+     "total": 662
+    },
+    {
+     "date": "2026-12-07",
+     "daily": 31,
+     "total": 693
+    },
+    {
+     "date": "2026-12-08",
+     "daily": 9,
+     "total": 702
+    },
+    {
+     "date": "2026-12-09",
+     "daily": 18,
+     "total": 720
+    },
+    {
+     "date": "2026-12-10",
+     "daily": 19,
+     "total": 739
+    }
+   ],
+   "more": {
+    "tiktok_videos": [
+     {
+      "date": "2026-11-19",
+      "daily": null,
+      "total": 91
+     },
+     {
+      "date": "2026-11-20",
+      "daily": 3,
+      "total": 91
+     },
+     {
+      "date": "2026-11-21",
+      "daily": 3,
+      "total": 91
+     },
+     {
+      "date": "2026-11-22",
+      "daily": 3,
+      "total": 99
+     },
+     {
+      "date": "2026-11-23",
+      "daily": 2,
+      "total": 99
+     },
+     {
+      "date": "2026-11-24",
+      "daily": 2,
+      "total": 102
+     },
+     {
+      "date": "2026-11-25",
+      "daily": 5,
+      "total": 102
+     },
+     {
+      "date": "2026-11-26",
+      "daily": 5,
+      "total": 102
+     },
+     {
+      "date": "2026-11-27",
+      "daily": 5,
+      "total": 117
+     },
+     {
+      "date": "2026-11-28",
+      "daily": 1,
+      "total": 118
+     },
+     {
+      "date": "2026-11-29",
+      "daily": 1,
+      "total": 118
+     },
+     {
+      "date": "2026-11-30",
+      "daily": 1,
+      "total": 118
+     },
+     {
+      "date": "2026-12-01",
+      "daily": 1,
+      "total": 118
+     },
+     {
+      "date": "2026-12-02",
+      "daily": 1,
+      "total": 122
+     },
+     {
+      "date": "2026-12-03",
+      "daily": 1,
+      "total": 122
+     },
+     {
+      "date": "2026-12-04",
+      "daily": 1,
+      "total": 124
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 124
+     },
+     {
+      "date": "2026-12-06",
+      "daily": null,
+      "total": 124
+     },
+     {
+      "date": "2026-12-07",
+      "daily": null,
+      "total": 124
+     },
+     {
+      "date": "2026-12-08",
+      "daily": null,
+      "total": 124
+     },
+     {
+      "date": "2026-12-09",
+      "daily": null,
+      "total": 124
+     },
+     {
+      "date": "2026-12-10",
+      "daily": null,
+      "total": 124
+     }
+    ],
+    "tiktok_views": [
+     {
+      "date": "2026-11-11",
+      "daily": null,
+      "total": 0
+     },
+     {
+      "date": "2026-11-12",
+      "daily": 11,
+      "total": 11
+     },
+     {
+      "date": "2026-11-13",
+      "daily": 877,
+      "total": 888
+     },
+     {
+      "date": "2026-11-14",
+      "daily": 6605,
+      "total": 7493
+     },
+     {
+      "date": "2026-11-15",
+      "daily": 8459,
+      "total": 15952
+     },
+     {
+      "date": "2026-11-16",
+      "daily": 8800,
+      "total": 24752
+     },
+     {
+      "date": "2026-11-17",
+      "daily": 9479,
+      "total": 34231
+     },
+     {
+      "date": "2026-11-18",
+      "daily": 9929,
+      "total": 44160
+     },
+     {
+      "date": "2026-11-19",
+      "daily": 10033,
+      "total": 54193
+     },
+     {
+      "date": "2026-11-20",
+      "daily": 11863,
+      "total": 66056
+     },
+     {
+      "date": "2026-11-21",
+      "daily": 12112,
+      "total": 78168
+     },
+     {
+      "date": "2026-11-22",
+      "daily": 12125,
+      "total": 90293
+     },
+     {
+      "date": "2026-11-23",
+      "daily": 12165,
+      "total": 102458
+     },
+     {
+      "date": "2026-11-24",
+      "daily": 12517,
+      "total": 114975
+     },
+     {
+      "date": "2026-11-25",
+      "daily": 12651,
+      "total": 127626
+     },
+     {
+      "date": "2026-11-26",
+      "daily": 12855,
+      "total": 140481
+     },
+     {
+      "date": "2026-11-27",
+      "daily": 13222,
+      "total": 153703
+     },
+     {
+      "date": "2026-11-28",
+      "daily": 13291,
+      "total": 166994
+     },
+     {
+      "date": "2026-11-29",
+      "daily": 13295,
+      "total": 180289
+     },
+     {
+      "date": "2026-11-30",
+      "daily": 13606,
+      "total": 193895
+     },
+     {
+      "date": "2026-12-01",
+      "daily": 13748,
+      "total": 207643
+     },
+     {
+      "date": "2026-12-02",
+      "daily": 13899,
+      "total": 221542
+     },
+     {
+      "date": "2026-12-03",
+      "daily": 13890,
+      "total": 235432
+     },
+     {
+      "date": "2026-12-04",
+      "daily": 14196,
+      "total": 249628
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 14192,
+      "total": 263820
+     },
+     {
+      "date": "2026-12-06",
+      "daily": 14046,
+      "total": 277866
+     },
+     {
+      "date": "2026-12-07",
+      "daily": 14047,
+      "total": 291913
+     },
+     {
+      "date": "2026-12-08",
+      "daily": 13690,
+      "total": 305603
+     },
+     {
+      "date": "2026-12-09",
+      "daily": 11726,
+      "total": 317329
+     },
+     {
+      "date": "2026-12-10",
+      "daily": null,
+      "total": 317329
+     }
+    ],
+    "yt_views": [
+     {
+      "date": "2026-11-19",
+      "daily": null,
+      "total": 247
+     },
+     {
+      "date": "2026-11-20",
+      "daily": 7168,
+      "total": 7415
+     },
+     {
+      "date": "2026-11-21",
+      "daily": 3850,
+      "total": 11265
+     },
+     {
+      "date": "2026-11-22",
+      "daily": 2138,
+      "total": 13403
+     },
+     {
+      "date": "2026-11-23",
+      "daily": 2410,
+      "total": 15813
+     },
+     {
+      "date": "2026-11-24",
+      "daily": 1,
+      "total": 15814
+     },
+     {
+      "date": "2026-11-25",
+      "daily": 4097,
+      "total": 19911
+     },
+     {
+      "date": "2026-11-26",
+      "daily": 1563,
+      "total": 21474
+     },
+     {
+      "date": "2026-11-27",
+      "daily": 1530,
+      "total": 23004
+     },
+     {
+      "date": "2026-11-28",
+      "daily": 1134,
+      "total": 24138
+     },
+     {
+      "date": "2026-11-29",
+      "daily": 1956,
+      "total": 26094
+     },
+     {
+      "date": "2026-11-30",
+      "daily": 3650,
+      "total": 29744
+     },
+     {
+      "date": "2026-12-01",
+      "daily": 645,
+      "total": 30389
+     },
+     {
+      "date": "2026-12-02",
+      "daily": 900,
+      "total": 31289
+     },
+     {
+      "date": "2026-12-03",
+      "daily": 14059,
+      "total": 45348
+     },
+     {
+      "date": "2026-12-04",
+      "daily": 2788,
+      "total": 48136
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 3908,
+      "total": 52044
+     },
+     {
+      "date": "2026-12-06",
+      "daily": 4664,
+      "total": 56708
+     },
+     {
+      "date": "2026-12-07",
+      "daily": 3731,
+      "total": 60439
+     },
+     {
+      "date": "2026-12-08",
+      "daily": 2643,
+      "total": 63082
+     },
+     {
+      "date": "2026-12-09",
+      "daily": 5020,
+      "total": 68102
+     },
+     {
+      "date": "2026-12-10",
+      "daily": null,
+      "total": 68102
+     }
+    ],
+    "yt_shorts": [
+     {
+      "date": "2026-11-19",
+      "daily": null,
+      "total": 0
+     },
+     {
+      "date": "2026-11-20",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-21",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-22",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-23",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-24",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-25",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-26",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-27",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-28",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-29",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-11-30",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-12-01",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-12-02",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-12-03",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-12-04",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-12-06",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-12-07",
+      "daily": 0,
+      "total": 0
+     },
+     {
+      "date": "2026-12-08",
+      "daily": 0,
+      "total": 2
+     },
+     {
+      "date": "2026-12-09",
+      "daily": null,
+      "total": 2
+     },
+     {
+      "date": "2026-12-10",
+      "daily": null,
+      "total": 2
+     }
+    ],
+    "sc_plays": [
+     {
+      "date": "2026-11-19",
+      "daily": null,
+      "total": 0
+     },
+     {
+      "date": "2026-11-20",
+      "daily": 54,
+      "total": 0
+     },
+     {
+      "date": "2026-11-21",
+      "daily": 54,
+      "total": 109
+     },
+     {
+      "date": "2026-11-22",
+      "daily": 165,
+      "total": 274
+     },
+     {
+      "date": "2026-11-23",
+      "daily": 190,
+      "total": 464
+     },
+     {
+      "date": "2026-11-24",
+      "daily": 334,
+      "total": 798
+     },
+     {
+      "date": "2026-11-25",
+      "daily": 498,
+      "total": 1296
+     },
+     {
+      "date": "2026-11-26",
+      "daily": 304,
+      "total": 1600
+     },
+     {
+      "date": "2026-11-27",
+      "daily": 59,
+      "total": 1659
+     },
+     {
+      "date": "2026-11-28",
+      "daily": 59,
+      "total": 1718
+     },
+     {
+      "date": "2026-11-29",
+      "daily": 56,
+      "total": 1774
+     },
+     {
+      "date": "2026-11-30",
+      "daily": 67,
+      "total": 1841
+     },
+     {
+      "date": "2026-12-01",
+      "daily": 57,
+      "total": 1898
+     },
+     {
+      "date": "2026-12-02",
+      "daily": 75,
+      "total": 1973
+     },
+     {
+      "date": "2026-12-03",
+      "daily": 39,
+      "total": 2012
+     },
+     {
+      "date": "2026-12-04",
+      "daily": 66,
+      "total": 2078
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 37,
+      "total": 2115
+     },
+     {
+      "date": "2026-12-06",
+      "daily": 51,
+      "total": 2166
+     },
+     {
+      "date": "2026-12-07",
+      "daily": 39,
+      "total": 2205
+     },
+     {
+      "date": "2026-12-08",
+      "daily": 52,
+      "total": 2257
+     },
+     {
+      "date": "2026-12-09",
+      "daily": 44,
+      "total": 2301
+     },
+     {
+      "date": "2026-12-10",
+      "daily": 34,
+      "total": 2335
+     }
+    ],
+    "radio_plays": [
+     {
+      "date": "2026-11-20",
+      "daily": null,
+      "total": 3
+     },
+     {
+      "date": "2026-11-21",
+      "daily": 1,
+      "total": 3
+     },
+     {
+      "date": "2026-11-22",
+      "daily": 1,
+      "total": 5
+     },
+     {
+      "date": "2026-11-23",
+      "daily": 6,
+      "total": 11
+     },
+     {
+      "date": "2026-11-24",
+      "daily": 5,
+      "total": 16
+     },
+     {
+      "date": "2026-11-25",
+      "daily": 9,
+      "total": 25
+     },
+     {
+      "date": "2026-11-26",
+      "daily": 7,
+      "total": 32
+     },
+     {
+      "date": "2026-11-27",
+      "daily": 9,
+      "total": 41
+     },
+     {
+      "date": "2026-11-28",
+      "daily": 11,
+      "total": 52
+     },
+     {
+      "date": "2026-11-29",
+      "daily": 11,
+      "total": 63
+     },
+     {
+      "date": "2026-11-30",
+      "daily": 16,
+      "total": 79
+     },
+     {
+      "date": "2026-12-01",
+      "daily": 17,
+      "total": 96
+     },
+     {
+      "date": "2026-12-02",
+      "daily": 24,
+      "total": 120
+     },
+     {
+      "date": "2026-12-03",
+      "daily": 17,
+      "total": 137
+     },
+     {
+      "date": "2026-12-04",
+      "daily": 15,
+      "total": 152
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 27,
+      "total": 179
+     },
+     {
+      "date": "2026-12-06",
+      "daily": 39,
+      "total": 218
+     },
+     {
+      "date": "2026-12-07",
+      "daily": 25,
+      "total": 243
+     },
+     {
+      "date": "2026-12-08",
+      "daily": 31,
+      "total": 274
+     },
+     {
+      "date": "2026-12-09",
+      "daily": 30,
+      "total": 304
+     },
+     {
+      "date": "2026-12-10",
+      "daily": 14,
+      "total": 318
+     }
+    ],
+    "radio_stations": [
+     {
+      "date": "2026-11-20",
+      "daily": null,
+      "total": 2
+     },
+     {
+      "date": "2026-11-21",
+      "daily": 1,
+      "total": 2
+     },
+     {
+      "date": "2026-11-22",
+      "daily": 1,
+      "total": 4
+     },
+     {
+      "date": "2026-11-23",
+      "daily": 4,
+      "total": 8
+     },
+     {
+      "date": "2026-11-24",
+      "daily": 1,
+      "total": 8
+     },
+     {
+      "date": "2026-11-25",
+      "daily": 1,
+      "total": 10
+     },
+     {
+      "date": "2026-11-26",
+      "daily": 1,
+      "total": 11
+     },
+     {
+      "date": "2026-11-27",
+      "daily": 2,
+      "total": 11
+     },
+     {
+      "date": "2026-11-28",
+      "daily": 2,
+      "total": 15
+     },
+     {
+      "date": "2026-11-29",
+      "daily": 2,
+      "total": 17
+     },
+     {
+      "date": "2026-11-30",
+      "daily": 2,
+      "total": 19
+     },
+     {
+      "date": "2026-12-01",
+      "daily": 1,
+      "total": 20
+     },
+     {
+      "date": "2026-12-02",
+      "daily": 10,
+      "total": 30
+     },
+     {
+      "date": "2026-12-03",
+      "daily": 2,
+      "total": 32
+     },
+     {
+      "date": "2026-12-04",
+      "daily": 2,
+      "total": 32
+     },
+     {
+      "date": "2026-12-05",
+      "daily": 2,
+      "total": 37
+     },
+     {
+      "date": "2026-12-06",
+      "daily": 1,
+      "total": 38
+     },
+     {
+      "date": "2026-12-07",
+      "daily": 2,
+      "total": 40
+     },
+     {
+      "date": "2026-12-08",
+      "daily": null,
+      "total": 40
+     },
+     {
+      "date": "2026-12-09",
+      "daily": null,
+      "total": 40
+     },
+     {
+      "date": "2026-12-10",
+      "daily": null,
+      "total": 40
+     }
+    ]
+   },
+   "support": {
+    "dj_sets": [],
+    "dj_total": 0,
+    "dj_unique": 0,
+    "tracklist_charts": [],
+    "radio": {
+     "plays": 318,
+     "stations_total": 40,
+     "stations": [
+      {
+       "name": "Road FM",
+       "type": "Digital Radio",
+       "plays": 60,
+       "first": "2026-11-23",
+       "last": "2026-12-10",
+       "cc": "FR",
+       "city": null
+      },
+      {
+       "name": "radio TOP 40 Clubsound",
+       "type": "Digital Radio",
+       "plays": 24,
+       "first": "2026-12-02",
+       "last": "2026-12-10",
+       "cc": "DE",
+       "city": null
+      },
+      {
+       "name": "Hitcity Oresund",
+       "type": "Digital Radio",
+       "plays": 19,
+       "first": "2026-11-25",
+       "last": "2026-12-07",
+       "cc": "SE",
+       "city": null
+      },
+      {
+       "name": "Utenos radijas",
+       "type": "Airplay Radio",
+       "plays": 16,
+       "first": "2026-11-30",
+       "last": "2026-12-10",
+       "cc": "LT",
+       "city": null
+      },
+      {
+       "name": "RBB Fritz",
+       "type": "Airplay Radio",
+       "plays": 14,
+       "first": "2026-11-20",
+       "last": "2026-12-10",
+       "cc": "DE",
+       "city": "Berlin"
+      },
+      {
+       "name": "Ostseewelle HIT-Radio Dance & Black Hits",
+       "type": "Digital Radio",
+       "plays": 14,
+       "first": "2026-11-29",
+       "last": "2026-12-10",
+       "cc": "DE",
+       "city": null
+      },
+      {
+       "name": "BB RADIO - Party & Dance",
+       "type": "Digital Radio",
+       "plays": 14,
+       "first": "2026-11-28",
+       "last": "2026-12-09",
+       "cc": "DE",
+       "city": null
+      },
+      {
+       "name": "Deutschlandfunk Nova",
+       "type": "Airplay Radio",
+       "plays": 13,
+       "first": "2026-12-05",
+       "last": "2026-12-10",
+       "cc": "US",
+       "city": null
+      },
+      {
+       "name": "Deutschlandfunk Nova",
+       "type": "Airplay Radio",
+       "plays": 13,
+       "first": "2026-12-05",
+       "last": "2026-12-10",
+       "cc": "CH",
+       "city": "Zürich"
+      },
+      {
+       "name": "Deutschlandfunk Nova",
+       "type": "Airplay Radio",
+       "plays": 13,
+       "first": "2026-12-05",
+       "last": "2026-12-10",
+       "cc": "DE",
+       "city": null
+      },
+      {
+       "name": "Deutschlandfunk Nova",
+       "type": "Airplay Radio",
+       "plays": 13,
+       "first": "2026-12-05",
+       "last": "2026-12-10",
+       "cc": "DE",
+       "city": "Berlin"
+      },
+      {
+       "name": "902FM - Det Nye Radio Ballerup",
+       "type": "Digital Radio",
+       "plays": 13,
+       "first": "2026-11-28",
+       "last": "2026-12-09",
+       "cc": "DK",
+       "city": null
+      },
+      {
+       "name": "Deutschlandfunk Nova",
+       "type": "Airplay Radio",
+       "plays": 13,
+       "first": "2026-12-05",
+       "last": "2026-12-10",
+       "cc": null,
+       "city": null
+      },
+      {
+       "name": "902FM Det nye Radio Ballerup",
+       "type": "Airplay Radio",
+       "plays": 12,
+       "first": "2026-11-28",
+       "last": "2026-12-08",
+       "cc": "DK",
+       "city": "Copenhagen"
+      },
+      {
+       "name": "Radio HSF",
+       "type": "Airplay Radio",
+       "plays": 9,
+       "first": "2026-11-26",
+       "last": "2026-12-09",
+       "cc": "DE",
+       "city": null
+      },
+      {
+       "name": "Almeria Radio",
+       "type": "Airplay Radio",
+       "plays": 9,
+       "first": "2026-11-20",
+       "last": "2026-12-09",
+       "cc": "ES",
+       "city": "Almería"
+      },
+      {
+       "name": "MDR SPUTNIK ROBOTON",
+       "type": "Digital Radio",
+       "plays": 8,
+       "first": "2026-12-07",
+       "last": "2026-12-10",
+       "cc": "DE",
+       "city": null
+      },
+      {
+       "name": "Campus FM",
+       "type": "Airplay Radio",
+       "plays": 5,
+       "first": "2026-12-03",
+       "last": "2026-12-09",
+       "cc": "DE",
+       "city": "Essen"
+      },
+      {
+       "name": "MDR Sputnik",
+       "type": "Airplay Radio",
+       "plays": 3,
+       "first": "2026-12-02",
+       "last": "2026-12-06",
+       "cc": "DE",
+       "city": "Halle (Saale)"
+      },
+      {
+       "name": "MDR Sputnik - Rock",
+       "type": "Airplay Radio",
+       "plays": 3,
+       "first": "2026-12-02",
+       "last": "2026-12-06",
+       "cc": "DE",
+       "city": "Leipzig"
+      },
+      {
+       "name": "SPUTNIK Soundcheck",
+       "type": "Airplay Radio",
+       "plays": 3,
+       "first": "2026-12-02",
+       "last": "2026-12-06",
+       "cc": "DE",
+       "city": "Leipzig"
+      },
+      {
+       "name": "Gran Vía Radio",
+       "type": "Airplay Radio",
+       "plays": 3,
+       "first": "2026-11-29",
+       "last": "2026-12-10",
+       "cc": "ES",
+       "city": "Santa Cruz de Tenerife"
+      },
+      {
+       "name": "MDR SPUTNIK",
+       "type": "Airplay Radio",
+       "plays": 3,
+       "first": "2026-12-02",
+       "last": "2026-12-06",
+       "cc": "DE",
+       "city": null
+      },
+      {
+       "name": "RadioSat Bolivia",
+       "type": "Digital Radio",
+       "plays": 3,
+       "first": "2026-11-23",
+       "last": "2026-12-02",
+       "cc": "BO",
+       "city": null
+      },
+      {
+       "name": "Radio Fantasy",
+       "type": "Digital Radio",
+       "plays": 2,
+       "first": "2026-11-30",
+       "last": "2026-12-07",
+       "cc": "DE",
+       "city": null
+      },
+      {
+       "name": "RTA Planet",
+       "type": "Digital Radio",
+       "plays": 2,
+       "first": "2026-11-28",
+       "last": "2026-12-04",
+       "cc": "IT",
+       "city": null
+      },
+      {
+       "name": "Пилот FM",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-02",
+       "last": "2026-12-02",
+       "cc": "RU",
+       "city": "Yekaterinburg"
+      },
+      {
+       "name": "Пилот ФМ",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-02",
+       "last": "2026-12-02",
+       "cc": "RU",
+       "city": "Yekaterinburg"
+      },
+      {
+       "name": "Красноярск FM",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-02",
+       "last": "2026-12-02",
+       "cc": null,
+       "city": null
+      },
+      {
+       "name": "Радио Инфинити Дорогобуж",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-01",
+       "last": "2026-12-01",
+       "cc": "RU",
+       "city": "Moscow"
+      },
+      {
+       "name": "Radio Plus",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-06",
+       "last": "2026-12-06",
+       "cc": "IL",
+       "city": "Tel Aviv-Yafo"
+      },
+      {
+       "name": "Technopop Network",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-03",
+       "last": "2026-12-03",
+       "cc": "BR",
+       "city": "Caxias do Sul"
+      },
+      {
+       "name": "Radio Vaasa 105.8 FM",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-11-23",
+       "last": "2026-11-23",
+       "cc": "FI",
+       "city": "Vaasa"
+      },
+      {
+       "name": "Radio Boise - KRBX",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-11-22",
+       "last": "2026-11-22",
+       "cc": "US",
+       "city": "Boise"
+      },
+      {
+       "name": "Afk Max",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-02",
+       "last": "2026-12-02",
+       "cc": "DE",
+       "city": "Nuremberg"
+      },
+      {
+       "name": "Krasnoyarsk FM",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-12-02",
+       "last": "2026-12-02",
+       "cc": "RU",
+       "city": "Krasnoyarsk"
+      },
+      {
+       "name": "Millenium FM Electro Dj Webradio",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-11-22",
+       "last": "2026-11-22",
+       "cc": "FR",
+       "city": null
+      },
+      {
+       "name": "Rhythm of Infinity",
+       "type": "Digital Radio",
+       "plays": 1,
+       "first": "2026-12-07",
+       "last": "2026-12-07",
+       "cc": "DE",
+       "city": null
+      },
+      {
+       "name": "Radio Turda",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-11-23",
+       "last": "2026-11-23",
+       "cc": "RO",
+       "city": null
+      },
+      {
+       "name": "RB Bremen Vier",
+       "type": "Airplay Radio",
+       "plays": 1,
+       "first": "2026-11-25",
+       "last": "2026-11-25",
+       "cc": "DE",
+       "city": "Bremen"
+      }
+     ]
+    },
+    "beatport": {
+     "charts": [],
+     "dj_charts": [],
+     "dj_charts_total": 0
+    },
+    "soundcloud": {
+     "editorial": [],
+     "charts": [
+      {
+       "name": "Canada Top 50: Pop",
+       "position": null,
+       "peak": 32,
+       "peak_date": "2026-11-26",
+       "added_at": "2026-11-25",
+       "removed_at": "2026-11-29"
+      },
+      {
+       "name": "Australia Top 50: Pop",
+       "position": null,
+       "peak": 43,
+       "peak_date": "2026-11-27",
+       "added_at": "2026-11-27",
+       "removed_at": "2026-11-29"
+      },
+      {
+       "name": "Germany Top 50: Pop",
+       "position": null,
+       "peak": 46,
+       "peak_date": "2026-11-27",
+       "added_at": "2026-11-27",
+       "removed_at": "2026-11-30"
+      },
+      {
+       "name": "USA Top 50: Pop",
+       "position": null,
+       "peak": 46,
+       "peak_date": "2026-11-27",
+       "added_at": "2026-11-27",
+       "removed_at": "2026-11-28"
+      },
+      {
+       "name": "France Top 50: Pop",
+       "position": null,
+       "peak": 50,
+       "peak_date": "2026-11-27",
+       "added_at": "2026-11-27",
+       "removed_at": "2026-11-28"
+      }
+     ]
     },
     "traxsource": {
      "charts": [],
