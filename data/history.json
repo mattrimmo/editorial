@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T10:39:13+00:00",
+ "generated_at": "2026-12-15T10:43:54+00:00",
  "records": {
   "SE3T62602701": {
    "isrc": "SE3T62602701",
-   "synced_at": "2026-12-15T10:38:25+00:00",
+   "synced_at": "2026-12-15T10:42:56+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -2332,7 +2332,7 @@
   },
   "QMFMG2603936": {
    "isrc": "QMFMG2603936",
-   "synced_at": "2026-12-15T10:38:31+00:00",
+   "synced_at": "2026-12-15T10:43:03+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -6131,7 +6131,7 @@
   },
   "GXEUJ2400181": {
    "isrc": "GXEUJ2400181",
-   "synced_at": "2026-12-15T10:38:36+00:00",
+   "synced_at": "2026-12-15T10:43:09+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -7769,7 +7769,7 @@
   },
   "US83Z2674691": {
    "isrc": "US83Z2674691",
-   "synced_at": "2026-12-15T10:38:42+00:00",
+   "synced_at": "2026-12-15T10:43:15+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -9146,7 +9146,7 @@
   },
   "QMFMG2649161": {
    "isrc": "QMFMG2649161",
-   "synced_at": "2026-12-15T10:38:48+00:00",
+   "synced_at": "2026-12-15T10:43:21+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -21621,7 +21621,7 @@
       "id": "CHARTS-sr-17",
       "country_code": "SR",
       "position": 1,
-      "previous_position": 2,
+      "previous_position": 1,
       "genre": "Dance",
       "date": null
      },
@@ -21629,7 +21629,7 @@
       "id": "CHARTS-ba-17",
       "country_code": "BA",
       "position": 17,
-      "previous_position": 78,
+      "previous_position": 17,
       "genre": "Dance",
       "date": null
      },
@@ -21637,7 +21637,7 @@
       "id": "CHARTS-sr-34",
       "country_code": "SR",
       "position": 22,
-      "previous_position": 45,
+      "previous_position": 22,
       "genre": "Music",
       "date": null
      },
@@ -21677,7 +21677,7 @@
       "id": "CHARTS-jo-17",
       "country_code": "JO",
       "position": 90,
-      "previous_position": 132,
+      "previous_position": 90,
       "genre": "Dance",
       "date": null
      },
@@ -21685,7 +21685,7 @@
       "id": "CHARTS-qa-17",
       "country_code": "QA",
       "position": 101,
-      "previous_position": 144,
+      "previous_position": 101,
       "genre": "Dance",
       "date": null
      },
@@ -21693,7 +21693,7 @@
       "id": "CHARTS-gb-17",
       "country_code": "GB",
       "position": 109,
-      "previous_position": 110,
+      "previous_position": 109,
       "genre": "Dance",
       "date": null
      },
@@ -21701,7 +21701,7 @@
       "id": "CHARTS-us-17",
       "country_code": "US",
       "position": 137,
-      "previous_position": 147,
+      "previous_position": 137,
       "genre": "Dance",
       "date": null
      },
@@ -21717,7 +21717,7 @@
       "id": "CHARTS-sc-17",
       "country_code": "SC",
       "position": 147,
-      "previous_position": null,
+      "previous_position": 147,
       "genre": "Dance",
       "date": null
      },
@@ -21725,7 +21725,7 @@
       "id": "CHARTS-lt-17",
       "country_code": "LT",
       "position": 181,
-      "previous_position": null,
+      "previous_position": 181,
       "genre": "Dance",
       "date": null
      }
@@ -25002,7 +25002,7 @@
   },
   "QMFMG2672108": {
    "isrc": "QMFMG2672108",
-   "synced_at": "2026-12-15T10:38:56+00:00",
+   "synced_at": "2026-12-15T10:43:30+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -29089,7 +29089,7 @@
   },
   "GXEUJ2400180": {
    "isrc": "GXEUJ2400180",
-   "synced_at": "2026-12-15T10:39:02+00:00",
+   "synced_at": "2026-12-15T10:43:36+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -30166,7 +30166,7 @@
   },
   "DEA622602097": {
    "isrc": "DEA622602097",
-   "synced_at": "2026-12-15T10:39:08+00:00",
+   "synced_at": "2026-12-15T10:43:42+00:00",
    "source": "songstats",
    "errors": [],
    "songstats": {
@@ -37537,6 +37537,2787 @@
        "removed_at": "2026-11-28"
       }
      ]
+    },
+    "traxsource": {
+     "charts": [],
+     "dj_charts": []
+    }
+   }
+  },
+  "BXBK92600079": {
+   "isrc": "BXBK92600079",
+   "synced_at": "2026-12-15T10:43:48+00:00",
+   "source": "songstats",
+   "errors": [],
+   "songstats": {
+    "songstats_track_id": "1j8y70ae",
+    "songstats_artist_id": "7drhqe1j"
+   },
+   "meta": {
+    "name": "KEEP ON TRYING",
+    "artists": [
+     "Solara",
+     "Solara"
+    ],
+    "release_date": "2026-06-26",
+    "artwork": "https://i.scdn.co/image/ab67616d00001e029b837265ed621ea97611db17",
+    "label": "ERRORR (Back Catalogue)",
+    "links": {
+     "spotify": "https://open.spotify.com/track/2McXtjKyAKIYI2Nk76GuMq",
+     "beatport": "https://www.beatport.com/track/keep-on-trying-extended/29355574",
+     "apple": "https://music.apple.com/us/album/keep-on-trying/6779339776?i=6779339779",
+     "deezer": "https://deezer.com/us/track/4081489671",
+     "amazon": "https://music.amazon.com/albums/B0HSQ92NT6/B0HSQLQMPN?ref=dm_ff_tracklists",
+     "shazam": "https://www.shazam.com/track/883124863/",
+     "soundcloud": "https://soundcloud.com/solara66180/keep-on-trying",
+     "youtube": "https://www.youtube.com/watch?v=Ys-LLkPToa8"
+    }
+   },
+   "placements": [
+    {
+     "dsp": "spotify",
+     "id": "25OLqSe3kqr0JQTE2qnhCM",
+     "name": "VIAGEM DE CARRO 2026 🇧🇷🔥As melhores músicas pra Road Trip com os amigos - Músicas para viajar",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbafcf5e6601fc2c9288fc7504",
+     "followers": 137250,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 41
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6pKHUiXuZRcelbTdRydCZd",
+     "name": "Treino Animado 🍑",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb74b075895530799939f0f967",
+     "followers": 105385,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 32
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3qVWMraclVhVOTjKlAGjlF",
+     "name": "DEBOXE 🔥 SOM AUTOMOTIVO 2026 👽 ELETROFUNK | ELETRONEJO ",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe031b6720419c31550b451ac",
+     "followers": 88134,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 8
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1zSoxoCEyRkHIsSOG0bJgY",
+     "name": "Deep House Hits  🔊 Hits of the Moment",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8f5eb95625646786130e036d",
+     "followers": 85592,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 1
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6bBdWFYToQKVOIKvTOgb4K",
+     "name": "Músicas para aprender inglés Facil",
+     "artwork": "https://mosaic.scdn.co/1280/ab67616d0000b2733dea4a2ccd58ad1f8e4dbb03ab67616d0000b273456c0b5d0316a80dc600802eab67616d0000b27363bf1cd36632031eb3081cb0ab67616d0000b273c8e97cafeb2acb85b21a777e",
+     "followers": 65050,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 18
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6vXVS9YkJ0KCN7XGyiJdLz",
+     "name": "Vibe Boa ☀️ Reggae | Pop | MPB | Pop Rock ",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c000097acb55cb3af5c6a91bacc70df72",
+     "followers": 54088,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 22
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0LWeZlJrpD2ZUmEWIf3OrY",
+     "name": "TREINO ANIMADO 2026 🔥 AS MELHORES PARA ACADEMIA",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac95e885f1032b4929623efffe",
+     "followers": 35356,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 9
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "7JHSHYiU3AuxrVnL1BeYzp",
+     "name": "Car & Driving Music",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb6774adffeb302e084f2da480",
+     "followers": 31581,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 357
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2B5a8EkUtxqBMe9AdCDMsu",
+     "name": " CORRIDA FUNK + ELETRÔNICA 😈🔥 Run & Bass Club | Correr 2027 ",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8c9b0cd96e1bda45ef657f27",
+     "followers": 30376,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 120
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6pIceoUKDxlrLPIwV4y1IW",
+     "name": "HITS VERÃO 2026 ☀️ FESTA ANIMADA ",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb5081e7c13f1dae0279583cae",
+     "followers": 27892,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 9
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2rIHfqCC9HkcUJPSVma4vW",
+     "name": "MÚSICAS ELETRÔNICAS 2026 🔥 AS MELHORES MAIS TOCADAS | Eletrônicas Com Grave",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb3ee08d8775c64b5fa949c962",
+     "followers": 24060,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 6
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "19u1qiXMgcvE6C5ywbuwfq",
+     "name": "Dance Hits",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb93f6ad634d2b1e98681657e6",
+     "followers": 22224,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 2
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0ryvq9umuJaQk4AMyvJN1t",
+     "name": "JOVEM PAN 2026",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac2d542eddc00739a171ad8403",
+     "followers": 22169,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 12
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6UoRPw77RjifgKdN7jB84h",
+     "name": "Club House Music",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb3eda70546ba7b0c657752138",
+     "followers": 18567,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 155
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0CYDsDEG8VpMa7etRZxj67",
+     "name": "Graves 2026 👽 Trap e Eletrônicas Com Grave JBL",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbcfc3630cf24605ed3ed2e32a",
+     "followers": 18058,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 6
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0yjI9AXON9ZdzRFsWQ0710",
+     "name": "New Best Artists",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb15f30180662613a700ca74f7",
+     "followers": 16742,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 129
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "67S59NxQuUWxDArRCEhyPS",
+     "name": "Best WORKOUT Playlist 🏋️ | Gym & Workout Boost 2027",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbdfb478c5de3ff51b1f4785df",
+     "followers": 16071,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 30
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0gxjzZuTy72de5QZt7FyKA",
+     "name": "RUNNING Music Motivation 2027 🏃🏻‍♂️ WORKOUT BOOST ",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097aca0562b1acf40667b619a5177",
+     "followers": 15797,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 28
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "59sKLHR9tnwRUS0jiu24U2",
+     "name": "MÚSICA ELETRÔNICA 2026 ⚡",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097acee87689395a5400c2ba12dda",
+     "followers": 15361,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 7
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "4xLGR5cEKvIkgNlgFdLgRo",
+     "name": "Dance Party",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb68b70a20f898fa360e644901",
+     "followers": 14890,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 163
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3gve4reVKnPpLtVIR8KYjM",
+     "name": "Remix pra Correr 2027 🏃‍♀️ | Motivación para Entrenar | WORKOUT BOOST 💪",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb7ab9c6ae27581caacbdd512f",
+     "followers": 14306,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 31
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "291lxCsCCs4CWk5qj7kuyx",
+     "name": "Good Vibes - Pop | Dance ⭐️ Top Hits ❤️ Love Songs   MPB & Acústicos - Nacionais e Internacionais ",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb235ae864c21a40a4254bb8d0",
+     "followers": 10516,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 3
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6119O6K6lt6IPLp2Hy5c6W",
+     "name": "Tik Tok - Hits 2026 | Viral Songs",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac4e4315cae1dfec4487d2c624",
+     "followers": 10209,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 3
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2N5MYMx6dMpuQZFmgDIb5g",
+     "name": "NEW MUSIC FRIDAY 2027",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbc62fc69b7c2841f49e5ee68e",
+     "followers": 9597,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 13
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "4tpM9UZyBwDBUakWTHF68k",
+     "name": "RÁDIO MIX FM 2026 🔥 Mais Tocadas da Rádio Melhores e Lançamentos 🎵 ",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac8fb0c9d27d654f4b0688d7da",
+     "followers": 8323,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-13",
+       "removed_at": null,
+       "position": 22
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6gGJFshQvzJmyBCctCnmTS",
+     "name": "KIFFIX | Elevation",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb384cde8dc1e884a483da9d20",
+     "followers": 7774,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 22
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1RhKAC60GppzY6cprZUIkJ",
+     "name": "Jacked | Best House & EDM | 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba2ce9bd79059908b14f8b2bd",
+     "followers": 6203,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 51
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2pWoZN82YfHaHhw4pgg65h",
+     "name": "AS TOPS DO TIKTOK 2026 | TIK TOK BRASIL 🔥 AS MAIS TOCADAS 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0433cf49d264fbf79a516bd9",
+     "followers": 5125,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 14
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1IZ8EHk34RnSlSlnMSRBp0",
+     "name": "SE ACABO EL PERREO INICIA EL TECHNO",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb088c775aebdfcd20a91e5e4c",
+     "followers": 4674,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 125
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "7nDyHnKneJ0zyPgL4cB6Nm",
+     "name": "SÓ TRACK BOA 2026 | Eletrônicas",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb42b5f98ce66a36580736b4ae",
+     "followers": 3707,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 7
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "34VSMCvyJTlaHev7KdfF7H",
+     "name": "ACADEMIA ANIMADA 2026 🔥 AS MELHORES PARA TREINAR",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c000097ac2b103ef2962f8b2ab2247c64",
+     "followers": 3327,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 7
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1GcEwTqUbmUKpIdyeJYwRa",
+     "name": "Treino Academia 2026 🦾 Músicas Para Treinar Cardio e Musculação",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbb6ee999111ddc9fef4c25eae",
+     "followers": 3066,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 6
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "7LHHmyjN08hj0UNEQgEl7a",
+     "name": "TREINO 2026 🦾 Top Músicas Para Treinar 🔥 Melhores Hits Para Malhar na Academia | Musculação e Cardio",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbd564cd9ca455d752f0044569",
+     "followers": 2502,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 8
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1dYu1WW5L4KoxMJ5qGyUEl",
+     "name": "ALOK MIX 2026 | ELETRÔNICAS",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb0d67c270310306bac270bd7f",
+     "followers": 2045,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 7
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3fX8nep9Gsg5W5FIO8pgvz",
+     "name": "Riot EDM | EDM & House Music | New Music Friday 2026",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb476e6465ab893ee97a1d56fc",
+     "followers": 2024,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 28
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "0XhjQsPQDo3VIINOpjvDNu",
+     "name": "KIFFIX | Breakout",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb1eba5a3eb8afa7e601679b78",
+     "followers": 2013,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 28
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2KQIkjH9YHSa88ibUACuf5",
+     "name": "NEW WEEKLY EDM 2026",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb450d07ef04c7496b04657779",
+     "followers": 1160,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-11",
+       "removed_at": null,
+       "position": 168
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "2Y6sQ6EwUPDCNX84exW4tD",
+     "name": "Chill Out Dance 2026 ⭐️ Top Hits | Party | Sports | Gym | Pop Music ",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb9214bf04b1ff34899950008a",
+     "followers": 828,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 5
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3a6JgfapcbxXOh0DPLfsiJ",
+     "name": "Dance Pop 2026 - Party | Great Songs For Dance | Hits 2025",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb29dcedd1249252c7cb31e2bb",
+     "followers": 799,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 4
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3b2GIEQ8KyonSMO5bbnA9H",
+     "name": "CAR MUSIC MIX 2026 | BASS BOOSTED | SLAP HOUSE | TRAP",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb8e6ebfb84d708a8b5d3d2abf",
+     "followers": 684,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 10
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "6Hi27A31KECw6ygEzwq7m1",
+     "name": "Weekly releases 🕹️",
+     "artwork": "https://mosaic.scdn.co/1280/ab67616d0000b27345762bd5e627dd6fa3f1bbebab67616d0000b27366b2ae301741c17e255f5445ab67616d0000b2739e52845d85f8757d2c3a45dbab67616d0000b2739f9c8ae82d887ec17a6403b4",
+     "followers": 575,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 54
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "4JPKSdg56MmCSt5vHQ5QRt",
+     "name": "Ministry of Sound | The Annual 2027",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb32edf15d730a0094ff5b428f",
+     "followers": 535,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 119
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "03vc8OT8Gze4H8EBhEyVpj",
+     "name": " NOW  That’s What I Call Music | 125 ",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb25e0142eaf06512b782adcbc",
+     "followers": 514,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 117
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "1WSjvbqXFDWy5Cs1ukMwLS",
+     "name": "Welcome to the House",
+     "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb5dcfa77118c5fdf81df37532",
+     "followers": 509,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 3
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3WdavSckFNowy24vibOLwT",
+     "name": "Selected by Erick T",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb84c5415d9cf537b1eea28226",
+     "followers": 433,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 120
+      }
+     ],
+     "kind": "independent"
+    },
+    {
+     "dsp": "spotify",
+     "id": "3QE8z5kqLLYRIvSIxn9rDB",
+     "name": "indie dance bangers | indie house club",
+     "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb5ab8f179b759f0a5fa0ece57",
+     "followers": 214,
+     "spans": [
+      {
+       "cc": "",
+       "added_at": "2026-12-12",
+       "removed_at": null,
+       "position": 68
+      }
+     ],
+     "kind": "independent"
+    }
+   ],
+   "charts": {
+    "spotify": [],
+    "apple": [],
+    "deezer": [],
+    "shazam": []
+   },
+   "streams": [
+    {
+     "date": "2026-12-11",
+     "daily": null,
+     "total": 3331
+    },
+    {
+     "date": "2026-12-12",
+     "daily": 106,
+     "total": 3437
+    },
+    {
+     "date": "2026-12-13",
+     "daily": 959,
+     "total": 4396
+    },
+    {
+     "date": "2026-12-14",
+     "daily": null,
+     "total": 4396
+    },
+    {
+     "date": "2026-12-15",
+     "daily": null,
+     "total": 4396
+    }
+   ],
+   "shazams": [
+    {
+     "date": "2026-06-26",
+     "daily": null,
+     "total": 1
+    },
+    {
+     "date": "2026-06-27",
+     "daily": 0,
+     "total": 1
+    },
+    {
+     "date": "2026-06-28",
+     "daily": 0,
+     "total": 1
+    },
+    {
+     "date": "2026-06-29",
+     "daily": 0,
+     "total": 1
+    },
+    {
+     "date": "2026-06-30",
+     "daily": 0,
+     "total": 1
+    },
+    {
+     "date": "2026-07-01",
+     "daily": 0,
+     "total": 1
+    },
+    {
+     "date": "2026-07-02",
+     "daily": 0,
+     "total": 1
+    },
+    {
+     "date": "2026-07-03",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-04",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-05",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-06",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-07",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-08",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-09",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-10",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-11",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-12",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-13",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-14",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-15",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-16",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-17",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-18",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-19",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-20",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-21",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-22",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-23",
+     "daily": 0,
+     "total": 2
+    },
+    {
+     "date": "2026-07-24",
+     "daily": 0,
+     "total": 4
+    },
+    {
+     "date": "2026-07-25",
+     "daily": 0,
+     "total": 4
+    },
+    {
+     "date": "2026-07-26",
+     "daily": 0,
+     "total": 4
+    },
+    {
+     "date": "2026-07-27",
+     "daily": 0,
+     "total": 4
+    },
+    {
+     "date": "2026-07-28",
+     "daily": 0,
+     "total": 4
+    },
+    {
+     "date": "2026-07-29",
+     "daily": 0,
+     "total": 4
+    },
+    {
+     "date": "2026-07-30",
+     "daily": 0,
+     "total": 4
+    },
+    {
+     "date": "2026-07-31",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-01",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-02",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-03",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-04",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-05",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-06",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-07",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-08",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-09",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-10",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-11",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-12",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-13",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-14",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-15",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-16",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-17",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-18",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-19",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-20",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-21",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-22",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-23",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-24",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-25",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-26",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-27",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-28",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-29",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-30",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-08-31",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-01",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-02",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-03",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-04",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-05",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-06",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-07",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-08",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-09",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-10",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-11",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-12",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-13",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-14",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-15",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-16",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-17",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-18",
+     "daily": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-09-19",
+     "daily": 0,
+     "total": 7
+    },
+    {
+     "date": "2026-09-20",
+     "daily": 0,
+     "total": 7
+    },
+    {
+     "date": "2026-09-21",
+     "daily": 0,
+     "total": 7
+    },
+    {
+     "date": "2026-09-22",
+     "daily": 0,
+     "total": 7
+    },
+    {
+     "date": "2026-09-23",
+     "daily": 0,
+     "total": 7
+    },
+    {
+     "date": "2026-09-24",
+     "daily": 0,
+     "total": 7
+    },
+    {
+     "date": "2026-09-25",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-09-26",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-09-27",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-09-28",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-09-29",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-09-30",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-01",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-02",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-03",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-04",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-05",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-06",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-07",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-08",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-09",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-10",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-11",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-12",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-13",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-14",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-15",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-16",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-17",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-18",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-19",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-20",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-21",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-22",
+     "daily": 0,
+     "total": 8
+    },
+    {
+     "date": "2026-10-23",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-10-24",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-10-25",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-10-26",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-10-27",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-10-28",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-10-29",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-10-30",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-10-31",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-01",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-02",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-03",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-04",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-05",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-06",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-07",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-08",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-09",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-10",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-11",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-12",
+     "daily": 0,
+     "total": 13
+    },
+    {
+     "date": "2026-11-13",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-14",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-15",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-16",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-17",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-18",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-19",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-20",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-21",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-22",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-23",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-24",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-25",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-26",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-27",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-28",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-29",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-11-30",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-01",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-02",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-03",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-04",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-05",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-06",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-07",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-08",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-09",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-10",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-11",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-12",
+     "daily": 0,
+     "total": 14
+    },
+    {
+     "date": "2026-12-13",
+     "daily": 0,
+     "total": 15
+    },
+    {
+     "date": "2026-12-14",
+     "daily": null,
+     "total": 15
+    },
+    {
+     "date": "2026-12-15",
+     "daily": null,
+     "total": 15
+    }
+   ],
+   "more": {
+    "ig_reels": [
+     {
+      "date": "2026-12-11",
+      "daily": null,
+      "total": 5
+     },
+     {
+      "date": "2026-12-12",
+      "daily": null,
+      "total": 5
+     },
+     {
+      "date": "2026-12-13",
+      "daily": null,
+      "total": 5
+     },
+     {
+      "date": "2026-12-14",
+      "daily": null,
+      "total": 5
+     },
+     {
+      "date": "2026-12-15",
+      "daily": null,
+      "total": 5
+     }
+    ],
+    "ig_views": [
+     {
+      "date": "2026-12-08",
+      "daily": null,
+      "total": 0
+     },
+     {
+      "date": "2026-12-09",
+      "daily": 518,
+      "total": 518
+     },
+     {
+      "date": "2026-12-10",
+      "daily": 519,
+      "total": 1037
+     },
+     {
+      "date": "2026-12-11",
+      "daily": 518,
+      "total": 1555
+     },
+     {
+      "date": "2026-12-12",
+      "daily": null,
+      "total": 1555
+     },
+     {
+      "date": "2026-12-13",
+      "daily": null,
+      "total": 1555
+     },
+     {
+      "date": "2026-12-14",
+      "daily": null,
+      "total": 1555
+     },
+     {
+      "date": "2026-12-15",
+      "daily": null,
+      "total": 1555
+     }
+    ],
+    "yt_views": [
+     {
+      "date": "2026-12-11",
+      "daily": null,
+      "total": 252
+     },
+     {
+      "date": "2026-12-12",
+      "daily": 1,
+      "total": 253
+     },
+     {
+      "date": "2026-12-13",
+      "daily": 1,
+      "total": 254
+     },
+     {
+      "date": "2026-12-14",
+      "daily": 2,
+      "total": 256
+     },
+     {
+      "date": "2026-12-15",
+      "daily": null,
+      "total": 256
+     }
+    ],
+    "sc_plays": [
+     {
+      "date": "2026-12-11",
+      "daily": null,
+      "total": 151
+     },
+     {
+      "date": "2026-12-12",
+      "daily": 0,
+      "total": 151
+     },
+     {
+      "date": "2026-12-13",
+      "daily": 0,
+      "total": 152
+     },
+     {
+      "date": "2026-12-14",
+      "daily": 0,
+      "total": 152
+     },
+     {
+      "date": "2026-12-15",
+      "daily": 0,
+      "total": 153
+     }
+    ],
+    "dj_supports": [
+     {
+      "date": "2026-06-10",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-11",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-12",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-13",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-14",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-15",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-16",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-17",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-18",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-19",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-20",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-21",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-22",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-23",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-24",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-25",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-26",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-27",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-28",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-29",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-06-30",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-01",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-02",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-03",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-05",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-06",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-07",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-08",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-09",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-10",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-11",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-12",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-13",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-14",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-15",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-16",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-17",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-18",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-19",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-20",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-21",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-22",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-23",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-24",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-25",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-26",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-27",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-28",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-29",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-30",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-07-31",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-01",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-02",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-03",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-05",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-06",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-07",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-08",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-09",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-10",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-11",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-12",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-13",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-14",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-15",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-16",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-17",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-18",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-19",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-20",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-21",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-22",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-23",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-24",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-25",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-26",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-27",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-28",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-29",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-30",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-08-31",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-01",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-02",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-03",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-05",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-06",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-07",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-08",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-09",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-10",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-11",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-12",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-13",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-14",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-15",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-16",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-17",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-18",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-19",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-20",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-21",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-22",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-23",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-24",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-25",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-26",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-27",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-28",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-29",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-09-30",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-01",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-02",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-03",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-05",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-06",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-07",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-08",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-09",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-10",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-11",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-12",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-13",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-14",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-15",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-16",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-17",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-18",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-19",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-20",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-21",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-22",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-23",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-24",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-25",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-26",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-27",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-28",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-29",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-30",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-10-31",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-01",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-02",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-03",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-05",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-06",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-07",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-08",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-09",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-10",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-11",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-12",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-13",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-14",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-15",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-16",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-17",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-18",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-19",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-20",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-21",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-22",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-23",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-24",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-25",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-26",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-27",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-28",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-29",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-11-30",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-01",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-02",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-03",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-04",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-05",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-06",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-07",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-08",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-09",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-10",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-11",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-12",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-13",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-14",
+      "daily": null,
+      "total": 1
+     },
+     {
+      "date": "2026-12-15",
+      "daily": null,
+      "total": 1
+     }
+    ]
+   },
+   "support": {
+    "dj_sets": [
+     {
+      "name": "1001Tracklists Spotlight Mix",
+      "dj": "Solara",
+      "type": "Radio Show / Podcast",
+      "date": "2026-06-10",
+      "views": 188
+     }
+    ],
+    "dj_total": 1,
+    "dj_unique": 1,
+    "tracklist_charts": [],
+    "radio": {
+     "plays": 0,
+     "stations_total": 0,
+     "stations": []
+    },
+    "beatport": {
+     "charts": [
+      {
+       "name": "Melodic House & Techno Releases",
+       "position": null,
+       "peak": 58,
+       "peak_date": "2026-07-03",
+       "added_at": "2026-06-28",
+       "removed_at": "2026-07-05"
+      }
+     ],
+     "dj_charts": [],
+     "dj_charts_total": 0
+    },
+    "soundcloud": {
+     "editorial": [],
+     "charts": []
     },
     "traxsource": {
      "charts": [],
